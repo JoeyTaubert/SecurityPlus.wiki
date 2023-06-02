@@ -90,7 +90,14 @@
 <br>Multiple layers of defenses (Defense-in-depth)
 
 # Ch.2 - Type of Attack Indicators
+* **Malware**
+<br>Software designed for a nefarious purpose, such as causing damage to a system, create a backdoor, etc.
 
+* **Ransomware**
+<br>A type of malware that performs an action to extract a ransom from the user. Typically a worm that is completely automated.
+
+* **Trojan**
+<br>A piece of software that appears to do one thing (and may do that thing), but hides other functionality. 
 
 # Ch.3 - Application Attack Indicators
 
