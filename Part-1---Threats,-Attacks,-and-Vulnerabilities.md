@@ -266,11 +266,73 @@ Attacks on a system by swapping legitimate drivers with malicious drivers.
 
 # Ch.4 - Network Attack Indicators
 ## Wireless
+An enticing attack vector due to the removal of a physical barrier.
+* **Evil Twin**
+<br>Utilizes an AP owned by an attacker with very strong antenna in an effort to look like a better connection than the legitimate AP. Also can jam legitimate signals.
+
+* **Rogue Access Point**
+<br>An AP usually placed on an internal network (without the owners permission) that will steal a user's credentials and provide them to the real AP. 
+
+* **Bluesnarfing**
+<br>Stealing Bluetooth information that has been received by a device.
+
+* **Bluejacking**
+<br>Sending unauthorized messages over Bluetooth to Bluetooth enabled devices.
+
+* **Disassociation**
+<br>Stem from the de-authentication frame present in the 802.11 standard for wireless communications. Designed to disassociate a host from the WAP. The attacker just needs the MAC of the victim's host.
+
+* **Radio Frequency Identification** (RFID)
+<br>Either active (powered) or passive (powered by the receiver). RFID is susceptible to sniffing and replay attacks. 
+
+* **Near Field Communication** (NFC)
+<br>A high frequency subset of RFID that acts over a much shorter distance than RFID. Also susceptible to sniffing and replay (depending on use case).
+
+* **Initialization Vector** (IV)
+<br>The IV is used in wireless systems as the randomization element at the beginning of a connection. Used in WEP and usually sent in plaintext as a 24 bit key.
+
+* **On-Path Attack/Man In The Middle** (MITM)
+<br>Occurs when an attacker is able to place themself in the middle of two other hosts that are communicating. The goal is for the attacker to intercept all communication from one of the hosts so that they can view and modify the traffic. One example is session hijacking which utilizes the session cookie to impersonate the legitimate session. Also takes the form of man in the browser (MITB) to utilize browser helper objects or extensions to intercept traffic.
+
+## Layer 2 Attacks
+* **Address Resolution Protocol (ARP) Poisoning**
+<br> When an attacker sends ARP messages to a host in order to influence redirection of traffic to the wrong host. The ARP message types are:
+1. ARP Request - Who has this IP?
+2. ARP Reply - I have this IP
+3. Reverse ARP Request (RARP) - Who has this MAC?
+4. Reverse ARP Reply - I have this MAC
+
+* **MAC Flooding**
+<br>An attack where the ARP table of a switch is flooded with addresses so that the switch acts more like a hub, sending out packets on all ports.
+
+* **MAC Cloning**
+<br>The act of changing a MAC address to bypass security checks based on a MAC address.
+
+## Domain Name System (DNS)
+
+* **Domain Hijacking**
+<br>The act of changing the registration of a domain name without the permission of its original registrant.
+
+* **DNS Poisoning**
+<br>When incorrect or altered information is entered into a DNS server, providing a false response to DNS queries for that domain name.
+
+* **Universal Resource Locator (URL) Redirection**
+<br>Usually occurs when an attacker provides a URL that is slightly different than the legitimate one. The attacker will then harvest any information provided, and possibly redirect it to the legitimate site.
+
+* **Domain Reputation**
+<br>IP Addresses have reputation associated with them. If this score gets too low, cloud services may get turned off for the IP in question.
+
+## DDoS
+
 * ****
 <br>
 
 * ****
 <br>
+
+* ****
+<br>
+
 * ****
 <br>
 
