@@ -91,7 +91,6 @@
 
 # Ch.2 - Type of Attack Indicators
 ## Malware
-* **Malware**
 <br>Software designed for a nefarious purpose, such as causing damage to a system, create a backdoor, etc.
 
 * **Ransomware**
@@ -203,6 +202,31 @@
 * **Extensible Markup Language** (XML)
 <br>XML is commonly used in web apps, and injection attacks can alter configurations, data streams, and outputs.
 
+## Replay Attacks
+* **Replay Attacks**
+<br>Capturing a valid conversation, and then replaying those packets to the server in hopes of receiving a valid output.
+
+* **Session Replay**
+<br>Attempting to recreate the conversation between a client and a webserver by intercepting and reissuing the requests (think MITM).
+
+## Request Forgery
+A class of attack where a user performs a state-changing action on behalf of another user.
+
+* **Server-Side Request Forgery**
+<br>When an attacker sends requests for a server to make on their behalf. Exploits the trust between a server and a client.
+
+* **Cross-Site Request Forgery** (XSRF)
+<br>Usually occurs when a user has already authenticated and has an active session. An attacker could submit a malicious request that, to the server, looks like it is coming from the legitimate active session. Defend this by using random XSRF tokens.
+
+## Driver Manipulation
+Attacks on a system by swapping legitimate drivers with malicious drivers. 
+
+* **Shimming**
+<br>The process of putting a layer of code between the driver and the OS. This may change the function of the driver without changing the driver itself.
+
+* **Refactoring**
+<br>The process of restructuring existing computer code without changing its external behavior. Usually used to improve driver function, but can be used by an attacker to add functionality while maintaining the original functions.
+
 ## Other Attacks
 * **Pointer/Object Dereference** 💡
 <br>A pointer is a reference to a memory location used by computer languages. Dereferencing a pointer is how the value at the memory location is accessed.
@@ -213,11 +237,42 @@
 * **Buffer Overflow**
 <br>When the input buffer that is used for a program input is overwritten with data that is larger than the buffer can hold. Can have effects ranging from system crash to code execution.
 
+* **Race Conditions**
+<br>Idea of multiple inputs attempting to influence an output. An example would be when two processes are attempting to alter the same object. 
+
+* **Improper Error Handling**
+<br>Errors should be processed in a secure manner. Attackers will attempt to move a process from normal operation into exception handling to attempt to reveal information.
+
+* **Improper Input Handling** (Input Validation)
+<br>The idea that all inputs are considered hostile and should be checked against expected inputs.
+
+* **Integer Overflow**
+<br>A programming error that occurs when attempting to store an integer within a variable that is too small to hold it. This can change the integer within the variable in a variety of ways (max the value, make it negative etc.).
+
+* **Application Programming Interface (API) Attacks**
+<br>APIs are used to feed data between an application and its service. Attackers can target the API by manipulating inputs.
+
+* **Resource Exhaustion**
+<br>The act of utilizing all of a system's resources, usually either capacity or memory, to induce failure.
+
+* **Memory Leak**
+<br>A result of memory mismanagement. Memory should be assigned, and then reclaimed when no longer needed (think garbage collector). 
+
+* **Secure Sockets Layer (SSL) Stripping**
+<br>A MITM attack where the attacker intercepts an initial connection to an HTTPS site, and redirects it to an HTTP site. This allows the attacker access to the conversation, while almost unnoticeable to the user. (TLS 1.2 and 1.3 protect against this)
+
+* **Pass the Hash**
+<br>When a password hash is captured and then injected into a process that is looking for a password hash for authentication. 
+
+# Ch.4 - Network Attack Indicators
+## Wireless
 * ****
 <br>
 
-# Ch.4 - Network Attack Indicators
-
+* ****
+<br>
+* ****
+<br>
 
 # Ch.5 - Threat Actors, Vectors, and Intelligence Sources 
 
