@@ -323,14 +323,13 @@ An enticing attack vector due to the removal of a physical barrier.
 <br>IP Addresses have reputation associated with them. If this score gets too low, cloud services may get turned off for the IP in question.
 
 ## DDoS
+* **Network**
+<br>When service is denied by overwhelming the target with network traffic.
 
-* ****
-<br>
+* **Application**
+<br>Applications or APIs that take user input are also subject to attack.
 
-* ****
-<br>
-
-* ****
+* **Operational Technology** (OT)
 <br>
 
 * ****
