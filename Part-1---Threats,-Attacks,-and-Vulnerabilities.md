@@ -397,12 +397,12 @@ An enticing attack vector due to the removal of a physical barrier.
 
 ## Threat Intelligence Sources
 * **Open Source Intelligence** (OSINT)
-<br>Intelligence data collected and hosted by public sources. Some examples: [DHS Automated Indicator Sharing](https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/automated-indicator-sharing-ais), FBI [InfraGard Portal](https://www.infragard.org/), SANS [ISC](https://isc.sans.edu/), [VirusTotal](https://www.virustotal.com/gui/home/upload), Cisco's [Talos Intelligence Team](https://www.talosintelligence.com/).
+<br>Intelligence data collected and hosted by public sources. Some examples: DHS [Automated Indicator Sharing](https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/automated-indicator-sharing-ais), FBI [InfraGard Portal](https://www.infragard.org/), SANS [ISC](https://isc.sans.edu/), [VirusTotal](https://www.virustotal.com/gui/home/upload), Cisco's [Talos Intelligence Team](https://www.talosintelligence.com/).
 
-* ****
-<br>
+* **Closed/Proprietary**
+<br>There are some companies that offer their own threat intelligence databases that have been compiled from different sources.
 
-* ****
+* **Public/Private Information Sharing Centers**
 <br>
 
 * ****
