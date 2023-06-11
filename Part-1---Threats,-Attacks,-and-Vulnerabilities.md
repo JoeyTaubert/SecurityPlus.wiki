@@ -296,7 +296,7 @@ An enticing attack vector due to the removal of a physical barrier.
 
 ## Layer 2 Attacks
 * **Address Resolution Protocol (ARP) Poisoning**
-<br> When an attacker sends ARP messages to a host in order to influence redirection of traffic to the wrong host. The ARP message types are:
+<br>When an attacker sends ARP messages to a host in order to influence redirection of traffic to the wrong host. The ARP message types are:
 1. ARP Request - Who has this IP?
 2. ARP Reply - I have this IP
 3. Reverse ARP Request (RARP) - Who has this MAC?
@@ -330,12 +330,93 @@ An enticing attack vector due to the removal of a physical barrier.
 <br>Applications or APIs that take user input are also subject to attack.
 
 * **Operational Technology** (OT)
+<br>This is the category for networks of industrial devices. These devices use computers to control physical processes. DoS attacks on these systems can be even more impactful.
+
+## Malicious Code and Script Execution
+* **PowerShell**
+<br>A built-in command line tool suite that can control many functions of Windows. (PowerSploit, Invoke-Mimikatz)
+
+* **Python**
+<br>Programming and scripting language that is widely supported and can be used to develop tools and utilities for attacking and data anaylsis.
+
+* **Bash**
+<br>An interpreter in Linux that can read commands from a plaintext file to automate these functions and perform tasks on systems. 
+
+* **Macros**
+<br>Recorded sets of instructions that are presented to an application to automate their function. Usually takes the form of malicious code in a programming language that is rooted within another application (ex. Microsoft Office).
+
+* **Visual Basic for Applications** (VBA)
+<br>An older Microsoft technology that was used to automate internal processes in applications. Think, old version of macros. This is being phased out, but is still around today. 
+
+# Ch.5 - Threat Actors, Vectors, and Intelligence Sources 
+* **Advanced Persistent Threats** (APTs)
+<br>APTs are differentiated by their focus on maintaining privileged persistent access to a network, even after data has been exfiltrated. 
+
+* **Insider Threats**
+<br>Often the result of an employee becoming disgruntled with their organization. Can also include custodial crews and/or contractors. A good defense for this is to require that critical actions are carried out by two or more employees. 
+
+* **State Actors**
+<br>Hackers employed by governments to compromise and obtain intelligence from other governments. Well funded, often carry out APT attacks.
+
+* **Hacktivists**
+<br>Hackers working together on behalf of the same cause. 
+
+* **Script Kiddies**
+<br>Individuals that do not have the skill and expertise to develop scripts, but do have the knowledge to download and run scripts that others have developed. 
+
+* **Criminal Syndicates**
+<br>Term for criminal activity on the internet.
+
+* **Shadow IT**
+<br>When parts of an organization perform their own IT functions separate from the centralized IT department. This can lead to unrealized risk in the form of misconfiguration or complete neglect for proper security practices. 
+
+* **Competitors**
+<br>Two companies in the same market that may have an interest in conducting cyber attacks against one another.
+
+## Vectors
+* **Direct Access**
+<br>When the attacker has direct access to the system.
+
+* **Wireless**
+<br>The ease of connecting machines may make it easier for an attacker to access the network as well. They no longer have to physically enter the building.
+
+* **E-mail**
+<br>Used to deliver a payload. Also used heavily in social engineering.
+
+* **Supply Chain**
+<br>An attacker may be able to sneak their malicious code onto devices before the device has been sold and set up. 
+
+* **Social Media**
+<br>Gives the ability for an attacker to directly contact a victim, circumventing security checks that may be in place elsewhere.
+
+* **Removable Media**
+<br>Typically in the form of USB, attackers may load malicious files onto a USB storage device and drop it somewhere they know a victim will pick it up. 
+
+* **Cloud**
+<br>Company data within cloud services are also at risk for attack, and must be secured just as any data on company devices.
+
+## Threat Intelligence Sources
+* **Open Source Intelligence** (OSINT)
+<br>Intelligence data collected and hosted by public sources. Some examples: [DHS Automated Indicator Sharing](https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/automated-indicator-sharing-ais), FBI [InfraGard Portal](https://www.infragard.org/), SANS [ISC](https://isc.sans.edu/), [VirusTotal](https://www.virustotal.com/gui/home/upload), Cisco's [Talos Intelligence Team](https://www.talosintelligence.com/).
+
+* ****
 <br>
 
 * ****
 <br>
 
-# Ch.5 - Threat Actors, Vectors, and Intelligence Sources 
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 
 
 # Ch.6 - Vulnerabilities
