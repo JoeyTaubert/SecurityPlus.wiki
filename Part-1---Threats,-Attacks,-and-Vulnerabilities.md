@@ -402,9 +402,54 @@ An enticing attack vector due to the removal of a physical barrier.
 * **Closed/Proprietary**
 <br>There are some companies that offer their own threat intelligence databases that have been compiled from different sources.
 
-* **Public/Private Information Sharing Centers**
-<br>
+* **Vulnerability Databases**
+<br>A database that contains info on a wide array of vulnerabilities (Ex. NIST [National Vulnerability Database](https://nvd.nist.gov/)).
 
+* **Public/Private Information Sharing Centers** (ISAC/ISAOs)
+<br>Information Sharing and Analysis Centers exist for similar organizations to come together to share information around cybersecurity.
+
+* **Dark Web**
+<br>Content on the Internet that is restricted due to its use of specific obfuscation methods (the Onion Router). In comparison, the deep web are websites that may not be indexed by search engines, for example due to an authentication requirement, but IS accessible through a normal browser.
+
+## Indicators of Compromise
+The following are some indicators that a system has been compromised.
+* Unusual outbound network traffic 
+* Anomalies in privileged user account activity
+* Geographical irregularities in network traffic
+* Account login red flags
+* Increases in database read volumes
+* HTML response sizes
+* Large number of requests for the same files
+* Mismatched port-application traffic, including encrypted traffic on plaintext ports
+* Suspicious registry or system file changes
+* Unusual DNS requests
+* Unexpected patching of systems
+* Mobile device profile changes
+* Bundles of data in the wrong place
+* Web traffic with nonhuman behavior
+* Signs of DDoS activity, even if temporary
+
+## More Threat Intelligence Sources
+
+* **Automated Indicator Sharing** (AIS)
+<br>Created by DHS, allows for real-time sharing of cyber-threat information. Uses STIX and TAXII.
+
+* **Structured Threat Information Expression** (STIX)
+<br>A standardized structured language to represent cyber-threat information. 
+
+* **Trusted Automated Exchange of Intelligence Information** (TAXII)
+<br>The transport method for STIX information. Defines the services and message exchanges that enable the automated sharing of cyber-threat intelligence.
+
+* **Predictive Analysis**
+<br>Use of large sets of intelligence information to attempt to determine what a threat actor may do next.
+
+* **Threat Maps**
+<br>Geographical representations of attacks, shows where packets are originating from and being delivered to.
+
+* **File/Code Repositories**
+<br>GitHub is an example, source code for tools and applications can be stored here. This can help both defenders and attackers.
+
+## Research Sources
 * ****
 <br>
 
@@ -417,6 +462,8 @@ An enticing attack vector due to the removal of a physical barrier.
 * ****
 <br>
 
+* ****
+<br>
 
 
 # Ch.6 - Vulnerabilities
