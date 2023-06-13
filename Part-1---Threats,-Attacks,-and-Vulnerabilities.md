@@ -450,21 +450,32 @@ The following are some indicators that a system has been compromised.
 <br>GitHub is an example, source code for tools and applications can be stored here. This can help both defenders and attackers.
 
 ## Research Sources
-* ****
-<br>
+* **Vendor Websites**
+<br>The information on these websites is generally tailored to make you want to partner with them. 
 
-* ****
-<br>
+* **Vulnerability Feeds**
+<br>Quality differs among sources, however, comparing items between two vulnerability feeds can provide useful information.
 
-* ****
-<br>
+* **Conferences**
+<br>Conferences are usually not peer reviewed in the same way a journal article is. However, conferences can be a great way to share information and network.
 
-* ****
-<br>
+* **Academic Journals**
+<br>Due to the review process, these articles are already out of date by the time they are posted. 
 
-* ****
-<br>
+* **Requests for Comments** (RFCs)
+<br>Sets of standards to define how the Internet and protocols are established and managed. 
 
+* **Local Industry Groups**
+<br>Groups of people and organizations in similar positions that enables information sharing between the members.
+
+* **Social Media**
+<br>Can be a good way to communicate with people regarding certain cyber threats and issues.
+
+* **Threat Feeds**
+<br>Information varies a bit from vulnerability feeds in the sense that the information is related to actively exploited vulnerabilities. 
+
+* **Adversary Tactics, Techniques, and Procedures** (TTPs)
+<br>Attackers commonly use similar methods that are effective, which are categorized into TTPs. 
 
 # Ch.6 - Vulnerabilities
 
