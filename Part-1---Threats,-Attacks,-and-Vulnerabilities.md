@@ -478,7 +478,56 @@ The following are some indicators that a system has been compromised.
 <br>Attackers commonly use similar methods that are effective, which are categorized into TTPs. 
 
 # Ch.6 - Vulnerabilities
+* ****
+<br>
 
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
 
 # Ch.7 - Security Assessments
 
