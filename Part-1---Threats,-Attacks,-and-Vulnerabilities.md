@@ -384,7 +384,7 @@ An enticing attack vector due to the removal of a physical barrier.
 <br>Used to deliver a payload. Also used heavily in social engineering.
 
 * **Supply Chain**
-<br>An attacker may be able to sneak their malicious code onto devices before the device has been sold and set up. 
+<br>An attacker may be able to sneak their malicious code onto devices before the device has been sold and set up. Applies both to the components of a system, or the system itself (especially prevalent in vendor's products). 
 
 * **Social Media**
 <br>Gives the ability for an attacker to directly contact a victim, circumventing security checks that may be in place elsewhere.
@@ -478,43 +478,49 @@ The following are some indicators that a system has been compromised.
 <br>Attackers commonly use similar methods that are effective, which are categorized into TTPs. 
 
 # Ch.6 - Vulnerabilities
-* ****
-<br>
+* **On Premise vs. Cloud**
+<br>Vulnerabilities are present in both types of systems. The only difference is that an organization does not have as much visibility into the infrastructure of the cloud environment.
 
-* ****
-<br>
+* **Zero Day**
+<br>An exploit that is unknown to the vendor and has no patch to address it yet. Compensating controls can be used to address these. 
 
-* ****
-<br>
+## Weak Configurations
+Includes misconfigurations or a lack of certain configurations
 
-* ****
-<br>
+* **Open Permissions**
+<br>Open permissions occur when a user has permission to access devices that they should not have access to. 
 
-* ****
-<br>
+* **Unsecure Root Accounts**
+<br>When the root or administrator account of a system is not secured properly.  
 
-* ****
-<br>
+* **Errors**
+<br>Errors will lead to a non-normal operating state. If an error is not handled by one level of a system, it will begin to move up the chain. This can lead to massive issues if the error is not trapped and handled.
 
-* ****
-<br>
+* **Weak Encryption**
+<br>Use of old or depreciated algorithms, or attempting to develop your own algorithm are examples of weak encryption. 
 
-* ****
-<br>
+* **Unsecured Protocols**
+<br>Secured protocols such as HTTPS should be used over unsecured protocols such as HTTP. Other examples include SFTP and FTP, SSH and Telnet, etc.
 
-* ****
-<br>
+* **Default Settings**
+<br>These are only good if security was in mind when they were created.
 
-* ****
-<br>
+* **Open Ports**
+<br>Any unused ports should be closed if they are not specifically needed. 
 
-* ****
-<br>
+## Third-Party Risks
+Important to have an inventory of third-party software in the enterprise. Additionally, third-parties should be periodically assessed to see if they are still needed.
 
-* ****
-<br>
+* **Vendor Management**
+<br>Principle that enables organizations to control costs, drive service excellence and mitigate risks to gain increased value throughout the terms of the agreement. 
 
-* ****
+* **System Integration**
+<br>The process of creating a more complex system through building a customized architecture or application, and making it work synchronously with the existing hardware, software, and communications.
+
+* **Lack of Vendor Support**
+<br>This issue occurs when a vendor's product reaches EOL, or if the vendor is no longer in business. 
+
+* **Outsources Code Development**
 <br>
 
 * ****
