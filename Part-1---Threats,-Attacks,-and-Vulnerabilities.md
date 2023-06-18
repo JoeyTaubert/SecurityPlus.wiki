@@ -520,20 +520,57 @@ Important to have an inventory of third-party software in the enterprise. Additi
 * **Lack of Vendor Support**
 <br>This issue occurs when a vendor's product reaches EOL, or if the vendor is no longer in business. 
 
-* **Outsources Code Development**
-<br>
+* **Outsourced Code Development**
+<br>Code should be created in a way that it is both maintainable and secure. Third-party code should be reviewed for backdoors and secure coding practices.
 
-* ****
-<br>
+* **Data Storage**
+<br>Includes backup and recovery functions for data across the enterprise. Correct access controls and security protections need to be applied based on the criticality of the data stored.
 
-* ****
-<br>
+## Improper or Weak Patch Management
+Strong patch management programs covers all systems and all software. Usually utilizes a change control process and an automated method of determining what patches are needed.
 
-* ****
-<br>
+* **Firmware**
+<br>A form of software that is usually store in hardware (microchips) so that it is present when the system boots up. Patches are still released for this type of software.
 
-* ****
-<br>
+* **Operating System**
+<br>Operating systems, in many cases, are able to patch themselves. 
+
+* **Applications**
+<br>Application patching requires close tracking of all applications within an organization. 
+
+* **Legacy Platforms**
+<br>Systems that are no longer being marketed as supported.
+
+## Impacts
+Resulting effects of a risk that have been realized.
+
+* **Data Loss**
+<br>Occurs when an organization actually loses information. Attackers may exfiltrate then delete or encrypt. 
+
+* **Data Breaches**
+<br>Occurs when data is released or exposed to unauthorized parties. Can be a legal issue, financial issue, and/or a reputation issue. 
+
+* **Data Exfiltration**
+<br>The process of exporting stolen data out of an enterprise.
+
+* **Identity Theft**
+<br>A crime where someone uses information on another party to impersonate them.
+
+* **Financial**
+<br>Cyber attacks inflict a financial toll on the victims, some examples of contributors are:
+* Costs associated with investigating and fixing enterprise systems
+* Lost orders/revenue due to system downtime
+* Fines for regulator noncompliance on privacy laws
+* Attorney fees from lawsuits
+* Ransom payments made for ransomware
+* Losses due to stolen intellectual property
+* Share price decline and market capitalization loss
+
+* **Reputation**
+<br>A cyber attack can result in loss if customer confidence and loss of key employees.
+
+* **Availability Loss**
+<br>When resources are unavailable to authorized users. Can be survivable, but generally results in loss of revenue. 
 
 # Ch.7 - Security Assessments
 
