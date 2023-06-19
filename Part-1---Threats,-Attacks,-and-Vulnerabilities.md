@@ -472,7 +472,7 @@ The following are some indicators that a system has been compromised.
 <br>Can be a good way to communicate with people regarding certain cyber threats and issues.
 
 * **Threat Feeds**
-<br>Information varies a bit from vulnerability feeds in the sense that the information is related to actively exploited vulnerabilities. 
+<br>Information varies a bit from vulnerability feeds in the sense that the information is related to relevant adversaries and the actively exploited vulnerabilities they use. 
 
 * **Adversary Tactics, Techniques, and Procedures** (TTPs)
 <br>Attackers commonly use similar methods that are effective, which are categorized into TTPs. 
@@ -573,6 +573,46 @@ Resulting effects of a risk that have been realized.
 <br>When resources are unavailable to authorized users. Can be survivable, but generally results in loss of revenue. 
 
 # Ch.7 - Security Assessments
+## Threat Hunting
+Practice of proactively searching for undetected cyber threats that are inside a network.
 
+* **Intelligence Fusion**
+<br>Applying knowledge behind a threat's capabilities, infrastructure, motives, goals, and resources to the context of your environment. See the [Diamond Model of Intrusion Analysis](https://securityboulevard.com/2023/03/diamond-model-of-intrusion-analysis-a-quick-guide/#:~:text=The%20diamond%20model%20of%20intrusion%20analysis%20is%20a%20valuable%20tool,various%20pieces%20of%20threat%20information.).
 
+* **Advisories and Bulletins**
+<br>Information published by partners, security vendors, industry groups, the government, or other trusted source. These are all external sources, and should be verified, unlike threat feeds. 
+
+* **Maneuver**
+<br>Refers to the ability to move within a network (pivot, lateral movement). 
+
+## Vulnerability Scans
+* **False Positives**
+<br>An indication or alert on a test that should not have alerted. 
+
+* **False Negatives**
+<br>When a test did not alert when it should have.
+
+* **Log Reviews**
+<br>The process of analyzing logs. Logs contain information on systems, account names, granted access and denied access attempts.
+
+* **Credentialed vs. Non-Credentialed**
+<br>In the context of a vulnerability scan, this refers to the privileges granted to the scanning application. A non-credentialed scan may reveal what a normal attacker would see, but a credentialed scan will be able to find deeper vulnerabilities that may be present on a system. Commonly used together.
+
+* **Intrusive vs. Non-Intrusive**
+<br>A non-intrusive scan is a simple scan of open ports and services. An intrusive scan may attempt to exploit potential vulnerabilities.
+
+* **Application**
+<br>In the context of a vulnerability scan, applications are tested for their behavior when under attack.
+
+* **Web Application**
+<br>Web applications are susceptible to many of the same attacks of normal applications. However, an added web element adds to the attack surface of the system. 
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
 # Ch.8 - Penetration Testing
