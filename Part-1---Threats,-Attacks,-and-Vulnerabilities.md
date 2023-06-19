@@ -607,6 +607,18 @@ Practice of proactively searching for undetected cyber threats that are inside a
 * **Web Application**
 <br>Web applications are susceptible to many of the same attacks of normal applications. However, an added web element adds to the attack surface of the system. 
 
+* **Network**
+<br>In the context of a vulnerability scan, a network sweep is performed. This means that all systems on the network are scanned, mapped, and enumerated per ports and services. 
+
+* **Common Vulnerabilities and Exposures/Common Vulnerability Scoring System** (CVE/CVSS)
+<br>The CVE enumeration is a list of known vulnerabilities in software systems. Each vulnerability has an identification number, description, and reference. It is also assigned a risk score based on the CVSS. The scale is as follows: Low (0.1-3.9), Medium (4.0-6.9), High (7.0-8.9), and Critical (9.0-10.0).
+
+* **Configuration Review**
+<br>An important assessment item that should automatically take place on a regular basis. Misconfigurations lead to vulnerabilities. 
+
+* ****
+<br>
+
 * ****
 <br>
 
@@ -615,4 +627,8 @@ Practice of proactively searching for undetected cyber threats that are inside a
 
 * ****
 <br>
+
+* ****
+<br>
+
 # Ch.8 - Penetration Testing
