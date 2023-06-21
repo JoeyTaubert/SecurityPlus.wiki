@@ -54,26 +54,41 @@ The policies, procedures, tools, and architectures used to ensure proper control
 * **Secure Sockets Layer/Transport Layer Security** (SSL/TLS)
 <br>Designed to secure the integrity and confidentiality of data. SSL/TLS Inspection requires a point where the data can be decrypted and inspected. This requires that the appliance has access to the keys used to encrypt/decrypt the data. Next-generation firewalls (NGFWs) have this functionality built in. As it relates to SSL/TLS inspection, there are two types: server protection and client protection. Server protection inspects incoming connections to servers. Client protection inspects outgoing connections from clients on the network.  
 
-* ****
-<br>
+* **Hashing**
+<br>A technology where the uniqueness of a data element can be represented in a fixed-length string. 
 
-* ****
-<br>
+* **API Considerations**
+<br>Authentication and authorization should be used to secure the connections between different applications. 
+## Site Resiliency
+The idea of restoration sites that are available in case of a disaster at the primary site. 
 
-* ****
-<br>
+* **Hot Sites**
+<br>A fully configured environment that can be operational immediately or within a few hours. Generally has current backups of data. 
 
-* ****
-<br>
+* **Warm Sites**
+<br>A partially configured environment designed to be operational within a few days. The site may contain the peripherals and software, but not expensive components. May have old backups.
 
-* ****
-<br>
+* **Cold Sites**
+<br>An environment with only the basic environmental controls necessary to operate. May take weeks for it to become operational. Does not contain any current or backup data. 
 
-* ****
-<br>
+## Deception and Disruption
+Tools defenders use to deceive adversaries into revealing themselves. Because normal users should never access these systems, any activity may immediately reveal a threat.
 
-* ****
-<br>
+* **Honeypots**
+<br>A server designed to act like a real server on a corporate network, but it contains fake data. Acts like a trap for attackers. 
+
+* **Honeyfiles**
+<br>A file designed to look like a real file, but the data is fake. May trigger an alert in the DLP solution.
+
+* **Honeynet**
+<br>A network designed to loo like a corporate network, a collection of honeypots. 
+
+* **Fake Telemetry**
+<br>synthetic network traffic that resembles genuine communications to make honeypots and honeynets look legitimate. 
+
+* **DNS Sinkhole**
+<br>A DNS provider that returns specific DNS requests with false results. As a result, the requestor is directed to the wrong website, usually a non-routable address. Used to direct malicious traffic away from a network, while capturing the traffic for analysis.  
+
 # Ch.10 - Virtualization and Cloud Security
 
 
