@@ -90,7 +90,72 @@ Tools defenders use to deceive adversaries into revealing themselves. Because no
 <br>A DNS provider that returns specific DNS requests with false results. As a result, the requestor is directed to the wrong website, usually a non-routable address. Used to direct malicious traffic away from a network, while capturing the traffic for analysis.
 
 # Ch.10 - Virtualization and Cloud Security
+## Cloud Models
+Generally, cloud computing makes the hardware setup process easier, although, this comes with less control over the systems.
 
+* **Infrastructure as a Service** (IaaS)
+<br>Cloud based systems delivered as a virtual computing solutions. Gives administrators the most control over the hardware.
+
+* **Platform as a Service** (PaaS)
+<br>Computing platforms in the cloud. For example, multiple sets of software working to provide services such as database services. Abstracts the underlying infrastructure by providing a platform, for example, an application development environment. 
+
+* **Software as a Service** (SaaS)
+<br>Software that is provided to end users from the cloud. This software does not need to be installed on client machines, and can instead be used via the Web.
+
+* **Anything as a Service** (XaaS)
+<br>Specific services that are offered via the cloud. An example could be Disaster Recovery as a Serivce.
+
+* **Level of Control in Hosting Models**
+<br>See figure 10-1 on page 161 of the book.
+
+* **Public Cloud**
+<br>A cloud service rendered over a system open for public use. Users are separated by security restrictions. Example is Google Drive.
+
+* **Community Cloud**
+<br>A cloud service where several organizations with a common interest share a cloud environment. 
+
+* **Private Cloud**
+<br>Reserved resources only used by one organization. More expensive, but comes with less exposure and more control over security, processing of information, and handling of data.
+
+* **Hybrid Cloud**
+<br>When multiple types of cloud environments are used together. They are not necessarily joined together. Sensitive data may be stored in a private cloud, whereas information regarding a vulnerability, for example, is stored in the community cloud. 
+
+## Other Components of Cloud Computing
+* **Cloud Service Providers**
+<br>Firms large and small, including Google, Amazon, Linode, and others. Contacts with these companies are very important, as if something is not in the contract it will not be done. 
+
+* **Managed Service Provider/Managed Security Service Provider** (MSP/MSSP)
+<br>An MSP is a company that remotely manages a customer's IT infrastructure. A MSSP remotely manages a customer's security services. Contracts are also important here, as scope is defined in the contract. 
+
+* **On-Premises vs. Off-Premises**
+<br>On-premise systems are under full control of the organization. Off-premise systems are hosted somewhere else, but local resources are not used and scaling can be much easier. 
+
+* **Fog Computing**
+<br>Use of someone else's computers for processing a workload. Uses intelligent gateways to determine the most efficient split of processing between the local system and cloud systems.
+
+* **Edge Computing**
+<br>Computing/processing performed at the edge of a network. This means that devices (commonly web applications and IoT devices) are closer to the processing devices.
+
+* **Thin Client**
+<br>A lightweight computer with limited resources. It primarily communicates with another machine, such as a server, to complete most of the processing work. 
+
+* **Containers**
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
 
 # Ch.11 - Secure Application Development, Deployment, and Automation Concepts
 
