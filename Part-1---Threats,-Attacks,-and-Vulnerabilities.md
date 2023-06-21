@@ -616,6 +616,24 @@ Practice of proactively searching for undetected cyber threats that are inside a
 * **Configuration Review**
 <br>An important assessment item that should automatically take place on a regular basis. Misconfigurations lead to vulnerabilities. 
 
+* **Syslog/Security Information Event Management** (SIEM)
+<br>Syslog is a standard system logging protocol in Linux. A client will send logs and event messages to the syslog server. A SIEM is used to collect, aggregate, and apply pattern matching to the data. Can be enriched with lookups and other features. 
+
+* **Packet Captures**
+<br>The strategic placement of a device that will record all of the network traffic that passes through it for later playback.
+
+* **Data Inputs**
+<br>The systems that are sending information to the SIEM. This list will change based on what outputs/reports are needed to make good decisions.
+
+* **User Behavior Analysis**
+<br>Alerts generated due to deviation from normal activity of an operator. This can be baselined by a SIEM.
+
+* **Sentiment Analysis**
+<br>Used to track patterns in human emotions, opinions, or attitudes based on data. AI can be used to interpret text and make these determinations.
+
+* **Security Monitoring**
+<br>
+
 * ****
 <br>
 
