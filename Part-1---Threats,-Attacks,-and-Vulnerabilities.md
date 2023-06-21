@@ -632,21 +632,91 @@ Practice of proactively searching for undetected cyber threats that are inside a
 <br>Used to track patterns in human emotions, opinions, or attitudes based on data. AI can be used to interpret text and make these determinations.
 
 * **Security Monitoring**
-<br>
+<br>Process of collecting and analyzing information to detect suspicious behavior or unauthorized changes on the network and systems.
 
-* ****
-<br>
+* **Log Aggregation**
+<br>The process of combining logs together. This allows multiple systems/formats of logs to work together to provide a more comprehensive output.
 
-* ****
-<br>
+* **Log Collectors**
+<br>Pieces of software that gather data from multiple independent sources and feed it into one system like a SIEM.
 
-* ****
-<br>
-
-* ****
-<br>
-
-* ****
-<br>
+## Security Orchestration, Automation, and Response (SOAR)
+A system that will take SIEM data (and data from other sources) and assist in the creation of runbooks and playbooks to chart attack paths to valuable assets.
 
 # Ch.8 - Penetration Testing
+Simulation of an attack from a malicious outsider. Probes the network and systems for a way in, and is considered the mot aggressive form of security testing. The goal is to determine if an attacker would be able bypass security measures and access the internal network and systems.
+* Can show relationships between a series of low risk vulnerabilities that may lead to a combined higher risk
+* Can test the training of employees
+* Can identify and test vulnerabilities that are difficult or impossible to detect with a normal vulnerability scan
+
+Popular frameworks include:
+* Open Source Security Testing Methodology Manual (OSSTMM)
+* Open Web Application Security Project (OWASP)
+* NIST SP 800-115
+* Penetration Testing Methodologies and Standards framework (PTES)
+* Information System Security Assessment Framework (ISSAF)
+
+* **Known Environment** (White Box/Clear Box Testing)
+<br>The tester has detailed knowledge of the application. Often used to test paths within an application.
+
+* **Unknown Environment** (Black Box Testing)
+<br>A software testing technique that consists of finding implementation bugs from an external or user perspective. Usually uses automated malformed/semi-malformed data injection.
+
+* **Partially Known Environment** (Gray Box Testing)
+<br>Testers have some knowledge of the software and network they are testing. 
+
+* **Rules of Engagement**
+<br>Activities of a penetration test are illegal if not authorized. Rules of engagement establish boundaries, time of testing activities, how to interact with company employees, whom to contact should something go awry. 
+
+* **Lateral Movement**
+<br>Process used by attacker to move from the initial system to other systems on the network that may sit closer to the desired target.
+
+* **Privilege Escalation**
+<br>Process of gaining increased privileges for a compromised account (vertical), or obtaining a privileged account by other means (horizontal).
+
+* **Persistence**
+<br>The ability to exist beyond a machine reboot or after disconnection. This is a main step in the APT methodology. 
+
+* **Cleanup**
+<br>Actions such as clearing logs, blocking remote logging, messing with system history, and sing reverse shells and ICMP tunnels to avoid detection and logging of malicious actions that may tip off a defender.
+
+* **Bug Bounty**
+<br>A program where companies pay hackers for revealing the details of vulnerabilities that they discover. Usually involves a cash reward. 
+
+* **Pivoting**
+<br>Similar to lateral movement, but specifically refers to moving to different system on the network. Aids in gathering more information as to where to move next to get closer to the target (lateral movement).
+
+## Passive and Active Reconnaissance
+* **Passive**
+<br>Performed using methods to gain information about targeted computers and networks without actively engaging with the target systems.
+
+* **Active**
+<br>Attacker engages with the target system to find hopefully useful information. A good example is a port scan.
+
+* **Drones**
+<br>Unmanned aerial platforms capable of carrying cameras, mobile devices, and other items across normal boundaries such as wall, fences, and checkpoints. 
+
+* **War Flying**
+<br>Use of a drone to access and capture wireless network traffic.
+
+* **War Driving**
+<br>Driving past a company to map out access points and geographical information. **War Shipping** is a similar principle where an attacker ships a device somewhere that is actively scanning and sending the data to the attacker.
+
+* **Footprinting**
+<br>Use of network sniffing and scanning software to map out computer systems, networks, and the entities they belong to.
+
+* **Open Source Intelligence** (OSINT)
+<br>Technique of using publicly available information sources to gather information on a system or individual. 
+
+## Exercise Types
+* **Red Team**
+<br>Composed of members focused on offense. They use their skills to mimic a real world threat environment and provide a test of a firm's defensive capabilities.
+
+* **Blue Team**
+<br>Composed of members focused on defense. They establish defensive measures and controls, as well as monitoring and providing incident response functions.
+
+* **White Team**
+<br>Primarily used during competitions for judging/scoring.
+
+* **Purple Team**
+<br>A team composed of both defensive and offensive members. They work together to establish and test defenses. 
