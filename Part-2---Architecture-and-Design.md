@@ -87,7 +87,7 @@ Tools defenders use to deceive adversaries into revealing themselves. Because no
 <br>synthetic network traffic that resembles genuine communications to make honeypots and honeynets look legitimate. 
 
 * **DNS Sinkhole**
-<br>A DNS provider that returns specific DNS requests with false results. As a result, the requestor is directed to the wrong website, usually a non-routable address. Used to direct malicious traffic away from a network, while capturing the traffic for analysis.  
+<br>A DNS provider that returns specific DNS requests with false results. As a result, the requestor is directed to the wrong website, usually a non-routable address. Used to direct malicious traffic away from a network, while capturing the traffic for analysis.
 
 # Ch.10 - Virtualization and Cloud Security
 
