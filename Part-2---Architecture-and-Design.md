@@ -280,8 +280,119 @@ Also known as DevOps, or SecDevOps. Allows for continuous integration, delivery,
 <br>Tracking of what version of a program is being worked on and/or used. 
 
 # Ch.12 - Authentication and Authorization
-* ****
-<br>
+## Authentication Methods
+Authentication is the process of verifying an identity previously established in a computer system. 
+
+* **Directory Services**
+<br>A directory is a data storage mechanism that is stored in a tree-like structure. The most popular implementation of this is LDAP and LDAPS.
+
+* **Federation**
+<br>Defines policies, protocols, and practices to manage identities across systems and organizations. Utilizes Security Assertion Markup Language (SAML) to allow users to access resources across multiple enterprises with a single credential. 
+
+* **Attestation**
+<br>Requirement to provide some evidence to verify that the entry is correct or valid. For example, a service will check if credentials are valid so it can attest that the user is legitimate. 
+
+* **Smart Card Authentication**
+<br>A normal sized card that has ICs that are able to carry long cryptographic tokens. Used to combine "something you know" with "something you have."
+
+### Technologies
+* **Time-Based One-Time Password** (TOTP)
+<br>Use of a secret key with a specific timestamp to generate a one-time password (OTP).
+
+* **HMAC-Based One-Time Password** (HOTP)
+<br>An algorithm used to authenticate a user through an authentication server. HMAC stands for hash-based messaged authentication code.
+
+* **Short Message Service** (SMS)
+<br>Some systems will send a code to a user via SMS to verify that a credential was entered by the expected person.
+
+* **Token Key**
+<br>A physical device that carries a digital token. Considered "something you have."
+
+* **Static Codes**
+<br>Codes that do not change. If compromised, these codes are no longer useful. Usually encrypted during transmission for this reason.
+
+* **Authentication Applications**
+<br>Usually a mobile device application that generates a code. Verifies that the user is in possession of the mobile device. 
+
+* **Push Notifications**
+<br>A user will receive an alert or notification on their phone with options to approve or deny the authentication attempt. 
+
+* **Phone Call**
+<br>When a system calls the number to deliver the token code. 
+
+## Biometrics
+Measurements of biological factors, then converting it to a numerical value or template. Once enrolled, it can be used to authenticate a person.
+
+* **Fingerprint**
+<br>Measurement of the unique pattern of a person's fingerprint.
+
+* **Retina**
+<br>Measurement of the blood vessel patterns in the back of the eye. 
+
+* **Iris**
+<br>Measurement of the pigmentation of the iris.
+
+* **Facial**
+<br>Measurement of the facial structure of a person.
+
+* **Voice**
+<br>Measurement of the unique tonal qualities and speech patterns of a person's voice.
+
+* **Vein**
+<br>Measurement of blood vein patterns, usually in the palms, fingers, or retina. 
+
+* **Gait Analysis**
+<br>Measurement of the pattern expressed by a person as they walk. 
+
+* **Efficacy Rates**
+<br>As it relates to biometric authentication, the rate at which biometrics fail to correctly accept or deny authentication.
+
+* **False Acceptance** (FAR)
+<br>When authentication is accepted when it should have been denied.
+
+* **False Rejection** (FRR)
+<br>When authentication is denied when it should have been accepted.
+
+* **Crossover Error Rate** (CER)
+<br>The point at which the FAR and FRR is equal. 
+
+## Multifactor Authentication (MFA) Factors and Attributes
+The combination of two or more types of authentication. The goal is to make it more difficult for attackers to obtain all the correct materials for authentication.
+
+### Factors
+* **Something You Know**
+<br>A piece of information that (hopefully) only you know. Examples of this includes passwords or answers to security questions.
+
+* **Something You Have**
+<br>An item that can be possessed physically. Can become lost or stolen. This includes physical devices like an app on a mobile device, or a Yubikey.
+
+* **Something You Are**
+<br>Refers to biometrics. A drawback with these is that they cannot be changed much or easily. 
+
+### Attributes
+Focuses on elements associated with the user.
+
+* **Somewhere You Are**
+<br>Use of GPS data as a factor in the authentication process.
+
+* **Something You Can Do**
+<br>A physical action that you perform uniquely, such as a signature or gait analysis.
+
+* **Something You Exhibit**
+<br>Could be a brainwave response to seeing a picture, or the results of a lie detector test. 
+
+* **Someone You Know**
+<br>Relates to the principle of having someone vouch for you. Electronically done though a chain of trust, where people digitally sign each other's keys.
+
+## Authentication, Authorization, and Accounting (AAA)
+* **Authentication**
+<br>Process of verifying an identity previously established in a computer system.
+
+* **Authorization**
+<br>Process of permitting or denying access to a specific resource. 
+
+* **Accounting**
+<br>Process of ascribing resource usage by account for the use of tracking utilization.
 
 # Ch.13 - Cybersecurity Resilience
 * ****
