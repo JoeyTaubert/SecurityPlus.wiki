@@ -453,31 +453,71 @@ Having another copy of something in case the original is lost or damaged.
 <br>All files and software are copied onto the storage media. Restoration involves copying all the files back to the system. Can take a lot of time.
 
 * **Differential**
-<br>Copies only the files that have changed since the last full backup. Requires a full backup. 
+<br>Copies only the files that have changed since the last full backup. Requires a full backup. To restore, you need the last full backup and the last differential backup. 
 
 * **Incremental**
-<br>
+<br>Copies only files that have changed since the last full or incremental backup. To restore, you need the last full backup and every incremental backup since the last full backup.
 
 * **Snapshot**
-<br>
+<br>A copy of a VM at a specific point in time. Copies the files that store the VM. Very easy to revert to a snapshot. 
 
-* ****
-<br>
+### Other Backup Concepts
+* **Tape**
+<br>A storage medium that stores data in one long tape, requiring the tape to physically move the tape to the data location.
 
-* ****
-<br>
+* **Disk**
+<br>A hard disk or solid state drive.
 
-* ****
-<br>
+* **Copy**
+<br>Simplest form of backing up data, but quickly breaks down as the data scales up. Useful in a pinch.
 
-* ****
-<br>
+* **Network Attached Storage** (NAS)
+<br>Use of a network connection to attach a single external storage device to a machine. 
 
-* ****
-<br>
+* **Storage Area Network** (SAN)
+<br>A network of multiple storage devices, much better suited for backups.
 
-* ****
-<br>
+* **Cloud**
+<br>Can be a convenient way to store backups over the web, but the vendor has control over the data.
+
+* **Image**
+<br>A specific backup file that captures the entire disk structure. 
+
+* **Online vs. Offline**
+<br>Online backups are those that are accessible via the Internet. Offline backups are those that are stored on an offline system or media.
+
+* **High Availability**
+<br>Refers to the ability to maintain the availability of data and operational processing despite a disruption.
+
+* **Fault Tolerance**
+<br>Refers to achieving high availability in the event of a technical fault.
+
+* **Restoration Order**
+<br>The idea that certain parts of a system should be restored first. For example, if it will take a day to restore the entire database, other faster functions should be restored first.
+
+## Nonpersistence
+Refers to system items that are not permanent and can change. An example would be the state of a VM, or the Windows Registry.
+
+* **Revert to Known State**
+<br>The process of restoring to a point where the system was known to be functioning properly.
+
+* **Last Known-Good Configuration**
+<br>An option in Windows that allows you to revert to a known state.
+
+* **Live Boot Media**
+<br>Booting to a flash drive that contains an image of the OS.
+
+## Diversity
+Having identical systems across the environment means that one fault will likely effect all similar devices. 
+
+* **Technologies**
+<br>Utilizing many different overlapping technologies (defense-in-depth) greatly improves chances of detecting a threat.
+
+* **Vendors**
+<br>Using different vendors with different approaches can make it more difficult for an adversary to beat security controls.
+
+* **Crypto**
+<br>Multiple secure cryptographic solutions should be configured and agreed upon by both servers and clients in an environment.
 
 # Ch.14 - Embedded and Specialized Systems
 * ****
