@@ -140,36 +140,138 @@ Generally, cloud computing makes the hardware setup process easier, although, th
 <br>A lightweight computer with limited resources. It primarily communicates with another machine, such as a server, to complete most of the processing work. 
 
 * **Containers**
-<br>
+<br>Mechanism where an OS may be shared and computing resources are separated. Allows for multiple instances of an application with very low overhead. Docker is a great example of this. Standardized by the Open Container Initiative (OCI). 
 
-* ****
-<br>
+* **Microservices/Application Programming Interface** (API)
+<br>An API is a way to specify how one interacts with a piece of software. For example, a web server using REST API has GET, POST, PUT, and DELETE methods. Microservices is a different architectural style in that a system is divided into a series of small modules that can be coupled together to produce a complete system, which allows for more rapid development and maintenance of code. 
 
-* ****
-<br>
+## Infrastructure as Code (IaC)
+Use of machine-readable definition files to manage and provision computer systems.
 
-* ****
-<br>
+* **Software Defined Networking** (SDN)
+<br>Allows for control over network hardware using software/programs. Separates the control and data aspects into separate layers.
 
-* ****
-<br>
+* **Network Function Virtualization** (NFV)
+<br>Allows for the virtualization of networking devices.
 
-* ****
-<br>
+* **Software-Defined Visibility** (SDV)
+<br>While a traditional firewall needs to be placed in line with the data flow, SDV allows the device to be placed elsewhere. Software is used to route traffic to the device as if it were physically placed in line. 
+
+## More Cloud Concepts
+
+* **Serverless Architecture**
+<br>A way to develop and run applications and services without owning and managing an infrastructure by using a cloud service provider.
+
+* **Services Integration**
+<br>Connection of infrastructure and software elements to provide specific services to a business entity. Instead of an organization developing their own integration, a provider may be able to offer the integration for a low cost. 
+
+* **Resource Policies**
+<br>Management of processing power, applications, security requirements, access control, etc. 
+
+* **Transit Gateway**
+<br>A network connection used to interconnect virtual private clouds (VPCs). Controls the communication between the organization's infrastructure and the cloud provider's network.
+
+## Virtualization
+Allows a computer to have more than one OS present and operating at the same time. Utilizes a hypervisor, which controls I/O and memory management. 
+
+* **Type I**
+<br>Runs directly on system hardware. ESXi is an example. Allows for many many VMs.
+
+* **Type II**
+<br>Runs on top of a host operating system. VMWare Workstation is an example. Allows for a few VMs.
+
+* **Virtual Machine Sprawl Avoidance**
+<br>Sprawl is the uncontrolled spreading and disorganization caused by lack of structure when many similar elements require management. Requires naming conventions and proper storage architectures to make finding a VM quick and efficient. 
+
+* **VM Escape Protection**
+<br>VM escape is where malware or an attacker escapes from the VM to the underlying OS. 
 
 # Ch.11 - Secure Application Development, Deployment, and Automation Concepts
+## Environment
+Separate computing areas designed to provide isolation between the functions of development, test, staging, and production.
 
+* **Development**
+<br>Sized, configured, and set up for developing applications and systems. Hardware does usually not need to be scalable. 
 
+* **Test**
+<br>Closely mimics the production environment so that systems and applications can be fully tested prior to deployment in production. 
+
+* **Staging**
+<br>An optional environment. Usually employed when an organization has multiple production environments. 
+
+* **Production**
+<br>Where the systems work with real data. By design, very few changes occur in production. Those that do need to pass through the change management process.
+
+* **Quality Assurance** (QA)
+<br>Common step in software manufacturing. Should come from the building phase, not inspection phase after the fact. 
+
+## Secure Application Development Concepts
+* **Provisioning and Deprovisioning**
+<br>Process of assigning and removing permissions from objects. For example, an application threat should only have elevated privileges while those privileges are required for operations. Once complete, the access should be revoked.
+
+* **Integrity Management**
+<br>Utilizing good codebase practice through version control via a directory of hash values that denote different versions of the codebase.
+
+## Secure Coding Techniques
+The secure development lifecycle (SDL) involves processes like input validation, error and exception handling, and XSS/XSRF mitigations. Also involves other general processes like security testing, fuzzing, and patch management.
+
+* **Normalization**
+<br>The process of converting user input to a consistent (canonical) form that can be processed. An example is converting a URL encoded string into its actual representations before processing. 
+
+* **Stored Procedures**
+<br>Precompiled methods of interfacing with database engines. Efficient, but not as flexible as parameterized queries or building SQL statements. Used in SQL, Java, C, etc.
+
+* **Obfuscation/Camouflage**
+<br>Does not work well in code, as eventually someone will need to read and modify the code. However, this works well for publicly exposed elements, such as server names. 
+
+* **Code Reuse and Dead Code**
+<br>Code reuse can save costs, but risk analysis should take place before making a decision. Dead code is code in a program that obtains results that are never used in the program. 
+
+* **Server-Side vs. Client-Side Execution and Validation**
+<br>Input validation on the client side is more efficient for a server, however, these requests can be modified in transit. This means that any critical value checks should always take place on the server side. 
+
+* **Memory Management/Memory Leak/Garbage Collection**
+<br>Memory management are the actions used to control assignment of memory to variables, and reclaiming it when no longer in use. A memory leak occurs when memory is mismanaged, resulting in a growing amount of memory being used. The garbage collector is the term for routinely reclaiming memory that is not needed by a program. Most newer programming languages automatically employ a garbage collector. 
+
+* **Use of Third-Party Libraries and Software Development Kits** (SDKs)
+<br>SDKs are packaged sets of software programs and tools for creating applications on vendor platforms. It is not valuable to code certain functions that have already been coded and debugged.
+
+* **Data Exposure**
+<br>The loss of control over data from an operational system. 
+
+* **Open Web Application Security Project** (OWASP)
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
 # Ch.12 - Authentication and Authorization
-
+* ****
+<br>
 
 # Ch.13 - Cybersecurity Resilience
-
+* ****
+<br>
 
 # Ch.14 - Embedded and Specialized Systems
-
+* ****
+<br>
 
 # Ch.15 - Physical Security Controls
-
+* ****
+<br>
 
 # Ch.16 - Cryptographic Concepts
+* ****
+<br>
