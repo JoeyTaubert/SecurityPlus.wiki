@@ -395,6 +395,87 @@ Focuses on elements associated with the user.
 <br>Process of ascribing resource usage by account for the use of tracking utilization.
 
 # Ch.13 - Cybersecurity Resilience
+## Redundancy
+Use of multiple independent elements to perform a critical function in case one element fails. 
+
+* **Geographic Dispersal**
+<br>Keep offsite backups of data so that if one site is hit with a physical disaster, the backups will be protected.
+
+### Disk
+Protection measures for data storage.
+
+* **Redundant Array of Inexpensive Disks Levels** (RAID)
+<br>RAID 0 - Striping - Increases access time by spreading data among multiple disks. Requires at least 2 drives.
+<br>RAID 1 - Mirroring - Protects data by making a copy of one disk on a second disk.
+<br>RAID 2 - Bit-Level ECC - Not used, but uses striping at the bit level (as opposed to the block level) so that data can be recovered if a disk is lost. Requires at least 3 disks.
+<br>RAID 3 - Byte-Striped with Error Check - Uses striping at the byte level so that data can be recovered if a disk is lost.
+<br>RAID 4 - Dedicated Parity Drive - Stripes data across several disks, and uses a drive for parity-based error checking.
+<br>RAID 5 - Block-Striped with Error Check - Commonly used, stripes data at the block level and spread parity data across the drives. Provides speed and reliability.  
+<br>RAID 6 - Duplication of parity data across disks. Can sustain 2 drive failures. Requires at least 4 drives.
+<br>RAID 10 - A stripe of mirrored drives. 
+
+* **Multipath**
+<br>When multiple connections are places between a storage device an a system. Provides redundancy in the event that one connection stops working.
+
+### Network
+Networks can be major points of failures, and should be architected accordingly. 
+
+* **Load Balancers**
+<br>Moves loads across a set of resources in an effort not to overload individual servers. Best for stateless systems.
+
+* **Network Interface Card Teaming** (NIC)
+<br>A technology employed that combines multiple NICs into one virtual NIC. Allows a server to benefit from load balancing, fault tolerance, and failover.
+
+### Power
+* **Uninterruptible Power Supply** (UPS)
+<br>Power supply systems that have a temporary battery backup in the event of a power failure. Usually allows for 20 minutes of runtime.
+
+* **Generator**
+<br>Backup generators are used to provide power when normal sources of electricity is lost. Usually powered by gas or diesel. Powers only necessary equipment.
+
+* **Dual Supply**
+<br>A system where two PSUs are used. In the case that one power supply is lost, the other continues to carry the load. Usually hot-swappable.
+
+* **Managed Power Distribution Units** (PDUs)
+<br>A device designed to handle the electrical power for server racks. Efficiently converts AC to DC and manages the heat produced, while also protecting the system from surges. 
+
+## Replication
+Having another copy of something in case the original is lost or damaged.
+
+* **Storage Area Network** (SAN)
+<br>A dedicated network that connects computers to storage elements. May have a higher data rate than the rest of the network. 
+
+* **Virtual Machine**
+<br>VM technologies can enable replication of processing units that can be manipulated between different computers. 
+
+## Backup Types
+* **Full**
+<br>All files and software are copied onto the storage media. Restoration involves copying all the files back to the system. Can take a lot of time.
+
+* **Differential**
+<br>Copies only the files that have changed since the last full backup. Requires a full backup. 
+
+* **Incremental**
+<br>
+
+* **Snapshot**
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 * ****
 <br>
 
