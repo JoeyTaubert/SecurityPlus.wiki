@@ -239,23 +239,46 @@ The secure development lifecycle (SDL) involves processes like input validation,
 * **Data Exposure**
 <br>The loss of control over data from an operational system. 
 
-* **Open Web Application Security Project** (OWASP)
-<br>
+* **Open Web Application Security Project** ([OWASP](https://owasp.org/))
+<br>A nonprofit foundation for improvement of web-based application software security. Contains useful guidelines for webapp development. Best known for the top ten list of software vulnerabilities.
 
-* ****
-<br>
+## Software Diversity
+Use of common methods in software will increase the likelihood that a common vulnerability will be shared. Having different components/software elements is known as software diversity.
 
-* ****
-<br>
+* **Compilers**
+<br>Compilers take computer programs written in a coding language and converts it to a set of codes that can run on system hardware. Compilers can manage memory, code efficiency, etc.
 
-* ****
-<br>
+* **Binaries and Binary Diversity**
+<br>Generally, the same set of instructions will be processed identically on two systems. To make attacker harder, randomization is needed in memory. Binary diversity is the creation of identically functioning binary images, but with slight variations in instances. This includes different locations in memory variables, different pointer offsets, and different layouts in computer memory. (See [MVEE](https://www.google.com/search?q=Multivariant+Execution+Environment+explained&rlz=1C1CHBF_enUS1003US1003&sxsrf=APwXEdeph-J1AHVXzGH-4h0Na2alK0ILFA%3A1687433613740&ei=jTGUZJXkLJykptQPr7KyoAw&ved=0ahUKEwjV3oOJ5Nb_AhUckokEHS-ZDMQQ4dUDCBA&uact=5&oq=Multivariant+Execution+Environment+explained&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIHCCEQoAEQCjoHCCMQigUQJzoHCAAQigUQQzoHCC4QigUQQzoICAAQigUQkQI6CwgAEIoFELEDEIMBOgsIABCABBCxAxCDAToKCAAQigUQsQMQQzoLCC4QrwEQxwEQgAQ6BQgAEIAEOgUILhCABDoHCAAQgAQQCjoTCC4QgwEQxwEQsQMQ0QMQgAQQCjoKCC4QgAQQsQMQCjoKCAAQgAQQsQMQCjoTCC4QgAQQsQMQgwEQxwEQ0QMQCjoNCC4QgAQQxwEQrwEQCjoTCAAQDRCABBCxAxCDARCxAxCDAToHCAAQDRCABDoTCC4QDRCABBCxAxCDARCxAxCDAToLCC4QigUQsQMQgwE6DQguEA0QgAQQsQMQsQM6CgguEA0QgAQQsQM6BQghEKABOgcILhANEIAEOhUILhANEIAEEJcFENwEEN4EEOAEGAE6BQghEKsCOgcIIxDqAhAnOhUIABADEI8BEOoCELQCEIwDEOUCGAI6FQguEAMQjwEQ6gIQtAIQjAMQ5QIYAjoICAAQgAQQsQM6CAguEIAEELEDOhEILhCABBCxAxCDARDHARDRAzoLCAAQgAQQsQMQyQM6CAgAEIoFEJIDOggIABCABBDJAzoICC4QsQMQgAQ6FgguELEDEIAEEJcFENwEEN4EEOAEGAE6DQgAEIAEELEDEIMBEAo6EAgAEA0QgAQQsQMQgwEQsQM6DQgAEA0QgAQQsQMQsQM6CggAEA0QgAQQsQM6DQgAEA0QgAQQsQMQgwE6CAgAEBYQHhAKOggIABAFEB4QDToICAAQCBAeEA06CggAEAgQHhANEA86CggAEB4QDRAPEAo6CAgAEIoFEIYDSgQIQRgAUABYjoQBYPaEAWgOcAB4AIABngGIAcglkgEENTEuNZgBAKABAbABFMABAdoBBggBEAEYFNoBBggCEAEYCw&sclient=gws-wiz-serp))
 
-* ****
-<br>
+## Automation/Scripting
+Also known as DevOps, or SecDevOps. Allows for continuous integration, delivery, and monitoring by enabling communication between product management, software development, and operations groups.  
 
-* ****
-<br>
+* **Automated Courses of Action**
+<br>Automation allows for more efficient distribution of work. Can remove manual labor costs while allowing personnel to focus on more valuable analysis work.
+
+* **Continuous Monitoring**
+<br>The technologies and processes employed to enable rapid detection of compliance issues and security risks. May feed alerts to personnel for review and action. 
+
+* **Continuous Integration**
+<br>Continually updating and improving the production codebase. Reducing code pushes from a few large updates to more smaller updates. This makes testing much easier as well. 
+
+* **Continuous Delivery**
+<br>Enables delivery of updates when they are ready rather than on a fixed release schedule. Operators still control the push to production.  
+
+* **Continuous Deployment**
+<br>Automatically applying updates to production environments. 
+
+## Other Automation Concepts
+* **Elasticity**
+<br>Characteristic that something is capable of change without breaking. Software should be able to run in many different environments without sacrificing security.
+
+* **Scalability**
+<br>Ability for software to process higher workloads on its current resources (scale up) or on additional resources (scale out). Brings up issues of synchronization, as a system is only as fast as its slowest link.
+
+* **Version Control**
+<br>Tracking of what version of a program is being worked on and/or used. 
+
 # Ch.12 - Authentication and Authorization
 * ****
 <br>
