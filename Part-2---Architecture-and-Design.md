@@ -520,8 +520,102 @@ Having identical systems across the environment means that one fault will likely
 <br>Multiple secure cryptographic solutions should be configured and agreed upon by both servers and clients in an environment.
 
 # Ch.14 - Embedded and Specialized Systems
-* ****
-<br>
+## Embedded Systems
+Computers that are an integral part of a larger system. Can be as simple as a microcontroller with a way to interface with it, or a combination of many microcontrollers. Generally are created to serve a single function. 
+
+* **Raspberry Pi**
+<br>A low-cost, single board computer that is capable of computing workloads and connecting to internet. The environment it is deployed into is the major risk factor.
+
+* **Field Programmable Gate Arrays** (FPGA)
+<br>Electronic circuits programmed to perform a specific function. Utilizes a matrix for configurable logic blocks (CLBs) to manage the logic of the circuit. More flexible, but not as fast as application-specific integrated circuits (ASICs), which are custom manufactured for specific design tasks.
+
+* **Arduino**
+<br>A controller designed to provide computer control to hardware projects without the overhead of a full computer, OS, etc. Interfaces with sensors and devices.
+
+## Supervisory Control and Data Acquisition/Industrial Control System (SCADA/ICS)
+Systems designed to control automated systems in cyber-physical environments. Usually includes a way for an operator to control the system called a human-machine interface (HMI). [Stuxnet](https://www.trellix.com/en-us/security-awareness/ransomware/what-is-stuxnet.html) was an attack against Iranian nuclear facilities.
+
+* **Facilities**
+<br>SCADA systems in facilities can be found controlling HVAC, water pumps, escalators/elevators, fire alarms, etc.
+
+* **Industrial**
+<br>In the context of SCADA systems, these would be found in environmental monitoring, security, fire alarms, etc.
+
+* **Manufacturing**
+<br>SCADA systems will generally control manufacturing equipment and machinery. Should be placed on a very strict network segment.
+
+* **Energy**
+<br>Electrical, chemical, petroleum, pipelines, nuclear, solar, hydrothermal, etc. 
+
+* **Logistics**
+<br>Transportation of materials. Sea, roads, rail, and air transport. 
+
+## Internet of Things (IoT)
+Term used for a wide range of devices that connect directly to the Internet to create a distributed sensor processing system for a specific function.
+
+* **Sensors**
+<br>Devices that measure something physical and return data that can be used by a system.
+
+* **Smart Devices**
+<br>Devices that use a microcontroller and an internet connection to perform extended functions.
+
+* **Wearables**
+<br>Devices that are meant to be worn on the body, such as watches, that tend to measure biometric signals such as heart rate and body movements.
+
+* **Facility Automation**
+<br>Sensors and controllers that use an "If This Then That" (IFTT) logic. For example, if the temperature rises above 70 degrees, power up the air conditioner.
+
+* **Weak Defaults**
+<br>A condition where default settings are generally known, leaving the system vulnerable to an attacker. 
+
+## Specialized Systems
+Systems designed for special purposes. For all of these systems, upgrading operating systems can be very difficult. They generally should not be placed on a network. If they need to be, they should be completely separate from all other computers. 
+
+* **Medical Systems**
+<br>Ranges from small implantable devices to large imaging machines. These devices can both measure vital signs, and control vital functions. These devices have a direct impact on a person's health. 
+
+* **Vehicle Systems**
+<br>Cars utilize a controller area network (CAN) to allow all microcontrollers to communicate with each other. However, it has been found that internet enabled cars are able to be completely controlled through the internet. 
+
+* **Aircraft Systems**
+<br>Aircraft also have many computer systems in them that need to be protected. 
+
+* **Smart Meters**
+<br>Also known as advanced metering infrastructure. Refers to meters in utilities, such as electric meters. 
+
+## Other Embedded Systems
+* **Voice over IP** (VoIP)
+<br>Transmission of voice communications over IP networks. Use of IP opens new risks like spoofing, which requires more authentication to thwart.
+
+* **Heating, Ventilation, Air Conditioning** (HVAC)
+<br>Connectivity between microcontrollers allows for efficient operations and reduced cost. However, these increase the attack surface for attackers, which can have major consequences. 
+
+* **Drones**
+<br>Also known as unmanned aerial vehicles (UAV). Higher end drones have internet connectivity, which enables remote control of the device.
+
+* **Multifunction Printers** (MFPs)
+<br>Combination of a printer, scanner, and fax machine. Utilized embedded processors to host a print server, manage printing, and allow network connectivity. [PrintNightmare](https://www.papercut.com/blog/print_basics/windows-print-nightmare-explained/)
+
+* **Real-Time Operating Systems** (RTOSs)
+<br>Designed for devices where the processing must occur in real time and data cannot be queued or buffered for any amount of time. Anti-lock brakes would need this type of embedded system.
+
+* **Surveillance Systems**
+<br>Includes IP cameras that utilize sensors, network stacks, and other computing features to provide a video stream. In some cases, these devices have a built-in VPN to protect the video stream.
+
+* **System on a Chip** (SoC)
+<br>A complete computer system miniaturized on a single IC. Designed to provide the full functionality of a computing platform on a single chip. May have memory separate. Common in mobile devices and tablets. 
+
+## Communication Considerations
+Relates to the networking needs for a system. Dependent on the range needed, data transfer needs, and with whom the communication will be with.
+
+* **5G**
+<br>Latest generation of mobile radio-based network. High bandwidth and low latency. Can get up to 20 Gbps download speeds.
+
+* **Narrow-Band Radio**
+<br>Significantly longer ranges while providing less bandwidth. Uses narrow-band frequencies.
+
+* **Baseband Radio**
+<br>Original bandwidth produced by a signal, typically 20-20,000 Hz. 
 
 * ****
 <br>
@@ -549,6 +643,11 @@ Having identical systems across the environment means that one fault will likely
 
 * ****
 <br>
+
+* ****
+<br>
+
+
 
 # Ch.15 - Physical Security Controls
 * ****
