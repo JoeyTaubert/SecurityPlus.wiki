@@ -523,6 +523,33 @@ Having identical systems across the environment means that one fault will likely
 * ****
 <br>
 
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 # Ch.15 - Physical Security Controls
 * ****
 <br>
