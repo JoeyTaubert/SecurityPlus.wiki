@@ -689,73 +689,133 @@ People on the ground is an important part of physical security. Includes guards,
 <br>Robots that patrol empty buildings and can detect the presence of unauthorized people. Can do basic guard work.
 
 * **Reception**
-<br>
+<br>Used as buffer zoned between different areas of a building. Acts as a visitor check in area for each section.
 
-* ****
-<br>
+* **Two Person Integrity/Control**
+<br>Having two people to perform a critical task or function allows for checks and balances. If one fails the other may be able to correct the error.
 
-* ****
-<br>
+## Locks
+Securing of a device or system so that only an authorized individual can access it.
 
-* ****
-<br>
+* **Biometrics**
+<br>Measurement of biological attributes to identify a party. In the context of physical security, can be used for accessing a building or, more commonly, mobile devices.
 
-* ****
-<br>
+* **Electronic**
+<br>Devices that impede a specific function unless a code is entered. Not susceptible to physical bypass, but can have vulnerabilities in the algorithm that updates the secret "combination."
 
-* ****
-<br>
+* **Physical**
+<br>Physical locks can be placed on objects so that only the person with the correct key can open it. Susceptible to physical manipulation. 
 
-* ****
-<br>
+* **Cable Locks**
+<br>Think bike locks. Can also be used to secure computers. 
 
-* ****
-<br>
+## Other Physical Security Concepts
+* **USB Data Blocker**
+<br>A device that blocks the data pins on a USB port so that someone with physical access to the computer can not transfer any data to it.
 
-* ****
-<br>
+* **Lighting**
+<br>Proper lighting is necessary for physical security. Intruders will lurk in dimly lit areas as there is a lesser chance of being observed.
 
-* ****
-<br>
+* **Fencing**
+<br>A physical barrier around a property. Can also be used indoors, commonly referred to as a cage.
 
-* ****
-<br>
+## Fire Suppression
+Systems designed to provide protection against the damage from a fire that spreads in a facility. They do not prevent the fire from occurring, but they attempt to stop them.
 
-* ****
-<br>
+* **Water-Based Fire Suppression Systems**
+<br>Sprinklers on the ceiling is a good example. Does not mix well with electronics.
 
-* ****
-<br>
+* **Clean-Agent Fire Suppression Systems**
+<br>Use of CO2, argon, or Inergen systems to put out a fire. These methods attempt to cut off oxygen from the fire. 
 
-* ****
-<br>
+* **Handheld Fire Extinguishers**
+<br>Class A: Common combustibles
+<br>Class B: Combustible liquids
+<br>Class C: Electrical
+<br>Class D: Flammable metals
 
-* ****
-<br>
+* **Fire Detection Devices**
+<br>Fire detectors are able to alert people to a fire before it spreads much. Two types are ionization (smoke disrupts transfer of ions/electricity) and photoelectric (smoke blocks light from a sensor). Another two types are heat activated and flame (infrared) activated. 
 
-* ****
-<br>
+## Sensors
+Enables the detection of specific physical elements.
 
-* ****
-<br>
+* **Motion Detection**
+<br>In an area where traffic is not expected, these devices can detect and alert to movement. Most are based on infrared radiation and can detect changes of a warm body moving.
 
-* ****
-<br>
+* **Noise Detection**
+<br>A sensor that listens for sounds. Ordinary things have specific spectral signatures that the sensor can be tuned to. For example, glass breaking has its own sound signature. 
 
-* ****
-<br>
+* **Proximity Reader**
+<br>Sensors that provide a signal at a specified distance.
 
-* ****
-<br>
+* **Moisture Detection**
+<br>A remote means of monitoring moisture levels from water leaks to humidity problems. 
 
-* ****
-<br>
+* **Cards**
+<br>Sensing cards can allow for automatic logging of entry and exit.
 
-* ****
-<br>
+* **Temperature**
+<br>Sensors that read the temperature of an area. Useful in server rooms.
 
-* ****
-<br>
+## More Physical Security Concepts
+* **Drones**
+<br>Can be used for monitoring/inspection. An example is an electric company that uses drones to inspect power lines. 
+
+* **Visitor Logs**
+<br>A record of who accessed a facility at what time. 
+
+* **Faraday Cages**
+<br>An enclosure of conductive material that is grounded. Can shield electronics from electromagnetic interference (EMI). 
+
+* **Air Gap**
+<br>The physical and logical separation of a network from other networks. Designed to prevent unauthorized data transfers to and from the network. However, data can be moved by other means. 
+
+* **Screened Subnet**
+<br>Previously known as a demilitarized zone (DMZ). It is a concept in networking to indicate a zone where access controls are not as strict as the inside of the network. 
+
+* **Protected Cable Distribution**
+<br>The process of protecting cables from physical damage by encasing it in a metal tube or concrete pipe. Also can involve shielding to prevent EMI. 
+
+## Secure Areas
+Areas where specific preventative measures are taken to control access.
+
+* **Air Gap**
+<br>Air-gapped networks do not have connections to outside networks. Extends to both physical, and wireless connections. Protects a computer or network from outside influences, or to keep data from leaving the system. 
+
+* **Vault**
+<br>A secured area designed to provide a specific level of security for what is stored inside. 
+
+* **Safe**
+<br>A physical storage device used to restrict access to an item to only authorized individuals that know the code. Next step up from secure cabinets or enclosures.
+
+* **Hot and Cold Aisles**
+<br>A method of laying out a data center where all intake fans on equipment face the cold aisle and all exhaust fans face the opposite aisle. The hot/cold air should never mix.
+
+## Secure Data Destruction
+Data destruction and media sanitization methods are important to prevent unauthorized people from accessing data. 
+
+* **Burning**
+<br>Process of shredding the drive, and then putting it into an incinerator. 
+
+* **Shredding**
+<br>The physical destruction of an item by tearing it into many small pieces. Commonly used for discarding important documents.
+
+* **Pulping**
+<br>Process by which paper fibers are suspended in a liquid an recombined into new paper. This removes all the ink from the paper.
+
+* **Pulverizing**
+<br>Physical destruction using excessive physical force to break an item into unusable pieces. Also applies to encrypting data on a drive, and then deleting the key. 
+
+* **Degaussing**
+<br>Process of magnetically destroying the data on a drive using a very strong magnetic field. 
+
+* **Purging**
+<br>A method of permanently removing data from a storage space so it can be reused. Instead of marking the data as deleted, the data is completely erased.
+
+* **Third-Party Solutions**
+<br>Vendors can offer cheap destruction of media. However, thorough contracts must be worked out, and the security of the vendor should be assessed properly. 
+
 # Ch.16 - Cryptographic Concepts
 * ****
 <br>
