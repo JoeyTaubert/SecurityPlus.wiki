@@ -652,19 +652,43 @@ Relates to the networking needs for a system. Dependent on the range needed, dat
 * **Bollards/Barricades**
 <br>Walls, fences, gates, and doors. Bollards are specifically concrete posts that prevent a vehicle from entering a specific area. 
 
-* ****
-<br>
+* **Access Control Vestibules**
+<br>Also known as a mantrap. Combats tailgating by only allowing one person through an entry point at a time. The second door remains locked until the first door is closed and locked.
 
-* ****
-<br>
+* **Badges**
+<br>Radio frequency identification (RFID) cards are a common implementation of badges. Allows a card to be swiped near a reader to unlock a door.
 
-* ****
-<br>
+* **Alarms**
+<br>Serves to alert operators to abnormal conditions. Sensors must be in place to detect these conditions and send a signal to the alarm. 
 
-* ****
-<br>
+* **Signage**
+<br>Informational devices that can be used to provide information about precautions in a certain area. Also informs people if an area is restricted. 
 
-* ****
+* **Industrial Camouflage**
+<br>The act of rendering an item not readily observable. Principle of hiding in plain sight. 
+
+* **Closed-Circuit Television** (CCTV)
+<br>Video surveillance systems that come in both networked and non-networked packages. IP-based CCTV systems are vulnerable to standard network attacks, such as DoS. 
+
+## Cameras
+Enables the re-creation of scenes at a later date. Especially useful as evidence in court. 
+
+* **Motion Recognition**
+<br>Technology that enables cameras to detect the presence of a person using infrared (IR) radiation. Cuts down on search time and recording space.
+
+* **Object Detection**
+<br>Technology that enables a camera to identify the object it is recording. 
+
+## Personnel
+People on the ground is an important part of physical security. Includes guards, lobby workers, and others. 
+
+* **Guards**
+<br>Employees hired to specifically monitor entrances and exits. Can maintain access logs of who is entering and leaving. 
+
+* **Robot Sentries**
+<br>Robots that patrol empty buildings and can detect the presence of unauthorized people. Can do basic guard work.
+
+* **Reception**
 <br>
 
 * ****
