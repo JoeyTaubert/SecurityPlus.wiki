@@ -615,44 +615,123 @@ Relates to the networking needs for a system. Dependent on the range needed, dat
 <br>Significantly longer ranges while providing less bandwidth. Uses narrow-band frequencies.
 
 * **Baseband Radio**
-<br>Original bandwidth produced by a signal, typically 20-20,000 Hz. 
+<br>Original bandwidth produced by a signal, typically 20-20,000 Hz. Requires encoding or modulation. In comparison, broadband radio bundles multiple signals together, and requires equipment on the receiving end to separate the signals.
 
-* ****
-<br>
+* **Subscriber Identity Module Cards** (SIM)
+<br>A device used to hold key information needed to conduct communications across telecommunication networks. Identifies users with other key information for billing purposes.
 
-* ****
-<br>
+* **Zigbee**
+<br>A low-power mesh radio service used to connect sensors and basic devices.
 
-* ****
-<br>
+## Constraints
+* **Power**
+<br>Power must come from a source such as the power grid, a battery, solar, etc. When power is lost, the device stops functioning. 
 
-* ****
-<br>
+* **Compute**
+<br>Directly intertwined with power consumption. Excess computing will waste power that may be needed. FPGAs and ASICs attempt to address this. 
 
-* ****
-<br>
+* **Network**
+<br>Network connectivity requires use of a receiver, which takes from computation capabilities and power. However, it is generally necessary for embedded systems such as IoT devices.
 
-* ****
-<br>
+* **Cryptographic Functions**
+<br>As it relates to embedded systems, lightweight cryptographic algorithms need to be used to preserve computing and power, while still providing confidentiality.
 
-* ****
-<br>
+* **Inability to Patch**
+<br>Rooted in design decisions, usually in single-purpose devices. Raspberry Pis and Arduinos tend to get updates, but single purpose IoT devices may not.
 
-* ****
-<br>
+* **Authentication**
+<br>Because embedded devices don't always work in the computer ecosystem, authentication can be overlooked. Weak default accounts on these devices can leave them open for attack. (Weak Defaults)
 
-* ****
-<br>
+* **Cost**
+<br>The functionality of a device must justify its cost. Keeping cost down is also a reason why security may be overlooked.
 
-* ****
-<br>
-
-
+* **Implied Trust**
+<br>Trust that has not been specifically set up, but still exists. A given in many specialized systems because they are not designed to operate in the general-purpose computing environment. Easier connectivity, easier attacking.
 
 # Ch.15 - Physical Security Controls
+* **Bollards/Barricades**
+<br>Walls, fences, gates, and doors. Bollards are specifically concrete posts that prevent a vehicle from entering a specific area. 
+
 * ****
 <br>
 
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
 # Ch.16 - Cryptographic Concepts
 * ****
 <br>
