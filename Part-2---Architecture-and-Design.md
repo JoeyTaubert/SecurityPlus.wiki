@@ -819,3 +819,6 @@ Data destruction and media sanitization methods are important to prevent unautho
 # Ch.16 - Cryptographic Concepts
 * ****
 <br>
+
+* ****
+<br>
