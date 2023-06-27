@@ -817,6 +817,58 @@ Data destruction and media sanitization methods are important to prevent unautho
 <br>Vendors can offer cheap destruction of media. However, thorough contracts must be worked out, and the security of the vendor should be assessed properly. 
 
 # Ch.16 - Cryptographic Concepts
+## General Cryptographic Concepts
+* **Plaintext**
+<br>Text in its raw form, like this GitHub page.
+
+* **Encrypting**
+<br>Hiding information to ensure nobody can read it except the individual the message was meant for.
+
+* **Cipher**
+<br>Shifting of letters to make text seemingly unreadable.
+
+* **Ciphertext**
+<br>Plaintext that has ben encrypted, commonly uses an algorithm and a key. 
+
+### Fundamental Methods
+Cryptography utilizes encryption to protect confidentiality, a hash for integrity, digital signatures to manage [nonrepudiation](https://csrc.nist.gov/glossary/term/non_repudiation#:~:text=NIST%20SP%20800%2D57%20Part,deny%20having%20process%20the%20information%20.), and other special techniques such as key exchanges.
+
+## General Cryptographic Concepts Continued
+* **Digital Signatures**
+<br>A cryptographic mechanism designed to demonstrate authenticity and identity associated with a message. Also protects integrity using PKI technology. 
+
+* **Key Length**
+<br>Some algorithms have fixed key lengths while some do not. Generally, a longer key is more secure, but takes more computing power to process.
+
+* **Key Stretching**
+<br>Process of adding iterative rounds of computation to a key to make it more secure. 
+
+* **Salting**
+<br>A high entropy piece of data that is added to a short piece of data before hashing. 
+
+* **Hashing**
+<br>Commonly used encryption methods used to represent text with a digest or fixed length string of characters, commonly called a message authentication code (MAC). Hash-based MAC (HMAC) is a hash function + a shared secret to generate the hash. A collision attack is where two messages have the same hash, which compromises the integrity of the message. 
+
+* **Key Exchange**
+<br>The process of sharing a key with the other party, which is very important in symmetric encryption. Out-of-band key exchange is when the key is not sent over the network. An in-band key exchange is when the key is sent over the network, susceptible to MITM attacks. An example of a in-band key exchange is a [Diffie-Helman key exchange](https://www.techtarget.com/searchsecurity/definition/Diffie-Hellman-key-exchange).
+
+* **Elliptic Curve Cryptography** (ECC)
+<br>[ECC](https://avinetworks.com/glossary/elliptic-curve-cryptography/) works on the basis of elliptic curves. The usefulness of this is that, given a line placed across the curve, adding the two points of intersection together will land you on a third spot on the curve. The equation does not take much computational power, making this a good fit for low power devices. Also useful in key exchanges. Also involves:
+* Elliptic Curve Diffie-Helman Ephemeral
+* Elliptic Curve Digital Signatures Algorithm
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 * ****
 <br>
 
