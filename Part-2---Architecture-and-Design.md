@@ -876,4 +876,4 @@ As it relates to preventing identical blocks of data from looking identical when
 <br>
 
 * **Counter Mode** (CTM)
-<br>Uses a "counter" function to generate a nonce that is used for each block encryption. Takes the nonce, encrypts it with the key, and then [XOR](https://www.101computing.net/xor-encryption-algorithm/) it with plaintext. Each block is done independently, which allows multithreading. GCM is an extension of CTM which adds authentication. 
+<br>Uses a "counter" function to generate a nonce that is used for each block encryption. Takes the nonce, encrypts it with the key, and then [XOR](https://www.101computing.net/xor-encryption-algorithm/) it with plaintext. Each block is done independently, which allows multithreading. [GCM](https://www.ibm.com/docs/en/zos/2.3.0?topic=operation-galoiscounter-mode-gcm) is an extension of CTM which adds authentication. 
