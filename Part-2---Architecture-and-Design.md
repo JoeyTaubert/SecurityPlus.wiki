@@ -904,20 +904,60 @@ Refers to a set of algorithms used together in cryptography. An example is TLS.
 <br>A set of algorithms that allows for data in use to be processed without the need to decrypt the data.
 
 ## Common Use Cases
-* ****
-<br>
+* **Low-Power Devices**
+<br>Portable devices will use solutions like ECC that require less computational power.
 
-* ****
-<br>
+* **Low-Latency Operations**
+<br>Operations that have extreme time constraints will use methods like stream ciphers.
 
-* ****
-<br>
+* **High-Resiliency Systems**
+<br>Systems that have the ability to resume normal operations after an external disruption will require cryptographic flexibility.
 
-* ****
-<br>
+* **Support for Confidentiality**
+<br>Protecting data from unauthorized reading.
 
-* ****
-<br>
+* **Support for Integrity**
+<br>Integrity of data is needed, especially during transfers of said data. Message authentication codes (MACs) supported by hash functions support integrity.
 
-* ****
-<br>
+* **Support for Obfuscation**
+<br>Protecting data from casual observation. 
+
+* **Supporting Authentication**
+<br>The ability of a cryptographic function that demonstrates the identity of a party. For example, validating that an entity has a specific private associated with a public key.
+
+* **Support for Nonrepudiation**
+<br>The ability of a cryptographic function to verify that a message has been sent and received so that either party cannot refute the sending or delivery of information.
+
+## Limitations
+* **Speed**
+<br>Generally, increased complexity leads to decrease in speed of encryption/decryption. ChaCha20 is a faster speed compared to AES.
+
+* **Key Size**
+<br>Longer keys take longer to generate, but are more secure.
+
+* **Weak Keys**
+<br>As it relates to the strength of the algorithm, even longer keys can be considered weak. This applies to DES, RC4, IDEA, Blowfish, and GMAC.
+
+* **Time**
+<br>As it related to brute forcing encryption with every possible key. If the time it takes to brute force an algorithm is longer than a human lifespan, it is generally considered secure. 
+
+* **Longevity**
+<br>The need to consider future advancements in computer when selecting a cryptographic algorithm. An algorithm that is very secure today may not be secure at all in 10 years.
+
+* **Predictability**
+<br>The randomness function of a cryptographic algorithm eliminates predictability. Knowing one number should not allow you to computer later numbers.
+
+* **Reuse**
+<br>Reusing cryptographic keys is a very bad practice. IVs should be long so that the chance that it repeats is very low. WEP was a victim of this.
+
+* **Entropy**
+<br>Measure of uncertainty or randomness associated with a series of values. Also measures how hard it would be to guess a value.
+
+* **Computational Overhead**
+<br>The amount of computing power that is required by an algorithm. 
+
+* **Resource vs. Security Constraints**
+<br>Revolves around questions of computing resources available and how secure the data needs to be.
+
+* **Weak/Depreciated Algorithms**
+<br>Algorithms that have been known to be susceptible to attacks, such as collision and brute force attacks, should never be used on real data.
