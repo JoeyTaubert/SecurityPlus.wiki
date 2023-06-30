@@ -833,7 +833,7 @@ Data destruction and media sanitization methods are important to prevent unautho
 ### Fundamental Methods
 Cryptography utilizes encryption to protect confidentiality, a hash for integrity, digital signatures to manage [nonrepudiation](https://csrc.nist.gov/glossary/term/non_repudiation#:~:text=NIST%20SP%20800%2D57%20Part,deny%20having%20process%20the%20information%20.), and other special techniques such as key exchanges.
 
-## General Cryptographic Concepts Continued
+## Cryptographic Concepts Continued
 * **Digital Signatures**
 <br>A cryptographic mechanism designed to demonstrate authenticity and identity associated with a message. Also protects integrity using PKI technology. 
 
@@ -866,6 +866,9 @@ Cryptography utilizes encryption to protect confidentiality, a hash for integrit
 * **Ephemeral Keys**
 <br>Cryptographic keys that are only used once after being generated. When used in a Diffie-Hellman scheme, it is called an Ephemeral Diffie-Hellman (EDH) key exchange, which provides perfect forward secrecy. (Also related to ECDHE above).
 
+* **Blockchain**
+<br>A list of records where each addition to the list is done by a cryptographic algorithm. Provides resistance to modification. Supports cryptocurrency, but more importantly, public ledgers (I think this relates to NFTs). 
+
 ## Modes of Operations
 As it relates to preventing identical blocks of data from looking identical when encrypted.
 
@@ -873,7 +876,48 @@ As it relates to preventing identical blocks of data from looking identical when
 <br>Authenticated encryption with associated data (AEAD) is a form of encryption that provides confidentiality and authenticity.
 
 * **Unauthenticated**
-<br>
+<br>Uses a non-identity-based source for the entropy element for subsequent blocks. In cipher block chaining (CBC), each block is XORed with the pervious ciphertext block before being encrypted. To obfuscate the first block, an IV is XORed against the first block. Cannot utilize multithreading, and a plaintext block can be recovered from two adjacent blocks of ciphertext ([POODLE attack on SSL](https://www.acunetix.com/blog/web-security-zone/what-is-poodle-attack/)).
 
 * **Counter Mode** (CTM)
 <br>Uses a "counter" function to generate a nonce that is used for each block encryption. Takes the nonce, encrypts it with the key, and then [XOR](https://www.101computing.net/xor-encryption-algorithm/) it with plaintext. Each block is done independently, which allows multithreading. [GCM](https://www.ibm.com/docs/en/zos/2.3.0?topic=operation-galoiscounter-mode-gcm) is an extension of CTM which adds authentication. 
+
+## Cipher Suites
+Refers to a set of algorithms used together in cryptography. An example is TLS.
+
+* **Block**
+<br>Block ciphers operate on data in a series of blocks, one block at a time. In TLS 1.3, this includes ciphers that can support AEAD operations, which rules of CBC versions of AES. 
+
+* **Stream**
+<br>Operates on streams of data. Takes place one byte at a time, and uses a XOR function with a pseudorandom key. 
+
+## More Cryptographic Topics
+* **Symmetric vs. Asymmetric**
+<br>Symmetric encryption is fast, but does not include perfect forward secrecy. Asymmetric encryption is slower, but does provide perfect forward secrecy. A common method of encryption utilizes asymmetric encryption to send a symmetric key securely. 
+
+* **Lightweight Cryptography**
+<br>A specialized suite of cryptographic algorithms that designed to operate on less powerful devices (IoT).
+
+* **Steganography**
+<br>Process of hiding data within other data. For example, hiding a text message inside an image, video, or audio file.
+
+* **Homomorphic Encryption**
+<br>A set of algorithms that allows for data in use to be processed without the need to decrypt the data.
+
+## Common Use Cases
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
