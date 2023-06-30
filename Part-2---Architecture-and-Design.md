@@ -850,27 +850,30 @@ Cryptography utilizes encryption to protect confidentiality, a hash for integrit
 <br>Commonly used encryption methods used to represent text with a digest or fixed length string of characters, commonly called a message authentication code (MAC). Hash-based MAC (HMAC) is a hash function + a shared secret to generate the hash. A collision attack is where two messages have the same hash, which compromises the integrity of the message. 
 
 * **Key Exchange**
-<br>The process of sharing a key with the other party, which is very important in symmetric encryption. Out-of-band key exchange is when the key is not sent over the network. An in-band key exchange is when the key is sent over the network, susceptible to MITM attacks. An example of a in-band key exchange is a [Diffie-Helman key exchange](https://www.techtarget.com/searchsecurity/definition/Diffie-Hellman-key-exchange).
+<br>The process of sharing a key with the other party, which is very important in symmetric encryption. Out-of-band key exchange is when the key is not sent over the network. An in-band key exchange is when the key is sent over the network, susceptible to MITM attacks. An example of a in-band key exchange is a [Diffie-Hellman key exchange](https://www.techtarget.com/searchsecurity/definition/Diffie-Hellman-key-exchange).
 
 * **Elliptic Curve Cryptography** (ECC)
 <br>[ECC](https://avinetworks.com/glossary/elliptic-curve-cryptography/) works on the basis of elliptic curves. The usefulness of this is that, given a line placed across the curve, adding the two points of intersection together will land you on a third spot on the curve. The equation does not take much computational power, making this a good fit for low power devices. Also useful in key exchanges. Also involves:
-* Elliptic Curve Diffie-Helman Ephemeral
-* Elliptic Curve Digital Signatures Algorithm
+* Elliptic Curve Diffie-Hellman Ephemeral (ECDHE)
+* Elliptic Curve Digital Signatures Algorithm (ECDSA)
 
-* ****
+* **Perfect Forward Secrecy**
+<br>A property of PKI in which a key derived from another key is not compromised, even if the originating key is compromised in the future.
+
+* **Quantum Cryptography and Quantum Key Distribution** (QKD)
+<br>Use of quantum computing hardware to perform encryption and decryption processes. Also involves QKD, which does not actually encrypt communication but provides a means for users to securely distribute keys for encryption.
+
+* **Ephemeral Keys**
+<br>Cryptographic keys that are only used once after being generated. When used in a Diffie-Hellman scheme, it is called an Ephemeral Diffie-Hellman (EDH) key exchange, which provides perfect forward secrecy. (Also related to ECDHE above).
+
+## Modes of Operations
+As it relates to preventing identical blocks of data from looking identical when encrypted.
+
+* **Authenticated**
+<br>Authenticated encryption with associated data (AEAD) is a form of encryption that provides confidentiality and authenticity.
+
+* **Unauthenticated**
 <br>
 
-* ****
-<br>
-
-* ****
-<br>
-
-* ****
-<br>
-
-* ****
-<br>
-
-* ****
-<br>
+* **Counter Mode** (CTM)
+<br>Uses a "counter" function to generate a nonce that is used for each block encryption. Takes the nonce, encrypts it with the key, and then [XOR](https://www.101computing.net/xor-encryption-algorithm/) it with plaintext. Each block is done independently, which allows multithreading. GCM is an extension of CTM which adds authentication. 
