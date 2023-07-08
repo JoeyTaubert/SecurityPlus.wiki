@@ -28,6 +28,12 @@ Protocols act as a common language, which allows components to communicate succe
 * **Hypertext Transfer Protocol over SSL/TLS** (HTTPS) (443/tcp)
 <br>Enables transmission of HTTP traffic over a TLS channel. Offers confidentiality and integrity.
 
+* **Post Office Protocol/Internet Message Access Protocol** (POP3/IMAP4) (110/tcp, 995/tcp (secure)) (143/tcp, 993/tcp (secure))
+<br>POP allows a client to download mail to the local machine. IMAP expands on this by allowing clients to retrieve email to multiple devices. 
+
+* **Simple Mail Transfer Protocol** (SMTP) (25/tcp, 587/tcp, 465/tcp (secure))
+<br>Typically used for clients to transmit emails to the mail (relay) server. Port 25 is used between servers, port 587 and port 465 are used when a client is involved.
+
 ## IPSec
 A suite of protocols for securely exchanging packets at the network layer. Provides services such as access control, connectionless integrity, traffic-flow confidentiality, rejection of replayed packets, data encryption, and data origin authentication. Can be used in transport or tunnel (see below). Has three modes of connection: host-to-server, server-to-server, and host-to-host. Also utilizes security associations (SAs) to describe a unidirectional combination of a specific algorithm and key selection.  
 
@@ -36,13 +42,6 @@ A suite of protocols for securely exchanging packets at the network layer. Provi
 
 * **Transport/Tunnel**
 <br>Transport mode encrypts only the data portion of a packet, which would allow an attacker to see the original IP header. Tunnel mode will encrypt the source and destination IPs along with the data. However, this can only be used between IPSec servers or routers.
-
-## More Secure Protocols
-* **Post Office Protocol/Internet Message Access Protocol** (POP3/IMAP4) (110/tcp, 995/tcp (secure)) (143/tcp, 993/tcp (secure))
-<br>POP allows a client to download mail to the local machine. IMAP expands on this by allowing clients to retrieve email to multiple devices. 
-
-* **Simple Mail Transfer Protocol** (SMTP) (25/tcp, 587/tcp, 465/tcp (secure))
-<br>Typically used for clients to transmit emails to the mail (relay) server. Port 25 is used between servers, port 587 and port 465 are used when a client is involved.
 
 ## Use Cases
 Use cases for protocols depend on the communication needs. 
