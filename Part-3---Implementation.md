@@ -116,49 +116,93 @@ A characteristic of the hardware, firmware, and software loaded during the booti
 <br>Also utilizes the Root of Trust, but instead of using signatures, uses a hash generated based on the process that have run. Stored in the Trusted Platform Module (TPM) platform configuration registers (PCRs).
 
 * **Boot Attestation**
-<br>
+<br>Reporting of the state of a system in respect to components and their relationship to the Root of Trust. This information can be used remotely by a server to either allow or block a device from network services, such as a VPN.
 
-* ****
-<br>
+## Database
+Most database schemes have built-in encryption which enables encryption of sensitive data, while leaving non-sensitive data in plaintext. Generally, speed impact is negligible. 
 
-* ****
-<br>
+* **Tokenization**
+<br>Process of substituting a value (token) for a sensitive data element. Allows for processing of the data without exposing that data. 
 
-* ****
-<br>
+* **Salting**
+<br>Process of adding a random element to a value before performing a mathematical operation (like hashing). This means that two users with the same password would have different password hashes.
 
-* ****
-<br>
+* **Hashing**
+<br>A one-way function that takes a data element and outputs a fixed-length stream that represents that data. 
 
-* ****
-<br>
+## Application Security
+Two types of applications, commercial and in-house. Commercial applications generally have vulnerabilities.
 
-* ****
-<br>
+* **Input Validation**
+<br>Process of checking an input for expected values before use. Filters out attacks.
 
-* ****
-<br>
+* **Secure Cookies**
+<br>Cookies are text files sent with every request to a website. They help with functions like maintaining state, preferences, usage parameters, etc. They have an attribute called the _secure attribute_ which instructs the browser and server to only communicate over HTTPS.
 
-* ****
-<br>
+* **HTTP Headers**
+<br>There are many different headers that are used to control options and features of HTTP. Some security related response headers can be used to make the connection more secure. They could also be forged by attackers to manipulate the security settings of the session.
 
-* ****
-<br>
+* **Code Signing**
+<br>Application of a digital signature to code, which allows the end user to verify the integrity of the code. Also provides evidence of the source of the software.
 
-* ****
-<br>
+* **Allow List**
+<br>Lists of applications that are allowed to run on the OS.
 
-* ****
-<br>
+* **Block List**
+<br>A list noting which applications should not be allowed to run on a system. 
 
-* ****
-<br>
+* **Secure Coding Practices**
+<br>Involves proper handling of configurations, errors and exceptions, and inputs. Part of the software development life cycle methodology (SDLM).
 
-* ****
-<br>
+* **Static Code Analysis**
+<br>When code is examined without being executed. Can be performed by humans, but usually is automated. Searches through the code for weakness and vulnerabilities in syntax, use of libraries and function calls, and rules and semantics associated with logic and calls. 
 
-* ****
-<br>
+* **Dynamic Code Analysis**
+<br>When code is examined while the software is executed, either on a target system or an emulated system. Particularly important on embedded systems. 
+
+* **Fuzzing**
+<br>A brute force method of addressing input validation issues. Uses a large number of inputs to determine which causes problems. Can be used against network protocols, file protocols, and web protocols.
+
+## Hardening
+* **Open Ports and Services**
+<br>Any service that is not going to be used on a system should be disabled, and the ports should be blocked by the firewall.
+
+* **Registry**
+<br>A repository of all information related to configurations of the OS and applications. Editing can be limited by group policy. Changes should also be monitored and logged. Additionally, periodic backups of the registry should be kept in a secure location.
+
+* **Disk Encryption**
+<br>Encryption of the data that is stored on a disk so that if it is stolen the attacker cannot read the information. Also makes use of the TPM PCR.
+
+* **OS**
+<br>Updates and patches should be applied whenever and wherever possible on phones, computers, and any other device with an OS. Least privilege should be used, and users should use strong passwords as well. 
+
+* **Patch Management**
+<br>The process used to maintain systems in an up-to-date fashion, including all required patches.
+* Hotfix - Usually a small software update designed to address a specific problem. Also usually in reaction to a discovered major vulnerability.
+* Patch - A larger software update that can address several of many software problems. Also can provide enhancements or additional capabilities.
+* Service Pack - A large collection of patches or hotfixes rolled into a single package. Designed to bring a system up to the latest known-good level in one big update.
+
+* **Third Party Updates**
+<br>A vendor that provides services that check for updates and even may update the applications for you. Important to make sure that all of your applications are covered in the agreement, and that all applications are properly enrolled in their program.
+
+* **Auto-Update**
+<br>A function that many software vendors have implemented into their products that allows them to install updates automatically. 
+
+## Self-Encrypting Drive/Full Disk Encryption (SED/FDE)
+Methods of implementing cryptographic protection on hard drives and other storage media. Makes data on a machine inaccessible to anyone who has stolen the device, unless they are able to successfully authenticate.
+
+* **Opal**
+<br>A hardware based standard for implementing FDE and SED. Encryption keys are stored in the hard drive controller, and are never loaded into system memory. 
+
+## Root of Trust, TPM, and Sandboxing
+* **Hardware Root of Trust**
+<br>The concept that if one has trust in a source's specific security functions, security can be promoted to higher layers of a system. Usually implemented in hardware that is isolated from the OS and the rest of the system. This would include TPM chips, signed Boot ROM. Also used to check the integrity of the BIOS and subsequent software and firmware loads.
+
+* **Trusted Platform Module**
+<br>A hardware solution on a motherboard that assists with key generation and storage, as well as random number generation. Keys stored here are separate from typical software channels, making it harder to access. Also supports other security functions through platform configuration registers (PCRs). These are cryptographically protected locations for critical information, such as data that forms the basis of the Root of Trust.
+
+* **Sandboxing**
+<br>The quarantine or isolation of a system from its surroundings. Used by programs with a high risk surface. Limits interactions with CPU and memory. Prevents issues with the sandboxed application from spilling onto the OS and other applications on the system.
 
 # Ch.19 - Secure Network Design
 * ****
