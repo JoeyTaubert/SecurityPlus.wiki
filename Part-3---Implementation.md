@@ -205,6 +205,20 @@ Methods of implementing cryptographic protection on hard drives and other storag
 <br>The quarantine or isolation of a system from its surroundings. Used by programs with a high risk surface. Limits interactions with CPU and memory. Prevents issues with the sandboxed application from spilling onto the OS and other applications on the system.
 
 # Ch.19 - Secure Network Design
+## Load Balancing
+A fault-tolerance method for mission-critical devices that moves a load across multiple servers so that one device is not overloaded.
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 * ****
 <br>
 
