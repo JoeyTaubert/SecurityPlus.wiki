@@ -77,6 +77,86 @@ Use cases for protocols depend on the communication needs.
 <br>Managing data elements by node can be achieved with LDAP/LDAPS.
 
 # Ch.18 - Host and Application Security
+## Endpoint Protection
+The concept of extending the security perimeter to the devices that are connecting to the network.
+
+* **Antivirus**
+<br>A product designed to identify and remove malicious programs, macros, and files. There are two main types of antivirus scanning:
+* Signature-Based Scanning - Utilizes a large dictionary of signatures of known malicious files. Compares these against files on the endpoint to determine if a file is malicious.
+* Heuristic Scanning/Analysis - Utilizes a weight-based or rule-based system to identify a anomalous activity on a system. In weight-based, the AV will rate any suspicious activity, and if it exceeded a predefined threshold, it is treated as malicious. Rule-based methods will compare activity against predefined rules, and if the suspicious activity matches any of these rules, it is treated as malicious.
+
+* **Anti-Malware**
+<br>Malware is a different threat than a virus, however the defenses are the same. This is why it is generally bundled into antivirus software.
+
+* **Endpoint Detection and Response** (EDR)
+<br>An integrated solution that combines antivirus, anti-malware, software patching, firewall, and DLP solutions. As it relates to a centralized management platform, this is called unified endpoint management (UEM).
+
+* **Data Loss Prevention** (DLP)
+<br>A solution used to prevent sensitive data from leaving the network without notice. Endpoints will generally report file activity to a centralized server, which can be used to monitor activity on sensitive data. 
+
+* **Next-Generation Firewall** (NGFW)
+<br>A firewall that utilizes rulesets that go beyond source and destination IP address. Inspects the actual traffic, and the content of that traffic, to compare against a ruleset. The challenge with rulesets in any product is the diligence required to update.
+
+* **Host-Based Intrusion Detection System** (HIDS)
+<br>Used to detect undesired network traffic moving to and from the host. HIDSs can be more specific in identifying real threats to the system, while ignoring non-threats. However, it does not take any action.
+
+* **Host-Based Intrusion Prevention System** (HIPS)
+<br>A HIDS with additional components that would permit automatic response to a detected threat. Could range from dropping a packet to killing a connection. 
+
+* **Host-Based Firewall**
+<br>A software firewall on the host OS that examines a combination of IP addresses and port numbers to determine if a packet should be blocked or allowed.
+
+## Boot Integrity
+A characteristic of the hardware, firmware, and software loaded during the booting process that it has not been tampered with. This can include hardware, BIOS, other firmware, and hypervisor software.
+
+* **Boot Security/Unified Extensible Firmware Interface** (UEFI)
+<br>UEFI addresses boot integrity by implementing Secure Boot. This ensures that only signed drivers and OS loaders can be invoked. The BIOS checks the loader, the loader checks the kernel objects for valid digital signatures. Another feature of UEFI is the Root of Trust, which ensures that the BIOS cannot undergo an unauthorized change, which utilizes a cryptographic key. 
+
+* **Measured Boot**
+<br>Also utilizes the Root of Trust, but instead of using signatures, uses a hash generated based on the process that have run. Stored in the Trusted Platform Module (TPM) platform configuration registers (PCRs).
+
+* **Boot Attestation**
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 * ****
 <br>
 
