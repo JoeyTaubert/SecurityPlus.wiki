@@ -267,7 +267,121 @@ Technology that allows for two networks to connect securely across an unsecure s
 <br>A site-to-site network connects two networks together over the Internet or another public network. Remote access is when an encrypted tunnel is used to form a connection between a user and a remote network. This has a similar effect to plugging directly into the network.
 
 * **IPSec**
-<br>A set of protocols developed to securely exchange layer 3 packets. Once a connection is established, it is possible to tunnel across lower layers. IPSec was designed to provide access control, connectionless integrity, traffic-flow confidentiality, rejection of replayed packets, data security (encryption), and data-origin authentication. See [IPSec]() above for more.
+<br>A set of protocols developed to securely exchange layer 3 packets. Once a connection is established, it is possible to tunnel across lower layers. IPSec was designed to provide access control, connectionless integrity, traffic-flow confidentiality, rejection of replayed packets, data security (encryption), and data-origin authentication. See [IPSec](https://github.com/JoeyTaubert/SecurityPlus/wiki/Part-3---Implementation#ipsec) above for more. One thing to add is that tunnel and transport mode can be used at the same time, but slightly complicated and outside the scope of Sec+.
+
+* **SSL/TLS**
+<br>An application of encryption technology developed for transport-layer protocols across the Web (protects web traffic). Uses PKI methods to exchange a symmetric key. TLS is the accepted standard today, although the term SSL is still used. Does not have a port because, generally, protocols have implemented a "secure" version that runs on a specific port (i.e. HTTPS runs on 443/tcp).
+
+* **HTML5**
+<br>The current version of the hypertext markup language standard. Developed to handle the modern web content of audio and video, and to enhance the ability of the browser to function without add-ins like Flash, Java, and browser helper objects. HTML5 adds the ability to connect to a VPN by implementing a secure HTML5-based remote access solution.
+
+* **Layer 2 Tunneling Protocol** (1701/udp)
+<br>L2TP is a implementation on hardware like routers that enables the creation of a VPN. Found in Microsoft's Routing and Remote Access Service (RRAS). Some of its expansions include the ability to concentrate VPN traffic over high-bandwidth lines, use of IPSec and encryption protocols, and it can use AAA services like RADIUS AND TACACS+.
+* History: Came from the Layer 2 Forwarding (L2F) protocol, which was built by Cisco to address issues with Point-to-Point Tunneling Protocol (PPTP), which was designed around Point-to-Point Protocol (PPP).  
+
+## DNS
+A protocol for the translation of names into IP addresses. Utilizes a hierarchy of servers across the internet to retrieve results. For generic lookups, 53/udp is used. For zone transfers, 53/tcp is used.
+
+* **DNSSEC** (53/tcp)
+<br>Extensions to DNS that enables origin authentication, authenticated denial of existence and data integrity, all through cryptography. Does not provide availability or confidentiality. This is because DNSSEC responses are authenticated, but not encrypted. Generally uses TCP because the window size of 4096 bytes are needed over the UDP maximum of 512. 
+
+## Network Access Control (NAC)
+Management and review of endpoints as they connect to the network on a case-by-case basis. Based on the idea that each connection added to a network increases risk. There are two technologies at the moment, although neither is widely implemented:
+* Microsoft's Network Access Protection (NAP): Uses dedicated servers to measure the system health of the connecting machine. Is the machine patched and updated, does it have AV, does it comply?
+* Cisco's Network Admission Control (NAC): Uses a dedicated server to enforce policies chosen by the network administrator, as well as other details like if software is up-to-date, and the security posture of the connection machine.
+
+* **Agent and Agentless**
+<br>As it relates to NAC, an agent is code that is stored on the host machine for activation and use when the machine attempts to connect to the network. An agentless solution stores this code on the network, which will be loaded into a system's memory for perform its checks. Agentless NAC can be implemented through AD, or an IPS. 
+
+## In/Out of Band Management
+* **In-Band Management**
+<br>Network management of a system where the management channel is the same channel as the data channel. Simplistic, but relies that the data channel is flowing properly.
+
+* **Out of Band Management**
+<br>Network management of a system where the management channel is a separate channel from the data channel. Allows for active management of a device.
+
+## Port Security
+A capability provided by switches that enables control of which devices and how many of them are allowed to connect via each port on a switch through the use of MAC addresses (also, see MAC Filtering below).
+* Static Learning: A specific MAC address is assigned to a port.
+* Dynamic Learning: Allows the switch to learn MAC addresses when they connect.
+* Sticky Learning: Allows the switch to learn MAC addresses when they connect, but also stores the information in persistent memory. The effect is that an attacker should not be able to change settings just by power cycling the switch.
+
+* **Broadcast Storm Prevention** (Flooding)
+<br>Flood guards are used to mitigate flood attacks. They monitor the traffic rate and percentage of bandwidth occupied by broadcast, multicast, and unicast traffic. Based on this analysis, an attack can be detected and traffic can be blocked. Applies to ICMP/ping floods/smurf attacks, SYN floods, and other traffic flooding.
+
+* **Bridge Protocol Data Unit Guard** (BPDU Guard)
+<br>Spanning Tree Protocol (STP) uses Bridge Protocol Data Units (BPDUs) packets to function. Attackers can send multiple BPDUs to a switch to force recalculations, which can lead to DoS. A BPDU guard can be used to detect and drop these packets.
+
+* **Loop Prevention**
+<br>Layer 2 has no countdown like TTL to drop looping packets. However, Spanning Tree Protocol (STP) is a good loop prevention mechanism that acts to trim connections that are not part of the spanning tree connecting all of the nodes.
+
+* **Dynamic Host Configuration Protocol Snooping** (DHCP Snooping)
+<br>A defense against DHCP spoofing (rogue DHCP server). Utilizes a rouge DHCP device that examines DHCP responses at the switch level, and does not forward the response if it is from an unauthorized DHCP server. 
+
+* **MAC Filtering**
+<br>Selective admission of packets based on a list of approved MAC addresses. Used on switches as a method of authentication.
+
+## Network Appliances
+Machines that provides services across a network.
+
+* **Jump Servers**
+<br>A hardened system on a network specifically used to access devices in a separate security zone (ex. screened subnet).
+
+### Proxy Servers
+A device that takes requests from a client system and forwards them to the destination server on behalf of the client. Can be used to filter out undesirable traffic traffic and prevent employees from accessing certain websites (control and filter outbound requests).
+
+* **Forward**
+<br>A forward proxy will forward requests to servers based on defined parameters (externally facing). Examples would be to bypass firewall restrictions, act as a (malicious) cache server, and change your IP address (before NAT was adopted).
+
+* **Reverse**
+<br>A reverse proxy is usually installed on the server side of a network connection (internally facing), like in front of a group of web servers. It will intercept incoming requests, and perform functions on that traffic such as traffic filtering, SSL/TLS decryption, serving of common static content, and load balancing.
+
+### Network Based Intrusion Detection System/Network Based Intrusion Prevention System (NIDS/NIPS)
+NIDSs are designed to detect, log, and respond to unauthorized network or host use, both in real time and after the fact. NIPSs have extra functionality that can take direct action to block an attack with predefined actions. Some components of an NIDS include:
+* Traffic Collector: Collects activity/events for the IDS to examine. Can copy traffic off the network as well (sniffer).
+* Analysis Engine: Examines collected traffic by comparing it to known patterns of suspicious or malicious activity store in the signature database.
+* Signature Database: A collection of patterns and definitions of known suspicious activity.
+* User Interface and Reporting: The mechanism where a user can interact and operate the IDS.
+
+* **Signature Based**
+<br>This NIDS model relies on signatures of malicious activity for detection. Low false-positive rate, but must keep signatures up to date.
+
+* **Behavior**
+<br>A behavioral model relies on a collected set of data considered "normal behavior." High false-positive rate, but can detect zero-day attacks. 
+
+* **Heuristic**
+<br>The heuristic model uses AI to detect malicious traffic. This can enable detection of traffic that varies slightly from any signatures or "normal behavior" traffic.
+
+* **Anomaly**
+<br>Also relies on a "normal behavior" data set to identify suspicious traffic. Can use AI to build some of these triggers.
+
+* **Inline/In-Band vs. Passive/Out-of-Band**
+<br>In-band NIDS uses an inline sensor that makes and enacts decisions quickly. An out-of-band NIDS uses a passive sensor, which allows for detection in a wider array of traffic types, but does have some delay in reporting.
+
+## More Network Security Concepts
+* **Hardware Security Module** (HSM)
+<br>A dedicated USB or network device used to manage or store encryption keys. Can also assist in cryptographic operations like encryption, hashing, or applying digital signatures. 
+
+* **Sensors**
+<br>As it relates to network security, devices that capture data and act upon it. There is a wide array of sensors with functionalities like reporting on observations, creation of an event based on readings, and some can even take action based on predefined rules.
+
+* **Collectors**
+<br>A sensor or concentrator (combination of sensors) that collects data for processing by other systems.
+
+* **Aggregators**
+<br>A device that takes multiple inputs and combines them into a single output.
+
+## Firewalls
+A hardware product, software product, or combination of both with the purpose of enforcing a set of network security policies across network connections. Security policies are the rules that define what traffic is permissible and what traffic is to be denied.
+
+* **Web Application Firewall** (WAF)
+<br>A device that performs restrictions based on rules associated with HTTP/HTTPS traffic on a granular level. Technically considered a content filter. Can be used to protect websites from common attacks like XSS, fuzzing, and buffer overflow. Also, with proper credentials, can do TLS inspection.
+
+* **Next-Generation Firewalls** (NGFWs)
+<br>Firewalls that employ stateful packet filtering, that is, analysis beyond just IP address and port number. 
+
+* **Stateful Packet Inspection**
+<br>A property of NGFWs. They can keep track of the state associated with a communication, and can make decisions based on behaviors that do not align with that state (i.e. block a response packet that was received before one was expected).
 
 * ****
 <br>
@@ -292,6 +406,16 @@ Technology that allows for two networks to connect securely across an unsecure s
 
 * ****
 <br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 
 # Ch.20 - Wireless Security
 * ****
