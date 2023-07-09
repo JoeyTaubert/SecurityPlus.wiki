@@ -383,39 +383,48 @@ A hardware product, software product, or combination of both with the purpose of
 * **Stateful Packet Inspection**
 <br>A property of NGFWs. They can keep track of the state associated with a communication, and can make decisions based on behaviors that do not align with that state (i.e. block a response packet that was received before one was expected).
 
-* ****
-<br>
+* **Stateless Packet Inspection**
+<br>A property of typical network firewalls that filters traffic based on IP addresses and ports.
 
-* ****
-<br>
+* **Unified Threat Management** (UTM)
+<br>A marketing term for all-in-one devices designed for network security. Combines switching, firewall, IDS/IPS, anti-malware, anti-spam, content filtering, and traffic shaping. Generally placed at the edge of the network. In this fashion, however, it could be a single point of failure (SPOF).
 
-* ****
-<br>
+* **Network Address Translation Gateway** (NAT Gateway)
+<br>A device that is implemented as the default gateway for endpoints to perform NAT functions. Three types of NAT:
+* Static NAT: Maps a private IP to a public IP.
+* Dynamic NAT: Maps a private IP to a public IP grabbed from a configured pool of registered public IPs.
+* Port Address Translation (PAT): Maps many private IPs to the same public IP. The device handling PAT will replace the source (private) IP with the NAT (public) IP, and replace the source port field with a port that is from an available connection pool. This is recorded so the process can be reversed upon receiving a response.
 
-* ****
-<br>
+* **Content/URL Filter**
+<br>Used to limit specific types of content across the Web to users. Utilizes a set of predefined rules to make decisions. A problem with these is that sometimes the blocking can be too broad. 
 
-* ****
-<br>
+## Even More Secure Network Design Concepts
+* **Access Control List** (ACL)
+<br>Can be applies to file systems, network access, and operating systems. In the context of network security, ACLs can control who gets to change network configurations, who can pass through specific network devices/firewalls, and many other decisions.
 
-* ****
-<br>
+* **Route Security**
+<br>While the route a packet takes is not directly under your control, protocols like BGP, IS-IS, OSPF, EIGRP, and RIPv2 do have functionalities that can provide extra route security.
 
-* ****
-<br>
+* **Quality of Service** (QoS)
+<br>Use of specific technologies on a network to guarantee the network's ability to manage traffic based on a variety of indicators. This device can ensure that traffic that is time sensitive (i.e. video) takes precedence over other traffic that is not as sensitive (i.e. loading a website).
 
-* ****
-<br>
+* **Implications of IPv6**
+<br>Some good and some bad
+* End-to-End Encryption: Good for confidentiality, bad for network monitoring.
+* Secure Neighbor Discovery (SEND) Protocol: Alleviates ARP poisoning attacks.
+* No need for NAT/new protocols: The large address space eliminates the need for NAT. Additionally new protocols like ICMPv6, DHCPv6, and others means that networks will need to undergo some redesigning. In a majority of cases, these protocols are completely new.
 
-* ****
-<br>
+* **Port Spanning/Port Mirroring**
+<br>Most enterprise switches have the ability to copy the activity of ports through a Switch Port Analyzer (SPAN), aka port mirror. This technology has issues with large amounts of data.
 
-* ****
-<br>
+* **Port Taps**
+<br>Uses a separate device called a test access port (TAP), which is a passive signal-copying mechanism installed between two points on the network. Is not effected by large amounts of traffic. These devices can also be used by attackers to conduct MITM attacks.
 
-* ****
-<br>
+* **Monitoring Services/Network Security Monitoring** (NSM)
+<br>Network security monitoring is the process of collecting and analyzing network data to detect unauthorized activity. Serves to detect a failure, rather than provide preventative protections.
 
+* **File Integrity Monitoring**
+<br>A series of internal processes that can validate the integrity of OS and application files. Generally involves checking hashes of installed programs/packages/files against the known correct value. Can be automated with tools. In Windows, you can check system files with <code>sfc /scannow</code>. In Linux, you can run <code>debsums</code>.
 
 # Ch.20 - Wireless Security
 * ****
