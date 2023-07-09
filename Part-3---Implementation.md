@@ -207,6 +207,77 @@ Methods of implementing cryptographic protection on hard drives and other storag
 # Ch.19 - Secure Network Design
 ## Load Balancing
 A fault-tolerance method for mission-critical devices that moves a load across multiple servers so that one device is not overloaded.
+
+* **Active/Active**
+<br>When all load balancers are active. Allows for high performance, but if one fails, traffic will surge to the remaining load balancers. It would be a good idea to have a standby system as a backup.
+
+* **Active/Passive**
+<br>In this scheme, one load balancer is actively taking on traffic, while a passive load balancer is ready to step in if the primary system fails. This works to eliminate a single point of failure (SPOF).
+
+### Scheduling
+As it relates to load balancing, this is one of a few algorithms that a load balancer will use to decide which machine will receive the request. 
+
+* **Affinity**
+<br>Affinity-based scheduling is designed to keep a host connected to the same server across a session. This requires the load balancer to keep track of the session. One example where this is used is web applications.
+
+* **Round-Robin**
+<br>Round-robin scheduling is designed to send each new request to the next server in rotation. In this algorithm, all requests are sent to servers in equal amounts, regardless of server load.
+
+* **Weighted Round-Robin**
+<br>Round-robin scheduling that takes into account server load or other criteria when sending new requests.
+
+### More Load Balancing Concepts
+* **Virtual IP**
+<br>Allows for multiple systems to be reflected back as a single IP, usually so a cluster of servers can easily be referenced.
+
+* **Persistence**
+<br>A condition of load balancing where a system connects to the same target server in a load-balanced environment. See affinity-based scheduling above.
+
+## Network Segmentation
+Configuration of networking devices to limit traffic access across different parts of a network. Generally, similar devices with similar connectivity needs are placed on a segment together.
+
+* **Virtual Local Area Network** (VLAN)
+<br>Behaves as a physical LAN, but is controlled using switches and software. Allows for significant network flexibility, scalability, and performance. Also makes administration easier.
+
+* **Screened Subnet (Previously Known as Demilitarized Zone)**
+<br>A zone between the untrusted Internet and the internal network. A screened subnet utilizes an outer and inner firewall at both egress points, which would enable detailed monitoring of the traffic coming through. Servers placed on a screened subnet (generally servers that offer internet-facing services such as web, email, or remote access) should be assumed as compromised. OS hardening should take place on these devices to reduce functionality, and therefore, the attack surface.
+
+* **East-West Traffic**
+<br>Traffic flowing within a network. In comparison, north-south traffic would be traffic flowing from the internal network to an external network.
+
+* **Extranet**
+<br>A semiprivate network that uses common network technologies (HTTP, FTP, etc.) to share information and provide resources to external business partners. Requires proper firewall management, remote access, encryption, authentication, and secure tunnels across public networks.
+
+* **Intranet**
+<br>A network similar to that of an extranet, but lies completely inside the trusted area of the network. This content is generally not available over the internet, unless data is duplicated to an internet-facing machine, or information is placed on an extranet.
+
+* **Zero Trust**
+<br>A security model that is centered on the belief that every request should not be trusted until authentication and authorization is verified.
+
+## Virtual Private Network (VPN)
+Technology that allows for two networks to connect securely across an unsecure stretch of network by tunneling across intermediate connections. Some protocols that enable this type of communication are L2TP, SSL/TLS, SSH, and the IPSec suite. This works because only the endpoints of the VPN are able to decrypt the packets that are sent. 
+
+* **Always On**
+<br>A VPN implementation that avoids the need for the end user to run a command, program, or other necessary setup step. The connection parameters are pre-established, and automation is used to configure any necessary settings once the client is connected to a network. 
+
+* **Split Tunnel vs. Full Tunnel**
+<br>A split tunnel solution only routes some information through the encrypted tunnel, removing some bottlenecks with slowness that may come with encryption. A full tunnel solution sends all data through the encrypted tunnel.
+
+* **Remote Access vs. Site-to-Site**
+<br>A site-to-site network connects two networks together over the Internet or another public network. Remote access is when an encrypted tunnel is used to form a connection between a user and a remote network. This has a similar effect to plugging directly into the network.
+
+* **IPSec**
+<br>A set of protocols developed to securely exchange layer 3 packets. Once a connection is established, it is possible to tunnel across lower layers. IPSec was designed to provide access control, connectionless integrity, traffic-flow confidentiality, rejection of replayed packets, data security (encryption), and data-origin authentication. See [IPSec]() above for more.
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 * ****
 <br>
 
