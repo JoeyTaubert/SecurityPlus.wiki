@@ -477,16 +477,29 @@ Standards used to describe cryptographic methods and implementations used to ens
 * Open System authentication is a WEP concept that involves sharing of a secret key based on the SSID. If the client is able to match the SSID with the AP, it is given an authentication code that can be used for that session.
 
 * **Wi-Fi Protected Setup** (WPS)
-<br>Was developed for easy connection of devices to Wi-Fi networks through the push of a button and a 8 digit PIN. Uses a series of EAP messages that have been shown to be susceptible to brute force attacks. This would reveal the PIN and subsequently the WPA/WPA2 password.
+<br>Was developed for easy connection of devices to Wi-Fi networks through the push of a button and a 8 digit PIN. Uses a series of EAP messages that have been shown to be susceptible to brute force attacks. This would reveal the PIN and subsequently the WPA/WPA2 password. For this reason it should be disabled.
 
 * **Captive Portals**
-<br>
+<br>Use of an HTTP client to handle authentication on a wireless network. Commonly seen on public hotspots. 
 
-* ****
-<br>
+## Installation Considerations
+* **Site Surveys**
+<br>Involves several steps of mapping the floor plan, testing for RF interference, testing for RF coverage, and analyzing material via software. Additionally, after deploying APs, the site should be surveyed again using a heat map to see the real signal strength vs. the predicted. This technique can also be used for auditing and finding rogue devices.
 
-* ****
-<br>
+* **Heat Maps**
+<br>A map of wireless signal coverage and strength as it relates to the floor plan. Created by a Wi-Fi analyzer. 
+
+* **Wi-Fi Analyzer**
+<br>An RF device used to measure signal strength and quality. Can also be used to determine channel interference.
+
+* **Channel Overlays**
+<br>The concept that 2.4 GHz networks all fall between 2400 MHz and 2500 MHz. In this 100 MHz range, there are 11 channels that have some overlap. Routers have an auto function to avoid high congestion channels, however, most organizations use channels 1, 6 and 11. 
+
+* **Wireless Access Point Placement** (WAP Placement)
+<br>WAPs should be placed so that signal bleed is reduced. Additionally, they should be placed so the entire building is covered internally. Other considerations of throughput, power availability, and network availability should be planned for as well.
+
+* **Controller and Access Point Security**
+<br>Physical and logical security. WAPs should be placed in physically secure locations. Additionally, secure methods like WPA2/WPA3 and EAP-TTLS should be used.
 
 # Ch.21 - Secure Mobile Solutions
 * ****
