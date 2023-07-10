@@ -427,6 +427,64 @@ A hardware product, software product, or combination of both with the purpose of
 <br>A series of internal processes that can validate the integrity of OS and application files. Generally involves checking hashes of installed programs/packages/files against the known correct value. Can be automated with tools. In Windows, you can check system files with <code>sfc /scannow</code>. In Linux, you can run <code>debsums</code>.
 
 # Ch.20 - Wireless Security
+## Cryptographic Protocols
+Standards used to describe cryptographic methods and implementations used to ensure interoperability between different vendor's equipment. WEP was first used, which uses a cipher (RC4 stream) to encrypt data flowing across the network. WPA took this further by adding Temporal Key Integrity Protocol (TKIP), which utilizes a secret password, the MAC address, and an IV to create a different encryption key for each packet.
+
+* **Wi-Fi Protected Access 2** (WPA2)
+<br>Also known as 802.11i, it uses 802.1x to provide authentication, and uses Advanced Encryption Standard (AES) for encryption (block cipher). Specifies the use of the Counter Mode with CBC-MAC Protocol (Cipher Block Chaining-Message Authentication Codes Protocol, or CCMP). 
+* WPA2-Personal (PSK): Generates the encryption key based on the pre-shared key and the SSID
+* WPA2-Enterprise: Generates the encryption key based on 802.1x, which leads to a stronger key
+
+* **Wi-Fi Protected Access 3** (WPA3)
+<br>Instead of a PSK, it uses Simultaneous Authentication of Equals (SAE), which makes simple passwords harder to break. Integrates with backend authentication infrastructure like RADIUS servers. Also can use elliptic curve DH key exchanges and Digital Signature Algorithm (DSA) to provide fast and strong authentication (forward secrecy). Other cryptographic improvements include:
+* Authenticated Encryption: GCMP-256 (256-bit Galois/Counter Mode Protocol)
+* Key Derivation and Confirmation: HMAC-SHA-384 (384-bit Hashed Message Authentication Code with Secure Hash Algorithm)
+* Key Establishment and Authentication: ECDH and ECDSA (Elliptic Curve Diffie-Hellman exchange and Elliptic Curve Digital Signature Algorithm using a 384-bit elliptic curve)
+* Robust Management Frame Protection:   BIP-GMAC-256 (256-bit Broadcast/Multicast Integrity Protocol Galois Message Authentication Code)
+
+* **Counter Mode/CBC-MAC Protocol** (CCMP/Counter Mode with Cipher Block Chaining-Message Authentication Code Protocol)
+<br>CCMP is a data encapsulation encryption mechanism designed for wireless. The mode in which the AES cipher is used to provide message integrity. Requires specific hardware.
+
+* **Simultaneous Authentication of Equals** (SAE)
+<br>A password-based key exchange method developed for mesh networks. Secure against passive monitoring, as it uses the Dragonfly protocol for the exchange. Creates a cryptographically strong shared secret using a zero-knowledge key generation method. 
+
+## Authentication Protocols
+* **Extensible Authentication Protocol** (EAP)
+<br>A wireless authentication protocol that expands on Point-to-Point Protocol (PPP). Can support multiple authentication mechanisms such as tokens, smart cards, certificates, one-time passwords, and public key encryption authentication. 
+
+* **Protected Extensible Authentication Protocol** (PEAP)
+<br>Encapsulates EAP in a TLS tunnel for protection.
+
+* **Extensible Authentication Protocol Flexible Authentication via Secure Tunneling** (EAP-FAST)
+<br>Cisco standard that builds on LEAP that passes a Protected Access Credential (PAC) that is used to establish a TLS tunnel. 
+
+* **EAP-TLS**
+<br>Open standard that uses TLS to secure the authentication process. This commonly requires implementation of client-side certificates, which means an attacker must also possess the key for the client-side certificate to break the TLS channel.
+
+* **EAP-Tunneled TLS** (EAP-TTLS)
+<br>The server still authenticates to the client with a certificate, but it tunnels the client side of the authentication. This allows for legacy authentication protocols like Password Authentication Protocol (PAP), Challenge-Handshake Authentication Protocol (CHAP), MS-CHAP, and MS-CHAP-V2. Protects from MitM, and does not require client-side certificates.
+
+* **IEEE 802.1x**
+<br>An authentication standard for port-based authentication services between a user and an authorization device, like an edge router. Commonly used on WAPs before admitting a device to the wireless network. For wireless authentication, either uses 802.11i (WPA2) or EAP-TLS or PEAP-TLS.
+
+* **Remote Authentication Dial-in User Service Federation** (RADIUS Federation)
+<br>RADIUS federation allows users to use their normal credentials across trusted networks. For example, a user can use their organization credentials to access resources on another (trusted) organization's network.
+
+## Methods
+* **WPA2 PSK vs. Enterprise vs. Open**
+* In PSK mode, the key should be at least 20 random characters to mitigate brute forcing. 
+* Enterprise mode usually employs 802.1x and a RADIUS authentication server which allows for a username and password method alongside NAC integration. 
+* Open System authentication is a WEP concept that involves sharing of a secret key based on the SSID. If the client is able to match the SSID with the AP, it is given an authentication code that can be used for that session.
+
+* **Wi-Fi Protected Setup** (WPS)
+<br>Was developed for easy connection of devices to Wi-Fi networks through the push of a button and a 8 digit PIN. Uses a series of EAP messages that have been shown to be susceptible to brute force attacks. This would reveal the PIN and subsequently the WPA/WPA2 password.
+
+* **Captive Portals**
+<br>
+
+* ****
+<br>
+
 * ****
 <br>
 
