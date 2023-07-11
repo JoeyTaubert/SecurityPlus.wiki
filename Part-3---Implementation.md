@@ -751,13 +751,53 @@ Because the network perimeter has almost completely disappears, there are some e
 * **Open Systems Interconnection Layers** (OSI Layers)
 <br>Today's attacks are conducted at higher layers of the OSI model that only next-generation firewalls (NGFWs) and secure web gateways (SWGs) can detect. In combination with security orchestration, automation, and response (SOAR) frameworks, these tools can be very effective.
 
-* ****
-<br>
-
 # Ch.23 - Identity and Account Management Controls
 * ****
 <br>
 
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+* ****
+<br>
 # Ch.24 - Implement Authentication and Authorization
 * ****
 <br>
