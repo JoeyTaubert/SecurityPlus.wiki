@@ -502,6 +502,111 @@ Standards used to describe cryptographic methods and implementations used to ens
 <br>Physical and logical security. WAPs should be placed in physically secure locations. Additionally, secure methods like WPA2/WPA3 and EAP-TTLS should be used.
 
 # Ch.21 - Secure Mobile Solutions
+## Connection Methods and Receivers
+* **Cellular**
+<br>Use of mobile telephony circuits (3G, 4G, LTE, 5G) for wireless connection. Robust infrastructure has been deployed across the world, but may lack in remote areas.
+
+* **Wi-Fi**
+<br>Radio communications on the 2.4 GHz or 5 GHz frequency. 
+
+* **Bluetooth**
+<br>Short to medium range, low-power wireless protocol that operates at 2.4 GHz. 
+
+* **Near Field Communication** (NFC)
+<br>Set of wireless technologies that enables smartphones and other devices to establish radio communication within 10 cm. Seen in mobile payment systems (tap to pay).
+
+* **Infrared** (IR)
+<br>A band of electromagnetic energy that is invisible to the human eye. Does not penetrate through solid walls. This has actually been used for exchanging data between wireless peripherals and mobile devices. Also can be used to connect nodes in a network configuration, but it is slow.
+
+* **Universal Serial Bus** (USB)
+<br>The standard for connecting devices with cables. Also used for flash memory-based storage devices.
+
+* **Point-to-Point**
+<br>Communication with one endpoint at each end, a single transmitter talking to a single receiver. An example of this would be Bluetooth.
+
+* **Point-to-Multipoint**
+<br>Multiple receivers for a transmitted signal. 
+
+* **Global Positioning System** (GPS)
+<br>A series of satellites that provides nearly global coverage of highly precise time signals that, via triangulation, can provide a precise location in all three dimensions. Operates on the 6 GHz band. Enables geolocation and geofencing.
+
+* **Radio Frequency Identification** (RFID) 
+<br>Tags used to hold and transmit information in a wide arrange of use cases. They generally don't need to be physically out to work, just within a range (from centimeters to 200 meters, depending on the tag type). Some security standards that apply are ISO/IEC 18000 and ISO/IEC 29167 for cryptography, and ISO/IEC 20248 for digital signatures. Susceptible to eavesdropping/sniffing, cloning, and replay attacks. 
+
+## Mobile Device Management (MDM)
+A marketing term for a collective set of commonly employed protection elements associated with mobile devices. Enforces policies like:
+* Strong passwords
+* Encryption of data on device
+* Device locking after a certain period of time
+* Enrollment
+* Provisioning
+* Updating
+* Tracking
+* App management
+* Capability to remotely lock a device
+* Capability to wipe the device remotely or after a certain number of failed logins
+
+* **Application Management**
+<br>Method of managing the installation, updating of software. Apple and Android have built-in operations as part of their operating systems to integrate with MDMs.
+
+* **Content Management**
+<br>The set of actions used to control content issues, such as what content is available, and to what apps the content is available to. 
+
+* **Remote Wipe**
+<br>The ability to wipe and restore a device to factory settings remotely. Can lead to data loss of pictures and files, but safer than allowing an attacker infinite time to break encryption.
+
+* **Geofencing**
+<br>Use of GPS and/or RFID technology to create a virtual fence around a particular location and detect when mobile devices cross the fence. Can be turned off on the device by turning off location services.
+
+* **Geolocation**
+<br>Tracking the movement and location of mobile devices.
+
+* **Screen Locks**
+<br>This refers to password locking a device, either with a PIN, biometrically, or an actual password.
+
+* **Push Notification Services**
+<br>Services that deliver information to mobile devices without a specific request from the device. Usually used by apps to indicate that content has been updated.
+
+* **Passwords and PINs**
+<br>Common security mechanisms used to secure mobile devices from unauthorized use.
+
+* **Biometrics**
+<br>Used across mobile devices in different ways. They should be considered a convenience factor as things like facial recognition have been proven to be bypassable.
+
+* **Context-Aware Authentication**
+<br>Use of contextual information as ground to permit or deny access to a resource. Could include who the user is, what machine they are connected to, how the connection was made, etc.
+
+* **Containerization**
+<br>Method of dividing a device into a series of containers. These can divide the personal data from the work data. They can also separate applications, or really anything else on the device.
+
+* **Storage Separation**
+<br>A logical separation of storage, sometimes referred to as virtual containers. Should be used to contain and handle corporate or sensitive data.
+
+* **Full Device Encryption** (FDE)
+<br>Mobile device equivalent of full disk encryption (also FDE). 
+
+## Managing Mobile Device Risk
+* **MicroSD Hardware Security Module** (MicroSD HSM)
+<br>A MicroSD HSM is an HSM in a MicroSD form factor. Provides for portable storage of cryptographic keys. The MicroSD is loaded with an application that manages the typical HSM functions, like backup, restore, and other PKI functions.
+
+* **MDM/Unified Endpoint Management** (UEM)
+<br>Unified enterprise solution that includes all endpoints such as PCs, laptops, phones, tablets, wearables, etc.
+
+* **Mobile Application Management** (MAM)
+<br>Controls the deployment, updating, and configuration of vendor provided or in-house applications on devices. 
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 * ****
 <br>
 
