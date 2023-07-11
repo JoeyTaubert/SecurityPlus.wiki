@@ -666,6 +666,91 @@ There are a few different mobile device deployment models based on how security 
 <br>VDI eliminates the need to give out or ship laptops to employees. The enterprise can set up a virtual desktop environment that is security compliant and spins up instances of machines as needed. These can be accessed through a virtual connection or remote desktop connection. 
 
 # Ch.22 - Implementing Cloud Security
+## Cloud Security Controls
+Cloud security controls are shared between the user and the cloud provider. There are various levels of shared responsibilities in different cloud models. These responsibilities are defined in a service agreement with the cloud provider.
+
+* **High Availability Across Zones** (HA Across Zones)
+<br>Use of redundant hardware and software in separate availability zones (AZ) in a cloud model to provide nearly full-time availability. Additionally, the failover process should be built across zones so an application can switch zones if needed.
+
+* **Resource Policies**
+<br>Controlled by policies that essentially act as an authorization model for the cloud. Resource policies define the groups, resources allowed, and integration with the IAM solution.
+
+* **Secrets Management**
+<br>Policies and procedures for securing data in the cloud through protection like encryption and integration with IAM. Also involves controlling encryption keys.
+
+* **Integration and Auditing**
+<br>Relates to assessing the implementation of security controls on the cloud platform. Audits attempt to address these issues along with the specific issues that come up in cloud environments. Can also involve data security requirements like SOC 2, HITRUST, PCI, and FedRAMP. 
+
+### Storage
+Security considerations for cloud storage are based on the same considerations for on-site storage. Permissions, encryption, and replication are all major factors.
+
+* **Permissions**
+<br>Usually controlled via IAM systems. This handles the permissions for data access, modification, etc.
+
+* **Encryption**
+<br>Data stored in the cloud should be encrypted, and the keys should be under the control of the enterprise. 
+
+* **Replication**
+<br>Data replication in the cloud can be shared across many systems for purposes of availability, backups, performance, etc. This eliminates a single point of failure.
+
+* **High Availability**
+<br>High availability storage is made possible through the use of multiple physical systems working together to ensure data is redundantly and resiliently stored.
+
+### Network
+Most cloud services are offered through a network controlled by the cloud service provider (CSP). 
+
+* **Virtual Networks**
+<br>Most networking in the cloud involves a virtual network overlayed on top of a physical network. This gives user's control to manipulate the network, without changing the underlying network. Can include software-defined networking (SDN) and network function virtualization (NFV) to make it easier to perform the desired networking tasks in the cloud.
+
+* **Public and Private Subnets**
+<br>The cloud is commonly seen using public facing subnets for its functions. However, private subnets can still be used in cloud, they just require a cloud-based IAM system to determine who is authorized to access what system.
+
+* **Segmentation**
+<br>Network process of separating network elements into segments and regulating traffic between these segments. On the extreme side, there is microsegmentation, which is an element of zero-trust.
+
+* **API Inspection and Integration**
+<br>API content inspection is an active measure to prevent errors from propagating through a system and causing issues with other systems.
+
+### Compute
+Security requirements need to be addresses as data comes and goes from the compute element of a cloud system.
+
+* **Security Groups**
+<br>Sets of rules and policies associated with a cloud instance. Includes network/firewall rules, IAM/permissions rules, etc. The main principle at play is that it is easier to place users in groups to do checks, rather than do checks on the permissions of each user.
+
+* **Dynamic Resource Allocation**
+<br>The capability of a cloud environment to scale resources up or down on the fly based on the current load. Saves costs during times of decreased load.
+
+* ***Instance Awareness*
+<br>A property of firewalls, secure web gateways, and cloud security access brokers (CASBs). Instance awareness determines if the next system in a communication chain is legitimate or not. 
+
+* **Virtual Private Cloud Endpoint** (VPC Endpoint)
+<br>Allows connections to a from a virtual private cloud instance to other resources without going out over the Internet. They are virtual elements, so they can scale, are redundant, and highly available. Like a secure tunnel for the VPC.
+
+* **Container Security**
+<br>The process for implementing security tools and policies to ensure a container is running as expected. Containers have all of the necessary OS elements to run an application. The packaging of the application into one operational unit is called a manifest.
+
+## Solutions
+* **Cloud Security Access Broker** (CASB)
+<br>A security policy enforcement point placed between cloud service consumers and providers to manage security policies while cloud-based resources are accessed. Can be on-premise or cloud-based. 
+
+* **Application Security**
+<br>The security itself does not change, but who does the security can vary. If the enterprise has agreed to do the security, it is very similar to an on-premise application. If the cloud provider is securing the application, auditing should be done to ensure the security was applied correctly. The cloud service agreement is important to understand.
+
+* **Next-Generation Secure Web Gateway** (SWG)
+<br>A network security service located between the users and the Internet. SWGs inspect web requests against policy to ensure malicious apps and websites are blocked and inaccessible. Includes URL filtering, application control, data loss prevention, antivirus, and HTTPS inspection. It is next-generation due to its ability to analyze at the application layer.
+
+### Firewall Considerations in a Cloud Environment
+Because the network perimeter has almost completely disappears, there are some extra firewall considerations that need to be taken.
+
+* **Cost**
+<br>Cost considerations for a cloud environments should include security functions as well. If the firewall is not built into the environment, considerations should be made to provide your own. 
+
+* **Need for Segmentation**
+<br>Segmentation allows for more security checks between critical elements of a system. Critical data should be segmented from the network and only a small group of users should be allowed to access it. Firewalls are used to create these segments should be managed closely as part of the cloud service agreement.
+
+* **Open Systems Interconnection Layers** (OSI Layers)
+<br>Today's attacks are conducted at higher layers of the OSI model that only next-generation firewalls (NGFWs) and secure web gateways (SWGs) can detect. In combination with security orchestration, automation, and response (SOAR) frameworks, these tools can be very effective.
+
 * ****
 <br>
 
