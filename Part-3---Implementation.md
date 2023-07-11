@@ -595,20 +595,75 @@ A marketing term for a collective set of commonly employed protection elements a
 * **Mobile Application Management** (MAM)
 <br>Controls the deployment, updating, and configuration of vendor provided or in-house applications on devices. 
 
-* ****
-<br>
+* **Security Enhanced Android** (SEAndroid)
+<br>A mobile version of SELinux that enforced mandatory access control (MAC) over all processed, even processes running with root privileges. Its core principle is default denial.
 
-* ****
-<br>
+## Enforcement and Monitoring Items
+* **Third-Party Application Stores**
+<br>This would be the App Store and the Play Store. Applications add risk to an enterprise device and should be managed so non-standard applications cannot be downloaded.
 
-* ****
-<br>
+* **Rooting/Jailbreaking**
+<br>A process where the user escalates their privilege level and bypasses the OSs limitations. Because the OS controls have been circumvented, it opens the device up to even more vulnerabilities. Rooting commonly refers to Android, while Jailbreaking refers to Apple.
 
-* ****
-<br>
+* **Sideloading**
+<br>Process of adding applications to a mobile device without the use of the authorized app store. The risk is that the app has not gone through proper screening.
 
-* ****
-<br>
+* **Custom Firmware**
+<br>Firmware for a device that has been altered from the original factory settings. Added functionality, but if done improperly, can introduce security holes.
+
+* **Carrier Unlocking**
+<br>The process of breaking the lock to a single carrier on a device. Usually achieved by inputting a special key sequence to unlock the device.
+
+* **Firmware OTA Updates** (over-the-air)
+<br>Process for updating the firmware on a device.
+
+* **Camera Use**
+<br>Photos contain metadata with GPS information, among other things. Corporations should be aware of the legal implications as well.
+
+* **Short Message Service/Multimedia Message Service/Rich Communication Services** (SMS/MMS/RCS)
+<br>Text communications should be addressed in a security policy. RCS is the new features of text that handle video, audio, stickers, groups, etc.
+
+* **External Media**
+<br>An item or device that can store data. These devices can have their data exfiltrated, or be sources of delivering malware to the enterprise. A policy needs to identify where these devices exist and where they should be banned. Furthermore, this needs to be enforced.
+
+* **USB On-The-Go** (USB OTG)
+<br>A standard for mobile devices that facilitates connections between a mobile device and other devices. Allows for switching of which way power flows, as well as adding peripherals and other devices.
+
+* **Recording Microphone**
+<br>Policies should be developed for where these should be used/allowed and where they should not be used.
+
+* **GPS Tagging** (Geotagging)
+<br>The functionality that when a photo is taken by a camera, GPS data is saved in the metadata. Should be turned off unless it is actually needed.
+
+* **Wi-Fi Direct/Ad Hoc**
+<br>In Wi-Fi Direct, two Wi-Fi devices connect to each other in a single hop (i.e. a device connects to a WAP). In Ad Hoc, multiple devices connect to each other in a way that they can all communicate to each other.
+
+* **Tethering**
+<br>Connecting a device to a mobile device for the purpose of sharing the network access.
+
+* **Hotspot**
+<br>Refers to the specific network equipment, an endpoint for a wireless solution, or the physical area that connectivity has been provided. 
+
+* **Payment Methods**
+<br>Mobile devices now have payment capabilities through NFC and should be considered in a security policy.
+
+## Deployment Models
+There are a few different mobile device deployment models based on how security and policies will be enforced, and what devices are supported.
+
+* **Bring Your Own Device** (BYOD)
+<br>When employees use their personal devices for workplace purposes. It is less cost for the organization, but limits the corporate control that can be put on a device.
+
+* **Corporate-Owned, Personally Enabled** (COPE)
+<br>Employees are given a mobile device by the corporation, but are permitted to use it for personal uses. Allows for security control over the device while addressing user concerns of personal functionality.
+
+* **Choose Your Own Device** (CYOD)
+<br>The device is still owned by the organization, but the user gets to choose the preferred device.
+
+* **Corporate Owned, Business Only** (COBO)
+<br>The company supplies the device and it is restricted to company-only use. This requires employees to carry two devices, but provides the best control over the device.
+
+* **Virtual Desktop Infrastructure** (VDI)
+<br>VDI eliminates the need to give out or ship laptops to employees. The enterprise can set up a virtual desktop environment that is security compliant and spins up instances of machines as needed. These can be accessed through a virtual connection or remote desktop connection. 
 
 # Ch.22 - Implementing Cloud Security
 * ****
