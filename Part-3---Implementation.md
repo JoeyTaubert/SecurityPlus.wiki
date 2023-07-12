@@ -837,7 +837,24 @@ Policies that ensure necessary steps are taken to enact a secure password soluti
 <br>When an account is put into a disabled state is can no longer be accessed. This is preferred over deletion because deleting an account could result in permission and ownership problems.
 
 # Ch.24 - Implement Authentication and Authorization
-* ****
+## Authentication Management
+* **Password Keys**
+<br>The master key to the password vault, which would be used to encrypt and decrypt the rest of the passwords.
+
+* **Password Vaults**
+<br>Software mechanisms designed to manage the problem of users having a different password for each system. Additionally, these can be built into the OS, like keychain for macOS. OS-based vaults are considered more secure than browser vaults.
+
+* **Trusted Platform Module** (TPM)
+<br>A hardware solution on the motherboard that assists with cryptographic key generation and storage, and random number generation. It is not assessable via normal channels through software, and is physically separate from the hard drive.
+
+* **Hardware Security Module** (HSM)
+<br>A device used to manage or store encryption keys. Also assists with encryption, hashing, or applying digital signatures. 
+
+* **Knowledge-Based Authentication**
+<br>When identify of a user is verified through a piece of common knowledge. 
+
+## Authentication Protocols
+* **Extensible Authentication Protocol** (EAP)
 <br>
 
 * ****
@@ -885,8 +902,6 @@ Policies that ensure necessary steps are taken to enact a secure password soluti
 * ****
 <br>
 
-* ****
-<br>
 # Ch.25 - Public Key Infrastructure
 * ****
 <br>
