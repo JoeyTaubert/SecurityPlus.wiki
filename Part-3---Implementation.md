@@ -855,53 +855,95 @@ Policies that ensure necessary steps are taken to enact a secure password soluti
 
 ## Authentication Protocols
 * **Extensible Authentication Protocol** (EAP)
-<br>
+<br>See [Authentication Protocols](https://github.com/JoeyTaubert/SecurityPlus/wiki/Part-3---Implementation#authentication-protocols) for EAP, PEAP, EAP-FAST, EAP-TLS, and EAP-TTLS.
 
-* ****
-<br>
+* **Challenge-Handshake Authentication Protocol** (CHAP)
+<br>Provides authentication across a point-to-point link using PPP. It works by sending the client a challenge, the client does some hashing calculation and sends the response, and if the response is what the server expected, the session continues. Relies on a shared secret for this calculation. 
 
-* ****
-<br>
+* **Password Authentication Protocol** (PAP)
+<br>Depreciated standards that involves a two-way handshake that sends the username and password over cleartext.
 
-* ****
-<br>
+* **802.1x**
+<br>An authentication standard that supports port-based authentication services between a user and an authorization device. Seen commonly on WAPs.
 
-* ****
-<br>
+* **Remote Authentication Dial-In User Service** (RADIUS) (1812/udp (authentication and authorization), 1813/udp (accounting)) (Legacy/Cisco: 1645/udp (authentication and authorization), 1646/udp (accounting))
+<br>A connectionless AAA protocol, commonly referred to as a network access server (NAS). Uses a client/server model to provide its services.
 
-* ****
-<br>
+* **Terminal Access Controller Access Control System Plus** (TACACS+) (49/both)
+<br>Another client/server AAA protocol that was developed by Cisco. The advantage is that authentication, authorization, and accountability are completely separated. 
 
-* ****
-<br>
+* **OAuth**
+<br>An open protocol that allows secure, token-based authorization on the Internet from web, mobile, and desktop applications in a simple and standard way. An example is that companies like Google use this to permit users to share information about their account with third-party apps or websites. This substitutes a token to your account to give to other websites, rather than giving them your password.
 
-* ****
-<br>
+* **OpenID**
+<br>A simple identity layer on top of OAuth 2.0. Allows clients of all types including mobile, JavaScript, and web-based clients to request and receive information about authenticated sessions and end users. Created for federated authentication that lets a third party authenticate users for you by using accounts you already have (e.g. sign in with Google).
 
-* ****
-<br>
+* **Kerberos**
+<br>A network authentication protocol for a client/server environment. Passes a symmetric key over an insecure network using the Needham-Schroeder symmetric key protocol. Built around the idea of a trusted third party called a key distribution server (KDS), which consists of an authentication server (AS) and a ticket-granting server (TGS). It is designed to work over the Internet through its use of very strong encryption that allows the client to authenticate to the server and the server to authenticate to the client. The steps are:
+1. The user presents credentials and requests a ticket from the Key Distribution Server (KDS)
+2. The KDS verifies credentials and issues a ticket-granting ticket (TGT)
+3. The user presents a TGT and request for services to the KDS
+4. The KDS verifies authorization and issues a client-to-server ticket
+5. The user presents a request and a client-to-server ticket to the desired server
+6. If the client-to-server ticket is valid, services is granted to the client
 
-* ****
-<br>
+## Access Control Schemes
+Access is the ability of a subject to interact with an object. These are some of the common schemes of providing access control.
 
-* ****
-<br>
+* **Attribute-Based Access Control** (ABAC)
+<br>Access control that is based on attributes, such as user attributes, object attributes, or environmental attributes.
 
-* ****
-<br>
+* **Role-Based Access Control** (RBAC)
+<br>Access control that attributes a role or roles to a user. In turn, the roles have the appropriate access already configured. 
 
-* ****
-<br>
+* **Rule-Based Access Control** (RBAC again...)
+<br>Use of objects, like ACLs, to determine if access should be granted. Admins create the rules.
 
-* ****
-<br>
+* **Mandatory Access Control** (MAC)
+<br>A security mechanism controls access to all objects, and individuals cannot change that access. This works by attaching a label to every subject and object, and only allowing users with that level of clearance or higher to view it. Think of this as military security classifications like Secret, Top Secret, etc.
 
-* ****
-<br>
+* **Discretionary Access Control** (DAC)
+<br>Access control that allows the owner of an object to decide who has access to that object. An example of this is the permission bits on files in Linux. 
 
-* ****
-<br>
+* **Conditional Access**
+<br>Uses "if, then" statements to grant access.
+
+* **Privileged Access Management**
+<br>The policies, procedures, and technologies for controlling access to privileged accounts. Enables logging on these accounts, and is designed to limit the attack surface that these accounts have. 
+
+* **File System Permissions**
+<br>Mechanisms and processes for preventing unauthorized access and alterations to files. Permissions control what a user is allowed to with objects on a system, and rights define the actions a user can perform on the system itself. Usually requires a functioning access control model, as well as a system to apply the permissions to the files. NTFS has permissions categories like: full control, modify, read & execute, list folder contents, read, and write. Linux permissions have read (4), write (2), and execute (1), at the owner, group, and everyone else levels. 
 
 # Ch.25 - Public Key Infrastructure
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 * ****
 <br>
