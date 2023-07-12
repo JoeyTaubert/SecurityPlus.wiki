@@ -752,52 +752,90 @@ Because the network perimeter has almost completely disappears, there are some e
 <br>Today's attacks are conducted at higher layers of the OSI model that only next-generation firewalls (NGFWs) and secure web gateways (SWGs) can detect. In combination with security orchestration, automation, and response (SOAR) frameworks, these tools can be very effective.
 
 # Ch.23 - Identity and Account Management Controls
-* ****
-<br>
+## Identity
+The process of ascribing a computer ID to as specific user, computer, network device, or computer process. Typically performed once, when a user ID is issues to a particular user.
 
-* ****
-<br>
+* **Identity Provider** (IdP)
+<br>A system or service that creates, maintains, and authenticates identity information. Can be for a single system, or across an enterprise. Can be operated locally, distributed, or federated. Some common standards associated with IdP is Security Assertion Markup Language (SAML), OpenID, and OAuth. 
 
-* ****
-<br>
+* **Attributes**
+<br>The characteristics of an identity. This includes name, department, location, login ID, ID number, email address, etc. Usually stored in LDAP/AD.
 
-* ****
-<br>
+* **Certificates**
+<br>Certificate-based authentication is a way to prove identity by providing a certificate. Generally, digital certificates are files that are sent as an attachment to a message to verify the message really came from who it says it came from. If a certificate is stored in way that ensures it cannot be tampered with, it is a viable way to identify.
 
-* ****
-<br>
+* **Tokens**
+<br>An access token is a physical object that identifies specific access rights. It is something you have. These devices generally display a code or password that rotates every 60 seconds. This code would be provided alongside something like a username or employee number.
 
-* ****
-<br>
+* **SSH Keys**
+<br>Credentials used by the SSH protocol. They are exchanged using public key cryptography.
 
-* ****
-<br>
+* **Smart Cards**
+<br>Devices in a credit card form factor that stores cryptographic tokens associated with an identity. A Personal Identity Verification (PIV) card is used by the U.S. government for federal employees and contractors. The Common Access Card (CAC) is used by the DoD.
 
-* ****
-<br>
+## Account Types
+Management of privileges generally takes place at either the user or group level. 
 
-* ****
-<br>
+* **User Account**
+<br>Refers to the account credentials used when accessing a computer system. Users are commonly given a user ID, which is a unique alphanumeric identifier.
 
-* ****
-<br>
+* **Shared and Generic Accounts/Credentials**
+<br>Shared accounts remove any good mechanisms of accountability for the actions of the account. They should only be used when necessary, like to enable specific functionality. For example, a PC running in kiosk mode might use a generic account to boot up. 
 
-* ****
-<br>
+* **Guest Accounts**
+<br>Granted limited permissions and access, and used primarily for visitors. For this reason, monitoring and logging are not particularly helpful. Guest accounts should be disabled when not needed.
 
-* ****
-<br>
+* **Service Accounts**
+<br>Accounts that are used to run processes that do not require human intervention to start, stop, or administer. Should only be granted enough permission to run the job the support.
 
-* ****
-<br>
+## Account Policies
+Policies that ensure necessary steps are taken to enact a secure password solution, by both users and the password infrastructure system.
 
-* ****
-<br>
+* **Password Complexity**
+<br>Password complexity requires user's passwords to contain characters from three of the four following groups: uppercase letters, lowercase letters, numbers, and symbols.
 
-* ****
-<br>
-* ****
-<br>
+* **Password History**
+<br>This includes prohibiting use of (6 for example) previously used passwords, and enforcing a minimum/maximum password age. The minimum password age would prevent users from cycling back to a previous password.
+
+* **Password Reuse**
+<br>Passwords should never be reused. However, official guidance says that passwords should not be reused for a year, or at least 6 changes.
+
+* **Time of Day**
+<br>Time of day restricts an account to only allow access at certain times. This can be set through AD Group Policy.
+
+* **Network Location**
+<br>This type of restriction only allows an account to authenticate from specific subnets.
+
+* **Geofencing**
+<br>Use of GPS or RFID technology to create a virtual fence around a particular location and detect when mobile devices cross the fence. Enables devices to be recognized based on location and have actions taken.
+
+* **Geotagging**
+<br>The process of applying geotags (location information) to an item. Usually encoded as longitude and latitude.
+
+* **Geolocation**
+<br>As it relates to mobile devices, the recording and tracking of location information.
+
+* **Time-Based Logins**
+<br>Authentication based on a specific time of day or within a specific time interval combined with a specific location. 
+
+* **Access Policies**
+<br>A set of policies to assist in the management of the access control system. This includes: password policies, account expiration, and account recovery.
+
+* **Account Permissions**
+<br>The problem of who should have permissions over which objects. This requires a well developed policy around access control schemes. General types of accounts are administrator, standard user, and guest. 
+
+* **Account Audits**
+<br>An independent verification that the policies associated with the accounts are being followed. This can, but does not have to, include an independent auditor, or a password cracking utility.
+
+* **Impossible Travel Time/Risky Login**
+<br>This includes situations where a user that is already logged in at one location becomes logged in a second time at another, separate location. This also occurs when a user logs out from one location, and then is logged in at another location that is much too far to be the same human.
+
+* **Lockout**
+<br>Typically refers to temporarily blocking the account from logging in. A common example of this is when a user types their password in wrong too many times, then becomes locked out for 30 minutes. This can slow down a brute force attack.
+
+* **Disablement**
+<br>When an account is put into a disabled state is can no longer be accessed. This is preferred over deletion because deleting an account could result in permission and ownership problems.
+
 # Ch.24 - Implement Authentication and Authorization
 * ****
 <br>
