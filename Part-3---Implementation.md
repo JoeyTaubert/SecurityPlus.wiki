@@ -310,7 +310,10 @@ A capability provided by switches that enables control of which devices and how 
 <br>Flood guards are used to mitigate flood attacks. They monitor the traffic rate and percentage of bandwidth occupied by broadcast, multicast, and unicast traffic. Based on this analysis, an attack can be detected and traffic can be blocked. Applies to ICMP/ping floods/smurf attacks, SYN floods, and other traffic flooding.
 
 * **Bridge Protocol Data Unit Guard** (BPDU Guard)
-<br>Spanning Tree Protocol (STP) uses Bridge Protocol Data Units (BPDUs) packets to function. Attackers can send multiple BPDUs to a switch to force recalculations, which can lead to DoS. A BPDU guard can be used to detect and drop these packets.
+<br>Spanning Tree Protocol (STP) uses Bridge Protocol Data Units (BPDUs) packets to function. Attackers can send multiple BPDUs to a switch to force recalculations, which can lead to DoS. A BPDU guard can be used to detect and drop these packets.  
+
+* **Root Guard**
+<br>A Root Guard can be set up on per-port basis to protect ports that will never be set up to be the root bridge for a VLAN. This prevents an attackers from changing the topology by asserting a lower bridge ID.
 
 * **Loop Prevention**
 <br>Layer 2 has no countdown like TTL to drop looping packets. However, Spanning Tree Protocol (STP) is a good loop prevention mechanism that acts to trim connections that are not part of the spanning tree connecting all of the nodes.
