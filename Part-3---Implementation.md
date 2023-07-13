@@ -915,35 +915,134 @@ Access is the ability of a subject to interact with an object. These are some of
 <br>Mechanisms and processes for preventing unauthorized access and alterations to files. Permissions control what a user is allowed to with objects on a system, and rights define the actions a user can perform on the system itself. Usually requires a functioning access control model, as well as a system to apply the permissions to the files. NTFS has permissions categories like: full control, modify, read & execute, list folder contents, read, and write. Linux permissions have read (4), write (2), and execute (1), at the owner, group, and everyone else levels. 
 
 # Ch.25 - Public Key Infrastructure
-* ****
-<br>
+## Public Key Infrastructure (PKI)
+A PKI is made up of several components that work together to handle the distribution and management of keys. Keys are carried in a digital structure called a certificate. A certificate authority (CA) or registration authority (RA) manages certificates. The RA will require one to prove their identity, then they will be forwarded to the CA to issue a certificate. This is a third party trust model, because everyone does not really trust the person, but they do trust the CA. So if the CA can be verified, the key inside the certificate can be trusted.
 
-* ****
-<br>
+* **Key Management**
+<br>The activities that an organization must undertake to ensure that keys enable proper cryptography and do not have security issues. Most importantly, this involves keeping the private key safe.
 
-* ****
-<br>
+* **Certificate Authority** (CA)
+<br>The trusted authority that certifies identities and creates electronic documents (aka digital certificates) indicating that individuals are who they say they are. A digital certificate is an association between a subject's identity and a public key. The CA is made up of hardware, software, policies, procedures, and the people involved in validating identities and serving certificates. They operate with a certification practices statement (CPS), which are the steps the CA uses to verify identities, generate and manager certificates, and more. The certificate server is the actual services that issues the certificates. 
 
-* ****
-<br>
+* **Intermediate CA** (Subordinate CA)
+<br>Transfers trust between different CAs, and uses its higher CA as a reference.
 
-* ****
-<br>
+* **Registration Authority** (RA)
+<br>PKI component that accepts a request for a digital certificate and performs necessary steps of registering and authenticating the person requesting the certificate. These requirements differ based on the type of certificate being requested, and there are generally three classes of certificates. Class 1 only requires a name, email address, and physical address. Class 2 requires additional documents like a driver's license, passport, and/or company information. Class 3 asks for even more info, and sometimes requires a face-to-face meeting at the RAs office. 
 
-* ****
-<br>
+* **Certificate Revocation List** (CRL)
+<br>A list of serial numbers of certificates that have been revoked, and why. It is kept and updated by the CA. Must verify the authenticity of the person submitting the request for revocation to avoid a DoS. The CA protects it integrity through its use of digital signatures to sign the CRL.
 
-* ****
-<br>
+* **Certificate Attributes**
+<br>Based on the X.509 standard, which defines the fields of a certificate ([Wikipedia](https://en.wikipedia.org/wiki/X.509#Structure_of_a_certificate)). 
 
-* ****
-<br>
+* **Online Certificates Status Protocol** (OCSP)
+<br>A request and response protocol that obtains the serial number of the certificate being validated and reviews CRLs for the client. Uses a responder service to automatically report back to the client the status of the certificate in question.
 
-* ****
-<br>
+* **Certificate Signing Request** (CSR)
+<br>The actual request to a CA containing a public key and the requisite information needed to generate a certificate.
 
-* ****
-<br>
+* **Common Name** (CN)
+<br>A field in a certificate that is usually the FQDN for which the certificate is valid. For example, *.google.com. Also can include other elements like organization (O), location (L), state (S), and country (C). Also includes the Distinguished Name (DN) for both the requestor of the certificate (Subject DN) and the CA (Issuer DN). 
 
-* ****
-<br>
+* **Subject Alternative Name** (SAN)
+<br>An extension field used to indicate the FQDN, user principle name (UPN), or (in SSL certificates) other domains associated with that certificate (like mail.google.com). 
+
+* **Expiration**
+<br>A certificate is not necessarily on the same timeline as the key pair. Certificates are assigned a "valid from" and a "valid to" date. Once expired, a new certificate will need to be generated.
+
+## Types of Certificates
+* **End-Entity Certificates**
+<br>Issued by a CA to a specific subject as an identity document for PKI.
+
+* **CA Certificate**
+<br>Can be self-signed in the case of a standalone or root CA. Or it can be issued by a superior CA in a hierarchical model. This would allow for a CA for each department.
+
+* **Cross-Certification Certificates** (Cross Certificates)
+<br>Used when independent CAs establish peer-to-peer trust relationships. Allows for the users of one CA to trust another CA.
+
+* **Policy Certificates**
+<br>A medium for policy information to be sent to PKI clients. Used in high-security environments.
+
+* **Wildcard Certificates**
+<br>A certificate that includes an asterisk in the domain, like *.google.com. Commonly used to extend SSL encryption to subdomains.
+
+* **Code-Signing Certificates**
+<br>A certificate designed for a specific purpose, in this case, to sign code. This is one of many special functions that certificates can be limited to. The certificate will store the info in the certificate denoting its limitations.
+
+* **Self-Signed Certificates**
+<br>When a CA signs its own certificate. When a root node is stood up, there is no higher node to sign its certificate, so it must self-sign.
+
+* **Machine/Computer**
+<br>Computer certificates are end-entity certificates for a machine. Used to tie a machine to a key to provide a means of authentication to the network.
+
+* **E-mail**
+<br>An e-mail certificate can be used for identity associated with e-mail. Also is an end-entity certificate.
+
+* **User**
+<br>A user certificate is an end-entity certificate that ties an identity to a user. Used in encrypted file systems (EFS, e-mail, and client authentications.
+
+* **Root**
+<br>A root certificate is the certificate that forms the initial basis of trust in the trust chain. These are self-signed, CA certificates. 
+
+* **Domain Validation**
+<br>A low-trust means of validation based on an applicant demonstrating control over a domain. Can be highly automated, but is generally not trusted due to a lack of interaction between the applicant and the CA.
+
+* **Extended Validation** (EV)
+<br>Used for HTTPS websites and software to provide a high level of assurance of the originator's identity. The difference is the additional information used to validate an entity's legal identity. Supports multiple domains, but no wildcards. 
+
+## Certificate Formats
+Best practice is to identify how your certificate is encoded and label it correctly.
+
+* **KEY**
+<br>A .key extension that can be used for public and private PKCS#8 keys. Encoded as binary DER or as ASCII PEM.
+
+* **Distinguished Encoding Rules** (DER)
+<br>One of the Abstract Syntax Notation One (ASN.1) encoding rules that can be used to encode any data object into a binary file. A .der file contains binary data and can be used for a single certificate.
+
+* **Privacy-Enhanced Mail** (PEM)
+<br>The most common format used by CAs when issuing certificates. It is Base64 encoded ASCII and begins with "-----BEGIN CERTIFICATE-----" and ends with "-----END CERTIFICATE-----". A .pem file can contain multiple keys, one after the other. PEM is also used in .cer, .crt, and .key files.
+
+* **Personal Information Exchange** (PFX)
+<br>A .pfx extension denotes a PKCS#12 file. It is a binary format for storing the server certificate, intermediary certificates, and the private key in one file. Typically used on Windows to import and export certificates and private keys.
+
+* **CER**
+<br>The .cer extension is a Microsoft alternative of UNIX's .crt. May be encoded as a binary DER or an ASCII PEM. If encoded the same, they can be safely interchanged. The .cer file is used as an SSL certificate format used by web servers to verify the identity and security of a website.
+
+* **P12**
+<br>A .pfx or .p12 file extension for a PKCS#12 file. It is a binary format for storing the server certificate, intermediate certificates, and the private key all in one encrypted file. Typically used on Windows to import and export certificates and private keys.
+
+* **P7B**
+<br>The .p7b or .p7c file is used for a PKCS#7 file. It is stored in Base64 ASCII. The file begins with "-----BEGIN PKCS7-----" and only contains certificates and chain certificates (intermediate CAs), not the private key. Supported by Microsoft Windows and Java Tomcat.
+
+## Concepts
+* **Online vs. Offline CA**
+<br>A CA needs to be online to provide its services, but it is more secure to keep the CA offline when it is not needed. Objects like the CRL can be kept up to date by a validation authority approved by the CA.
+
+* **Stapling**
+<br>Process of combining related items to reduce communication steps. For example, in response to a request for a certificate, the server sends both the certificate and the OSCP responder information in one request. Maximizes efficiency and minimizes burden on the CA.
+
+* **Pinning**
+<br>Process of associated and saving a provided X.509 certificate OR public key. Reuse of a certificate or public key is called key continuity. This is a security mechanism because, if the initial exchange was secure but location has been moved (e.g. mobile device) then an attacker could insert themself if the exchange reoccurs on a less secure network. You can only pin the certificate OR the public key.
+
+### Trust Models
+<br>A construct of systems, personnel, applications, protocols, technologies, and policies that work together to provide a certain level of protection. When a trust relationship needs to be established between two CAs, each CA will register for a certificate and public key from the other CA. 
+
+* **Hierarchical Trust Model**
+<br>This model contains unidirectional branches down from a single root CA, to a few intermediate CAs, to more leaf CAs, and finally to the end-entities. Other intermediate and leaf CAs cannot trust one another, but they do trust the CA(s) directly above them.
+
+* **Walking the Certificate Path** (In the Hierarchical Trust Model)
+<br>When a user in another trust domain needs to communicate with another user in another trust domain, one user will need to validate the other's certificate. This means that each certificate all the way up for each user needs to be validated. This happens through verifying the digital signature through use of the issuer's public key. The certificate path is all the certificates up until the self-signed certificate. This method is not possible when communication outside of root CAs is required.
+
+* **Peer-to-Peer Trust Model**
+<br>In this model, there is no subordinate CA or established trust anchor. Each CA must certify the public key for each other, which then creates a bidirectional trust (cross certification). Does not scale well due to the nature that every CA must validate the public key of every CA. 
+
+* **Hybrid Trust Model**
+<br>One way is for companies to connect their hierarchical trust models with the peer-to-peer trust model. Another option is to implement a bridge CA, which is responsible for issuing cross-certificates for all connected CAs and trust domains. It is not a root CA or trust anchor, but it does generate and maintain the cross certification for connected environments.
+
+### More Concepts
+* **Key Escrow**
+<br>A system where your private key is kept by both you and your third party. Addresses the issue of obtaining a key in the event that the key holder is unavailable. Can result in a lack of security.
+
+* **Certificate Chaining**
+<br>The certificate chain is the chain of trust from one certificate to another based on signing of the issuer, until the chain ends with a certificate that the user trusts. The certificates that sit between the presented certificate and the root certificate are called chain or intermediate certificates, where one of them would be the signer/issuer of the presented certificate. The chain terminates at the self-signed certificate at the root CA. 
