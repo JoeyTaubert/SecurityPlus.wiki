@@ -35,7 +35,7 @@ Protocols act as a common language, which allows components to communicate succe
 <br>Typically used for clients to transmit emails to the mail (relay) server. Port 25 is used between servers, port 587 and port 465 are used when a client is involved.
 
 ## IPSec
-A suite of protocols for securely exchanging packets at the network layer. Provides services such as access control, connectionless integrity, traffic-flow confidentiality, rejection of replayed packets, data encryption, and data origin authentication. Can be used in transport or tunnel (see below). Has three modes of connection: host-to-server, server-to-server, and host-to-host. Also utilizes security associations (SAs) to describe a unidirectional combination of a specific algorithm and key selection.  
+A suite of protocols for securely exchanging packets at the network layer. Provides services such as access control, connectionless integrity, traffic-flow confidentiality, rejection of replayed packets, data encryption, and data origin authentication. Can be used in transport or tunnel (see below). Has three modes of connection: host-to-server, server-to-server, and host-to-host. Also utilizes security associations (SAs) to describe a unidirectional combination of a specific algorithm and key selection. IKE establishes the SAs.
 
 * **Authentication Header/Encapsulated Security Payload** (AH/ESP)
 <br>Can be used separately or in combination. AH is added to the IP datagram to provide integrity and authenticity of the data's origin. ESP provides security for the higher-level portion of the packet only, providing confidentiality. 
