@@ -17,7 +17,7 @@ Protocols act as a common language, which allows components to communicate succe
 <br>Utilizes a certificate from a trusted CA to enable use of SSL/TLS to create a secure tunnel to exchange directory services information.
 
 * **File Transfer Protocol, Secure** (FTPS) (989/tcp, 990/tcp)
-<br>Implementation of FTP over a TLS channel.
+<br>Implementation of FTP over a TLS channel. FTP handles contents of files, but also usernames and passwords.
 
 * **SSH File Transfer Protocol** (SFTP) (22/tcp)
 <br>Use of FTP over an SSH channel.
