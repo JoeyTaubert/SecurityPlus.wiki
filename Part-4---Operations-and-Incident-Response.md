@@ -133,8 +133,75 @@ Forensics tools.
 <br>Tools used to destroy or purge data on a system. One method of this would be to encrypt the disk and destroy the key, other methods are to constantly reformat the disk. The objective is to make the data no longer recoverable.
 
 # Ch.27 - Incident Response Policies, Processes, and Procedures
-* ****
-<br>
+* **Incident Response Plans**
+<br>An incident response plan describes the steps an organization performs in response to any situation determined to be abnormal in the operation of a computer system or network. Two factors play a role in the level of response: the criticality of information impacted and impact on operations. 
+
+## Incident Response Process
+The set of actions security personnel perform in response to a triggering event. May also involve disaster recovery. There are six phases.
+
+* **Preparation**
+<br>This phase occurs before an incident. It is all of the tasks needed to be organized and ready to respond to an incident. Examples are ensuring that the correct events are being logged, reporting of potential incidents is happening, and people are trained with respect the the IR process and their responsibilities. 
+
+* **Identification**
+<br>The phase where a team member suspects that a problem is bigger than an isolated incident and notifies the incident response team for further investigation. This is where the decision is made whether or not to invoke the IR process. 
+
+* **Containment**
+<br>The first step of responding to an incident is preventing its spread. Containment is the set of actions taken to constrain the incident to a minimal number of machines. In many cases, this requires understanding the root cause of what has happened.
+
+* **Eradication**
+<br>Eradication is the process of removing the problem from impacted machines. In many cases, this means rebuilding a clean machine. A key part of this step is preventing reinfection. This step is fairly easy for virtual machines. 
+
+* **Recovery**
+<br>The process of returning an asset to its business function and restoring normal business operations. 
+
+* **Lessons Learned**
+<br>A collection of action items used to address and correct the weaknesses that led to the incident. This process documents what went wrong and allows the incident response process to be examined to see if it was successful.
+
+## Exercises
+Processes for testing the incident response plan and process.
+
+* **Tabletop**
+<br>A tabletop exercise is designed for the participants to walk through all steps of a process to ensure all steps are covered properly. Used to identify gaps and validate that the plan is functional. Should be repeated after major changes and personnel turnover. 
+
+* **Walkthroughs**
+<br>A process that examines the actual steps that take place in a process or event. In this process, one party explains or demonstrates a task, while another party observes. The observer is looking to make sure the task is completed in compliance with policies, and that the objective is being completed correctly. 
+
+* **Simulations**
+<br>An approximation of the operation of a process or system that is designed to represent the actual system operations. Simulations are used during an exercise in places where it is not practical to replicate a complex element. 
+
+## Attack Frameworks
+These frameworks provide a roadmap of the types and sequences of actions that are used when attacking a system. 
+
+* **MITRE ATT&CK**
+<br>This framework is a comprehensive matrix of attack elements, including the tactics, techniques, and procedures (TTPs) used by attackers. Used by both attackers and defenders. 
+
+* **The Diamond Model of Intrusion Analysis**
+<br>A cognitive model used by the threat intelligence community to describe a specific event. It has four characteristics, adversary, infrastructure, capability, and victim. 
+
+* **Cyber Kill Chain**
+<br>A model developed by Lockheed Martin as a military form of engagement framework. It has a series of steps that attackers use during a cyberattack: reconnaissance, weaponization, delivery, exploitation, installation, command and control, action on objective. 
+
+## Other Incident Response Concepts
+* **Stakeholder Management**
+<br>Stakeholders are parties that (usually) have a financial interest in an organization, and the outcome of that business may affect them. Stakeholder management defines tasks like involving corporate legal, communications, cooperation with regulators, customer support elements, etc, as it relates to stakeholders in the company.
+
+* **Communication Plan**
+<br>Part of the operational plan of an incident, and involves planning who will talk for the incident response team, how information flows, who needs to be involved, and other internal communications tasks. Also relates to the reporting requirements around industry, regulatory, and statutory requirements. 
+
+* **Disaster Recovery Plan** (DRP)
+<br>Defines the data and resources necessary and the steps required to restore critical organizational processes. Systems and information that is needed for business operations gets priority, both physical and logical. Answers the who, what, when, where, why, how for recovering all critical functions. This also feeds into a document called a business impact assessment (BIA). 
+
+* **Business Continuity Plan** (BCP)
+<br>The planning and advanced policy decisions to ensure the business continuity objectives are achieved during times of disarray. The main difference from a DRP is the focus. A BCP is not about restoring business as usual, but restoring essential operations. It describes what is needed in order for the business to continue to operate in the short term. 
+
+* **Continuity of Operation Planning** (COOP)
+<br>Used to determine which subset of normal operations needs to be continued during periods of disruption. This plan requires collaboration between the business, which communicates what operations are needed, and the IT team, which translates this into the infrastructure. 
+
+* **Incident Response Team**
+<br>A cyber incident response team (CIRT) is composed of personnel who are designated to respond to an incident. These are the people that respond when the incident response plan and process is initiated. Usually involves a team lead in management, subject matter experts (SMEs) for each system involved, and even some IT personnel for each system. Also involves a dedicated communicator. Part of the incident response plan is to designate roles and responsibilities for these people. 
+
+* **Retention Policies**
+<br>Data retention is the storage of data records, and the determination of how long certain records should be stored for. Also involves the form that the data should be stored in, encrypted or unencrypted, online or offline, etc. In some cases, legal or governmental regulations apply to data, such as PHI.
 
 # Ch.28 - Investigations
 * ****
