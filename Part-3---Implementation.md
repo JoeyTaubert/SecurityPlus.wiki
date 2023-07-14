@@ -280,7 +280,10 @@ Technology that allows for two networks to connect securely across an unsecure s
 * History: Came from the Layer 2 Forwarding (L2F) protocol, which was built by Cisco to address issues with Point-to-Point Tunneling Protocol (PPTP), which was designed around Point-to-Point Protocol (PPP).  
 
 ## DNS
-A protocol for the translation of names into IP addresses. Utilizes a hierarchy of servers across the internet to retrieve results. For generic lookups, 53/udp is used. For zone transfers, 53/tcp is used.
+A protocol for the translation of names into IP addresses. Utilizes a hierarchy of servers across the internet to retrieve results. For generic lookups, 53/udp is used. For zone transfers, 53/tcp is used. 
+
+* **Split-Horizon DNS**
+<br>Involves setting up separate DNS servers for two or more environments (internal/external use). Can potentially provide different DNS responses to the same query.
 
 * **DNSSEC** (53/tcp)
 <br>Extensions to DNS that enables origin authentication, authenticated denial of existence and data integrity, all through cryptography. Does not provide availability or confidentiality. This is because DNSSEC responses are authenticated, but not encrypted. Generally uses TCP because the window size of 4096 bytes are needed over the UDP maximum of 512. 
