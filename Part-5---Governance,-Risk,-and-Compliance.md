@@ -221,38 +221,47 @@ Policies, procedures, standards, and guidelines that establish what users and ad
 <br>Policies and processes used to manage the elements of the system, including hardware, software, and the data within the system. Used to ensure enterprise control over assets. Failure to control hardware can result in rogue devices, lost devices, etc. Failure to control software can result in additional vulnerabilities at the system-level. 
 
 # Ch.34 - Risk Management
-* ****
-<br>
+## Risk Types
+Sources of risk
 
-* ****
-<br>
+* **External**
+<br>Threats that come from outside the organization and begin without access to the system. This extra step of hijacking a system makes external threats easier to detect.
 
-* ****
-<br>
+* **Internal**
+<br>Threats from inside the organization, such as disgruntled employees or well-meaning employees who make mistakes. These are notable because, for example, if an admin erases a database by accident, it is just the same as a DoS attack.
 
-* ****
-<br>
+* **Legacy Systems**
+<br>Older pre-existing systems. It might make sense to keep an old system to prevent other dependencies from breaking, but this can both increase costs of maintenance and prevent updating the system to a secure version.
 
-* ****
-<br>
+* **Multiparty**
+<br>If more than one party is involved in business operations, the other parties must also make determinations of acceptable risk levels. 
 
-* ****
-<br>
+* **IP Theft**
+<br>Intellectual property (IP) theft is when proprietary information on a product or market is stolen. It can be hard to attribute, and sometimes the only course of action for a victim is to pursue legal action via trade secret and patent protection actions.
 
-* ****
-<br>
+* **Software Compliance/Licensing**
+<br>Software risk comes from downloading a copy of software from an unknown/untrusted source. It is battled using policies and procedures that prohibit the activity, followed by internal audits to verify compliance.
 
-* ****
-<br>
+## Risk Management Strategies
+Includes elements of threat assessment, risk assessment, and security implementation concepts. All of this is under the context of business management. The four options are acceptance, avoidance, transference, and mitigation.
 
-* ****
-<br>
+* **Acceptance**
+<br>Accepting risk is deciding to allow the risk to remain present. However, it can be followed up with some controls like management review or a standardized approval process to ensure the risk is adequately managed.
 
-* ****
-<br>
+* **Avoidance**
+<br>Avoiding risk may include actions like not deploying something due to a risk it may pose. This also could be altering a configuration so that a risk no longer applies.
 
-* ****
-<br>
+* **Transference**
+<br>When the risk is covered by another entity. An example of this would be cybersecurity insurance. Additionally, in contracts with cloud service providers or other vendors, they may be responsible for the risk rather than your company.
+
+* **Mitigation**
+<br>The application of controls intended to reduce the risk, or impact associated with a risk. 
+
+## Risk Analysis
+Exercises that reveal the presence and level of risk across an enterprise. This also might measure potential loss.
+
+* **Risk Register**
+<br>A list of the risks associated with a system. It can also contain additional information associated about the risk element, such as probability of occurrence, 
 
 * ****
 <br>
