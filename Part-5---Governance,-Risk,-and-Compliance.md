@@ -85,10 +85,196 @@ Installation, configuration, and operational guidance provided by the platform o
 <br>Switches, routers, concentrators, firewalls, etc. These devices must be configured properly because a failure at this level can compromise all traffic going in and out of the organization. The biggest risk is misconfigurations in the rulesets. Guidance and best practices should be used when setting up these devices, along with the manufacturers installation guide. Creation of standard policies and procedures for this process are also critical. 
 
 # Ch.33 - Organizational Policies
+## Personnel
+Establishment, enforcement, and monitoring of personnel-related policies (personnel management) seeks to avoid human-created security problems. 
+
+* **Acceptable Use Policy** (AUP)
+<br>Outlines what the organization considers to be the appropriate use of its resources, computer systems, email, Internet, and networks. The objective of the AUP is to ensure employee productivity while limiting potential liability resulting from inappropriate use of the organization's assets. This includes what is not allowed, what is allowed, and potential consequences. This also includes how the organization monitors its employees. 
+
+* **Job Rotation**
+<br>The concept that puts individuals through multiple jobs in an organization. This provides a better perspective on how the organization operates, while also eliminating the possibility of an issue arising from an employee leaving. Also ensures fraudulent activity cannot be sustained. 
+
+* **Mandatory Vacation**
+<br>Provides security due to the fact that an employee that never takes their vacation may be participating in nefarious activities. This also can shed light on what activities that employee may be doing, allowing detection of malicious activity. 
+
+* **Separation of Duties**
+<br>A principle that no single individual has the ability to conduct transactions alone. This means that, in some cases, a nefarious activity would require another employee to go along with it. Too much of this can cause inefficiency. This also helps spread knowledge amongst multiple people. 
+
+* **Least Privilege**
+<br>A fundamental security principle where an object only has the rights and privileges necessary to perform its task. 
+
+* **Clean Desk Space**
+<br>A policy that enforces that no sensitive information can be left unsecured in the work area if the employee is not present. This would also apply to things like passwords on sticky notes. 
+
+* **Background Checks**
+<br>Can be used to validate previous employment, criminal history, financial backgrounds, and even social media behavior. 
+
+* **Nondisclosure Agreement** (NDA)
+<br>A standard corporate document used to explain the boundaries of company secret material and sharing of this information with unauthorized parties. 
+
+* **Social Media Analysis**
+<br>Social media can have a few implications in the workplace. It can be used for delivery of malware or social engineering. It can also result in lost time. It can also serve as an information repository for attackers conducting reconnaissance. Use of social media, P2P networking, BitTorrent, and use of other applications are usually addressed in the AUP.
+
+* **Onboarding**
+<br>As it relates to security, onboarding is used to ensure that the personnel are aware of and understand their responsibilities when it comes to securing company information.
+
+* **Offboarding**
+<br>As it relates to security, all accounts must be terminated (including mobile devices), email accounts should be removed, mobile devices should be collected, and BOYD equipment should have its access to corporate resources removed. 
+
+### User Training
+Ensures that users are aware of, and are following, the proper policies and procedures related to their workplace activities. Retraining over time is necessary, and additional training should be used when job roles change. Records of this training should be documented.
+
+* **Gamification**
+<br>Use of games to facilitate user training. Enables group training that is situation-based and more fun. 
+
+* **Capture the Flag**
+<br>Hands-on computer training where a user is tested to see if they can perform specific actions. 
+
+* **Phishing Campaigns**
+<br>Phishing campaigns are series of connected phishing attacks against an organization. This involves internal communication about awareness of phishing is important.
+
+* **Phishing Simulations**
+<br>Internally conducted phishing campaigns that are designed to identify who would fall for phishing attacks, and subsequently assign some training on phishing awareness. 
+
+* **Computer-Based Training** (CBT)
+<br>Use of a computer program to manage training of users. Usually takes the form of self-paced modules. 
+
+* **Role-Based Training**
+<br>This is the concept that training should be tailored to one's role in the company. 
+
+### Diversity of Training Techniques
+The concept that everyone learns differently, and that multiple learning methods should be available for training. This would involve a combination of in-person lectures, online content, and practice-based skill development. Outcomes should be tested to ensure the employee understood what they needed to learn.
+
+## Third-Party Risk Management
+Managing risk in regards to the third parties that are involved in the business operations.
+
+* **Vendors**
+<br>Firms or individuals that supply materials or services to a business. Usually involves items that are purchased that provide value to a business process. 
+
+* **Supply Chain**
+<br>A set of firms that operate together to manage the movement of goods and services between firms. Good supply chain management can lower costs, but can risk failure if the chain has issues.
+
+* **Business Partners**
+<br>Entities that share a relationship with a firm in their business pursuits. Some reasons would include to share risk, liability, costs, or leverage specialty expertise, etc. Risks and responsibilities between both parties should be understood and agreed to. 
+
+* **Service Level Agreement** (SLA)
+<br>A negotiated agreement between parties detailing the expectations between a customer and a service provider. This usually includes characteristics of the quality of a service, but also can include specific security requirements.
+
+* **Memorandum of Understanding** (MOU)
+<br>Aka memorandum of agreement (MOA). These are legal documents used to describe a bilateral agreement between parties. It is used to express a set of intended actions between the parties with respect to a common goal. Tends to lack binding powers of a contract. 
+
+* **Measurement Systems Analysis** (MSA)
+<br>A field of study that examines measurement systems for accuracy and precision. Helps to understand possible sources of bias, errors, and the factors associated with repeatability and reproducibility. 
+
+* **Business Partnership Agreement** (BPA)
+<br>A legal agreement between partners that establishes the terms, conditions, and expectations of the relationship. Can include things like the specifics of sharing profits and losses, responsibilities of each partner, addition and removal of partners, etc. The Uniform Partnership Act (UPA) is a "one size fits all" BPA created by the state, but is not good for most specific partnerships.
+
+* **End of Life** (EOL)
+<br>Aka end of support. This is when a manufacturer quits selling an item, and maintenance services/updates are no longer provided. 
+
+* **End of Service Life** (EOSL)
+<br>A term used to denote that something has reached the end of its "useful life." Usually occurs because new models have been released. Manufacturers may continue to release security patches for a premium price. 
+
+* **NDA**
+<br>As it relates to third parties, this document would outline the limitations of sharing or disclosing company-related information. 
+
+## Data
+Data may be shared amongst third parties for the purpose of processing or storage. Control over this data is a significant issue. Questions need to be addressed like who owns the data. 
+
+* **Classification**
+<br>Concept that not all data is of equal importance, and that data should be classified into various categories that each have their own requirements for handling. Factors include the data's value to the organization, the impact if the data was lost, laws and regulations that govern its protection, its age, etc. 
+
+* **Governance**
+<br>The process of managing the availability, usability, integrity, and security of data in enterprise systems. This is usually exclusively addressed with policy, due to the large number of data owners and users. These policies should control data usage, security, and retention. 
+
+* **Retention**
+<br>The management of the data lifecycle with an emphasis on when the data reaches its end of useful life for an organization. Data that is not needed should be removed from the system and properly destroyed. Government regulation can come into play with retention of financial data, health data, and how to properly destroy this data when the time comes. Also needs to take into account legal holds on data. 
+
+## Credential Policies
+The processes, services, and software used to store, manage, and log the use of user credentials. Can be through the use of a password manager/vault solution. Nonetheless, policies should be developed so that passwords are handled in a consistent manner.
+
+* **Personnel**
+<br>Personnel credential management is part of access and authorization management via a credential policy. This may outline the use of a password manager.
+
+* **Third Party**
+<br>Third party credentials should be managed by policies to ensure they are issued when needed, to the correct parties, and revoked appropriately.
+
+* **Devices**
+<br>Physical items that require access to a network or enterprise system. Devices also need credentials to access these resources. These credentials usually do not change, so a very long password is created (and expiration of this password is longer). These cannot be cracked, but they could be stolen. Should be monitored for its scope of use.
+
+* **Service Accounts**
+<br>Special accounts used to provision permissions for a service, or non-human initiated system activity. Also uses a longer password that does not expire as soon. Should be monitored for its scope of use.
+
+* **Administrator/Root Accounts**
+<br>Accounts with elevated privileges. These require additional safeguards and monitoring to ensure they are not being used improperly or maliciously.
+
+## Organizational Policies
+Policies, procedures, standards, and guidelines that establish what users and administrators should be doing to maintain the security of the systems and network. Policies are high-level, broad statements of what the organization wants to accomplish. Procedures are step-by-step instructions on how to implement the policy. Standards are mandatory elements regarding the implementation of a policy. Guidelines are the recommendations relating to a policy, but are not mandatory.
+
+* **Change Management**
+<br>Used to ensure proper procedures are followed when modifications to the IT infrastructure are made. Uses a process that should include various stages, like requesting a change, review and approval of the change, analysis of consequences of the change, mitigation of these consequences, implementation of the change, and documentation of the process as it relates to the change. This is about the process of applying the change.
+
+* **Change Control**
+<br>A subset of change management that is focused on the details of a change and how it is documented. This is about the details of the change.
+
+* **Asset Management**
+<br>Policies and processes used to manage the elements of the system, including hardware, software, and the data within the system. Used to ensure enterprise control over assets. Failure to control hardware can result in rogue devices, lost devices, etc. Failure to control software can result in additional vulnerabilities at the system-level. 
+
+# Ch.34 - Risk Management
 * ****
 <br>
 
-# Ch.34 - Risk Management
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 * ****
 <br>
 
