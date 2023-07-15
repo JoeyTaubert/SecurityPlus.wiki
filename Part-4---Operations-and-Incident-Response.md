@@ -309,8 +309,54 @@ NetFlow and sFlow are protocols that are designed to capture information about p
 <br>An IETF protocol that provides a central monitoring station with information about the state of a network. It is a push-based protocol, meaning data is sent to the device with no expectation of a response.
 
 # Ch.29 - Mitigation Techniques and Controls
-* ****
-<br>
+## Reconfigure Endpoint Security Solutions
+Endpoint security solutions are controls that can mitigate the risk at the endpoint. Can be part of the operating system or work with the operating system to alter behaviors to enforce rules. Two common mechanisms are software restrictive policies and user account level control. The first provides control over what applications and executables can be run. The latter provides granular control over which users can execute which programs. 
+
+* **Application Approved List**
+<br>Consists of a list of allowed applications, like whitelisting. Can employ methods like checking hash values to identify the program. Can get more complicated in a larger environment.
+
+* **Application Blocklist/Deny List**
+<br>A list of applications that are not allowed to run, like backlisting. Impossible to use against dynamic threats.
+
+* **Quarantine**
+<br>A concept where, due to uncertainty, a file is moved into quarantine instead of being outright deleted. This allows for the removal of the specific file to be easily undone, while keeping the file disabled in the meantime. 
+
+## Configuration Changes
+Protecting a system from unauthorized configuration changes is paramount to security.
+
+* **Firewall Rules**
+<br>A set of rules that are enforced on the traffic attempting to pass through. These rules can be inbound or outbound, and can be simple or more complex. 
+
+* **MDM**
+<br>A collective and unified set of protection elements enforced for mobile devices. This includes things like device locking with a good password, encryption of data on the device, inactivity locks, remote locking capability, and remote wipe capability (automatic if too many failed password attempts).
+
+* **DLP**
+<br>Technology employed to detect and prevent transfers of data across an enterprise. Can be tuned to detect account numbers, secrets, personal information, etc, in files crossing the network. This allows the system to block the transfer. This protection can also be extended to endpoints, to monitor and track any sensitive information from accidental release.
+
+* **Content Filter/URL Filter**
+<br>Used to limit specific types of content across the Web that is presented to users. Commonly employed to block sites that are not work related. 
+
+* **Update or Revoke Certificates**
+<br>When it comes to certificates, it is most important that users can trust the certificate chain, as any issues can cause major problems. Certificates that are getting close to the expiry date should be renewed. Certificates should also be periodically checked to make sure they have not been revoked.
+
+## More Mitigation Techniques
+* **Isolation**
+<br>Use of networking protocols to limit access to different parts of a network. Can be used to enforce trust boundaries, but also comes into play from an incident response perspective so infections do not spread to clean machines.
+
+* **Containment**
+<br>An incident response concept that involves the actions needed to limit the potential damage. Achieved through network segmentation, quarantining unauthorized elements, or changing system configs. 
+
+* **Segmentation**
+<br>Also known as enclaves, these are like gated communities in a network. They are logically separated areas that have special specifications for accessing that area. 
+
+## Secure Orchestration, Automation, and Response (SOAR)
+Systems that can take data, like SIEM data, and assist in the creation of runbooks and playbooks. Can automate data gathering and initiate threat response.
+
+* **Runbooks**
+<br>A series of action-based conditional steps to perform specific actions associated with security automation. Usually involves steps like data harvesting and enrichment, threat containment, alerts and notifications, etc. System focused.
+
+* **Playbooks**
+<br>A set of approved steps and actions required to successfully response to a specific incident or threat. Can come in the form of a checklist of actions a security team will make, from technical requirements to personnel requirements, and legal/regulatory requirements. Playbooks look to get approval for certain steps ahead of time so that an active event can be addressed quicker. Business process focused.
 
 # Ch.30 - Digital Forensics
 * ****
