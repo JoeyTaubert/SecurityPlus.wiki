@@ -359,56 +359,144 @@ Systems that can take data, like SIEM data, and assist in the creation of runboo
 <br>A set of approved steps and actions required to successfully response to a specific incident or threat. Can come in the form of a checklist of actions a security team will make, from technical requirements to personnel requirements, and legal/regulatory requirements. Playbooks look to get approval for certain steps ahead of time so that an active event can be addressed quicker. Business process focused.
 
 # Ch.30 - Digital Forensics
-* ****
-<br>
+## Documentation/Evidence
+Some types of evidence include:
+* Direct Evidence - Oral testimony that proves a fact, like an eyewitness statement
+* Real Evidence - Aka physical or associative evidence. Includes tangible objects that links the suspect to the crime.
+* Documentary Evidence - Evidence in the form of business records, printouts, manuals, etc. 
+* Demonstrative Evidence - Used to aid in the jury and can be a model, experiment, chart, etc. 
 
-* ****
-<br>
+* **Legal Hold**
+<br>Requirement of the U.S. legal system that potentially relevant information be preserved at the instant a part "reasonably anticipates" litigation or another type of formal dispute. The legal hold is the process by which you properly preserve any and all digital evidence related to a case. Can be tricky because event altercations to metadata in this stage can be very problematic. Finding and managing all the information across email, network shares, mobile devices, and office documents falls under e-discovery. 
 
-* ****
-<br>
+* **Video**
+<br>Forensics processes must include documentation in the form of pictures/screenshots and video. CCTV footage can also be useful, but must be copied and subsequently handled properly. 
 
-* ****
-<br>
+* **Admissibility**
+<br>There are three standards of admissibility: 
+1. Sufficient Evidence - The evidence must be convincing without question
+2. Competent Evidence - The evidence must be legally qualified and reliable
+3. Relevant Evidence - The evidence must be material related directly to the case
 
-* ****
-<br>
+On the other side, the judge uses three rules to decide whether to admit something to evidence:
+1. Best Evidence Rule - The idea that courts prefer original evidence to copies of evidence.
+2. Exclusionary Rule - The idea that evidence must be obtained in a legal manner without violating unreasonable search and seizure.
+3. Hearsay Rule - Evidence that is secondhand is not admissible to court, except under defined exceptions. Computer related data will commonly require an expert to explain what it means, as lots of data is computer-generated.
 
-* ****
-<br>
+* **Chain of Custody**
+<br>A document that accounts for all persons who handled or had access to the evidence. Critical steps include:
+1. Record each item collected as evidence
+2. Record who collected the evidence along with the date and time it was collected
+3. Write a description of the evidence
+4. Put the evidence in containers and tag the containers with the case number, the person who collected it, and the date and time it was collected
+5. Record all hash values in documentation
+6. Securely transport the evidence to a protected storage facility
+7. Obtain a signature from the person who accepts the evidence at the facility
+8. Provide controls to prevent access to and compromise of the evidence while it is being stored
+9. Securely transport the evidence to court
 
-* ****
-<br>
+### Timelines of Sequence of Events
+Generally in an investigation, you are provided with a beginning date and an ending date and time for a user, and keywords of what to look for. With this information it is a forensic investigator's job to build a timeline of specific events that occurred. 
 
-* ****
-<br>
+* **Timestamps**
+<br>Metadata entries associated with artifacts in a computer system related to time and date. Most storage is done in UTC, although Linux and Windows is slightly different. Linux uses Epoch time, which records the number of seconds that have passed since January 1, 1970. Windows counts the amount of time elapsed since January 1, 1601. Both of these start at midnight.
 
-* ****
-<br>
+* **Time Offset**
+<br>The difference between the system clock and the actual time. This is important because logs are generally timestamped based on the system clock, which could be wrong. Another form of time offset is the difference between the local time zone and UTC. Time zones are very important to understand to make sense of forensic data/events. 
 
-* ****
-<br>
+## More Documentation/Evidence Concepts
+* **Tags**
+<br>Physical serialized tags are attached to each evidence item for ease of reference. 
 
-* ****
-<br>
+* **Reports**
+<br>The official descriptions of the forensic data. This is also where experts will make sense of the facts, while leaving out speculations. 
 
-* ****
-<br>
+* **Event Logs**
+<br>Active logging is determined during preparation to ensure that the needed data is captured during the recovery phase. This avoids the issue of having too much data that makes it harder to find the valuable logs. 
 
-* ****
-<br>
+* **Interviews**
+<br>Witness credibility is important during a legal case. It is important to get the details from a witness as soon as possible, and to write this information down. 
 
-* ****
-<br>
+## Acquisition
+The collection of information that may be evidence in an investigation. Important to get the who, what, where, when, why, how of the collected evidence. 
 
-* ****
-<br>
+* **Order of Volatility**
+<br>The way that we prioritizing the collection of information from different data stores on a system. The order is:
+1. CPU, cache, and register contents
+2. Routing tables, ARP cache, process tables, kernel statistics
+3. Live network connections and data flows
+4. Memory (RAM)
+5. Temporary file system/swap space
+6. Data on hard disk
+7. Remotely logged data
+8. Data stored on archival media/backups
 
-* ****
-<br>
+* **Disk**
+<br>When collecting a forensic image of a disk, it is important to use a write blocked to prevent any accidental writes from occurring. Hashes should also be computed on the original disk and the forensic image. 
 
-* ****
-<br>
+* **RAM**
+<br>Holds the current state of the system as it is processing, which is lost when the computer is powered down. 
 
-* ****
-<br>
+* **Swap/Pagefile**
+<br>On Windows, this is C:\pagefile.sys. It stores any data that exceeds the RAM capacity for quick access when memory is freed up. 
+
+* **Operating System**
+<br>Source of many forensic artifacts. 
+
+* **Device**
+<br>Usually refers to acquiring a forensic copy of a USB storage device. Information like when it was connected, link files and prefetch items on the drive, and who was logged in at the time of use, are all important details to get.
+
+* **Firmware**
+<br>More applicable to malware investigations. Forensically analyzing the firmware on a malfunctioning device can determine if the code was altered. 
+
+* **Snapshot**
+<br>Common in virtual machines for capturing the state of the machine at a specific moment in time. Operating systems implement this in a way called point-in-time recovery. 
+
+* **Cache**
+<br>Temporary storage locations for commonly used items, and they are designed to speed up processing. An example is a prefetch record of a file, which would indicate that the user that is logged in has previously opened that file. 
+
+* **Network**
+<br>Network logs can come from many different sources. The best source would be a live network forensic collection, but that is not usually available. The next best source is an IDS or firewall, or logs from key servers or services.
+
+* **Artifacts**
+<br>Usually is either metadata or OS artifacts. It is key data. Metadata examples include registry entries, timestamps, and sizes. OS examples include prefetch files, shell bags, and link files. Artifacts usually can prove that an event took place, or that a file existed.
+
+## On-Premises vs. Cloud
+A standard cloud agreement should include items like access to data for forensic cases and e-discovery. 
+
+* **Right to Audit Clauses**
+<br>A critical requirement of the standard cloud agreement that specifies the level and scope of any auditing powers the company may have over its cloud resources. 
+
+* **Regulatory/Jurisdiction**
+<br>Regulatory issues come into play when cloud services are held in a different state or country than the company. It is important to figure out who's laws apply to the information in these scenarios.
+
+* **Data Breach Notification Laws**
+<br>Discovery of a breach may occur during a forensic investigation. This may need to be disclosed in a timely manner under data breach notification laws. 
+
+## Integrity
+Refers to detecting the unauthorized change to an element. Usually completed through cryptographic digests/hashing. If one can authenticate where a data element came from (provenance), and that it remained unchanged (hash value), then its integrity is intact. 
+
+* **Hashing**
+<br>An algorithm that performs a one-way calculation that provides a unique number representing the state of the data element. It is a very important tool during forensic investigations. 
+
+* **Checksums**
+<br>An algorithm that produces a check digit based on an incoming stream. This was designed for error testing across small data sets. They are fast and can detect a single-bit error. Not very useful for large data sets or multiple errors. 
+
+* **Provenance**
+<br>Refers to the origin of data. This would be where in the file structure and where on the device. This can be represented logically (file system), but also physically (sector).
+
+## More Forensics Concepts
+* **Preservation**
+<br>Ensuring that nothing changes in a data element as a result of data collection. An example of this is not turning on a system, but rather taking out the hard drive and using a write blocker to take a forensic image of the device. Also requires a strict chain of custody. 
+
+* **E-Discovery**
+<br>A term used for the documentation and data production requirements as part of legal discovery in civil litigation. Usually, forensic processes and tools are used to perform e-discovery searches so management and recordkeeping of all the information is standardized.
+
+* **Data Recovery**
+<br>Determining the relevant information for the issue at hand. Requires strict scoping to take place. Also involves data carving, or recovering deleted files. 
+
+* **Nonrepudiation**
+<br>A characteristic that refers to the inability to deny an action has taken place. Generally, cryptographic elements can be used to establish identity and credentials, and hash values can establish integrity. Also can be combined with analysis of details of certain activity on a system. 
+
+* **Strategic Intelligence/Counterintelligence**
+<br>Strategic intelligence is the use of all resources to make determinations. This can provide information that limits the scope of an investigation to a manageable level. Counterintelligence gathering is the gathering of information specifically targeting the strategic intelligence effort of another entity. This could be avoiding leaving traces, or leaving traces on purpose that lead to misjudgments. 
