@@ -354,36 +354,83 @@ Major events that cause disruptions. It is an external event that cannot be prev
 * **Internal vs. External**
 <br>In many cases, internal procedures can increase the risk-level presented by external risks. 
 
-* ****
-<br>
+## Business Impact Analysis (BIA)
+BIA is the process and document that addresses the questions associated with the sources of risk and the steps taken to mitigate them in the enterprise. Outlines the potential impact from the loss of a business element. 
 
-* ****
-<br>
+* **Recovery Time Objective** (RTO)
+<br>The target time that is set for the resumption of operations after an incident. Based on the needs of the business. A shorter RTO usually results in higher costs.
 
-* ****
-<br>
+* **Recovery Point Objective** (RPO)
+<br>A time period that represents the maximum period of acceptable data loss. It answers the question, how much data can you afford to lose? This would define the frequency of backups.
 
-* ****
-<br>
+* **Mean Time to Repair** (MTTR)
+<br>A measure of the average time it takes to repair a given failure. Is calculated with the following formula:
 
-* ****
-<br>
+MTTR = (total downtime) / (number of breakdowns)
 
-* ****
-<br>
+Additionally, availability, or the amount of time a system performs its intended function, can be calculated with the following formula: 
 
-* ****
-<br>
+Availability = MTBF / (MTBF + MTTR)
 
-* ****
-<br>
+* **Mean Time Between Failures** (MTBF)
+<br>A measure of the reliability of a system, it is the average time between system failures. It is calculated with the following formula:
 
-* ****
-<br>
+MTBF = operational time / number of failures
 
-* ****
-<br>
+* **Functional Recovery Plans**
+<br>Functional recovery plans are the transition from business continuity back to normal operations. Driven by functional needs, as more time is allowed for this step. 
+
+* **Singe Point of Failure** (SPOF)
+<br>Redundancies, defense in depth, and other methods eliminate SPOFs. However, this comes at an increased cost. With that said, if the alternative is system failure, the cost may make sense. If eliminating a SPOF, say a specialized system, is not possible, it is important for risk management to understand the situation and have this documented.
+
+* **Disaster Recovery Plan** (DRP)
+<br>A plan created to manage the business impact of a disaster and to recover from its impacts. 
+
+* **Mission-Essential Functions**
+<br>Business functions that, should they not occur or be performed properly, will directly affect the mission of the organization. These functions must be restored first after an impact so that operations can be restored. These are also the functions that should be protected the most.
+
+* **Identification of Critical Systems**
+<br>Identification of information systems that support mission-essential functions. These machines should have priority when it comes to implementing defenses to protect systems. These systems should also be restored first during an incident.
+
+* **Site Risk Assessment**
+<br>The concept that different sites carry different inherent risk, and that the risk assessment process should be tailored around this idea. 
 
 # Ch.35 - Privacy
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
+* ****
+<br>
+
 * ****
 <br>
