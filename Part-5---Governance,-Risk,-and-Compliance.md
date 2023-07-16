@@ -396,41 +396,121 @@ MTBF = operational time / number of failures
 <br>The concept that different sites carry different inherent risk, and that the risk assessment process should be tailored around this idea. 
 
 # Ch.35 - Privacy
-* ****
-<br>
+## Organizational Consequences of Privacy Breaches
+A data breach is when a company loses data that it has stored on its network. It can have multiple effects on a company.
 
-* ****
-<br>
+* **Reputation Damage**
+<br>This is damage against a brand that leads to customer's shying away from using that brand. 
 
-* ****
-<br>
+* **Identity Theft**
+<br>When a criminal, using stolen information, assumes the identity of another individual, usually to obtain and use credit in the victim's name. If this data was obtained from a specific business, they can be held partially liable. Businesses will compensate by purchasing identity theft protection services for affected individuals.
 
-* ****
-<br>
+* **Fines**
+<br>Regulatory agencies can levy fines when regulations are not followed. One example would be the Federal Trade Commission. 
 
-* ****
-<br>
+* **IP Theft**
+<br>Theft of intellectual property. Can affect businesses drastically if proprietary information about their products is stolen.
 
-* ****
-<br>
+## Notification of Breaches
+Most governments have enacted laws and directives that dictate the responsibilities of an organization when a breach occurs. These usually define the threshold of a breach, what entities are covered, what the notification requirements are, and other key elements. 
 
-* ****
-<br>
+* **Escalation**
+<br>A process after a breach has been found that brings it to higher-ups in the company. If a breach is found during an incident response, it needs to be handled separately.
 
-* ****
-<br>
+* **Public Notifications and Disclosures**
+<br>Includes the laws and regulations requiring public disclosures of information breaches. It is usually safest to follow the most strict rules in the country you reside in.
 
-* ****
-<br>
+## Data Types
+Classification of data into groups/management labels as to make the protection of those groups simple. These categories are either based on processing concerns/restrictions, or if that data falls under personally identifiable information (PII).
 
-* ****
-<br>
+### Classifications
+Used so that personnel know whether data is sensitive and so they understand the level of protection required.
 
-* ****
-<br>
+* **Public**
+<br>Data that can be seen by the public, and has no needed protections with respect to confidentiality. Integrity still needs to be protected. 
 
-* ****
-<br>
+* **Private**
+<br>Data that, if it were exposed to an unauthorized party, would potentially cause some harm or disruption to the organization. Usually in regards to personal data that an organization has collected.
 
-* ****
-<br>
+* **Sensitive**
+<br>A generalized term that represents data classified as restricted from general or public release. Usually interchangeable with confidential.
+
+* **Confidential**
+<br>Data that, if it were exposed to an unauthorized party, would potentially cause serious harm or disruption to the organization. This could be internal business plan, pricing data, customer data, etc.
+
+* **Critical**
+<br>Data that, if it were exposed to an unauthorized party, would potentially cause extreme harm to the organization. This could be trade secrets, proprietary software code, new product designs, etc. Exposure of this information would cause the highest level of loss.
+
+* **Proprietary**
+<br>Data restricted to a company because of potential competitive use. This data can be shared with third parties who are not competitors, but they should understand the labeling of the data and that it is not to be shared further.
+
+### Personally Identifiable Information (PII)
+Information that can lead to the specific identity of a person. This information is protected by privacy laws. 
+
+* **(Protected) Health Information** (PHI)
+<br>The Health Insurance Portability and Accountability Act (HIPAA) regulations define protected health information (PHI) as any information in any medium that is created or received by a health care provider, school or university, etc., that relates to the past, present, or future physical or mental health condition of an individual. HIPAA mandates a series of administrative, technical, and physical security controls for PHI. 
+
+* **Financial Information**
+<br>Items such as bank account, loans, and payment amounts are a major source of PII. Can be used against knowledge-based authentication systems, and this information is easily monetized. 
+
+* **Government Data**
+<br>Data that is collected by a government during their operation. May include PII, and is still subject to protections like all other PII.
+
+* **Customer Data**
+<br>Data collected by an enterprise during operations, usually as the result of a business need. Requires appropriate protections. 
+
+## Privacy-Enhancing Technologies (PETs)
+The methods of preserving confidentiality, integrity, and availability of information. 
+
+* **Data Minimization**
+<br>Removing all data that is not needed from the information system. Removes the change of that data from being lost in a breach.
+
+* **Data Masking**
+<br>Hiding data through substitution of altered values. Can use techniques like character shuffling, encryption, or work or character substitution. This also commonly involves the use of "*" or "x" to redact elements of data. For example, this is used on the first 12 digits of a credit card number.
+
+* **Tokenization**
+<br>The use of a random value to take the place of a data element with something of traceable meaning. Protects information from being reused or shared, but protects the repudiation characteristics of the event. Uses randomization as a protection mechanism. It is difficult for attackers to break due to the lack of a connection between the token and the real data. 
+
+* **Anonymization**
+<br>Protecting sensitive information by removing identifiers that connect the stored data to an individual. Keeps the connection to the source of the data hidden, while retaining the usefulness of the data. Reversed through data aggregators to collect other possible instances of the data and then, through pattern-matching, de-anonymize the data through cross referencing.
+
+* **Pseudo-Anonymization**
+<br>Replacing private identifiers with fake identifiers or pseudonyms. For example, adding three days to the date of birth. This preserves the statistical accuracy and data integrity while also protecting data privacy. This can work on some fields, but other fields should remain unchanged for statistical accuracy. 
+
+## Roles and Responsibilities
+Includes data owners, data controllers, data processors, data custodian/steward, and users. All roles and responsibilities are dictated by the data privacy officer (DPO).
+
+* **Data Owners**
+<br>A designated individual who defines requirements for security, privacy, retention, and other business functions on a data element. 
+
+* **Data Controller**
+<br>Person responsible for how and why data is going to be used by the organization. Also responsible for protecting the privacy and rights of the user. They decide what data is collected, where and how it is used, with whom and how data is shared, and how long the data is kept for and how it is disposed of.
+
+* **Data Processor**
+<br>An entity that processes data given to it by the data controller. Their role is to manipulate the data as part of the business process. Can be personnel or systems. They are responsible for developing and implementing IT processes and systems that manage personal data, implementing safeguards on personal data, and using tools and strategies to properly handle personal data.
+
+* **Data Custodian/Steward**
+<br>The role responsible for the day-to-day caretaking of data. Their responsibilities and procedures are set by the data owner. 
+
+* **Data Privacy Officer** (DPO)
+<br>A C-level executive that is responsible for establishing and enforcing the data privacy policy. They also address the legal and compliance/regulatory issues. Conducts privacy impact assessments (PIAs).
+
+## Other Privacy Concepts
+* **Information Lifecycle**
+<br>The information lifecycle founds the basis of information management. Different information has a different lifecycle, that is, how the data is collected, used, stored, shared, protected, and destroyed.
+
+* **Impact Assessment**
+<br>Privacy impact assessments (PIAs) are used to determine the gap between desired privacy performance and actual privacy performance. Analyzes how PII is handled through business processes, and assesses the risk to the PII during storage, use, and communication. This identifies any issues that would need to be addressed. The process is as follows:
+1. Establish PIA Scope
+2. Identify Key Stakeholders
+3. Document All Contact With PII
+4. Review Legal and Regulatory Requirements, Including Any Upstream Contracts
+5. Document Gaps and Potential Issues Between Requirements and Practices
+6. Review Findings With Key Stakeholders to Determine Accuracy and Clarify Any Issues
+7. Create a Final Report for Management
+
+* **Terms of Agreement** (Terms and Conditions)
+<br>A set of items both parties agree on before a joint activity. Binds a party to the terms a business wishes to enforce. This includes legal terms, governing law, agreement to operating rules, what services are offered and under what conditions, liabilities, remedies for disagreements, rights to cancel, right to refunds, service level agreements, and more. 
+
+* **Privacy Notice**
+<br>An exterior-facing document that describes how the organization collects, uses, retains, and discloses personal information. Aka privacy statement or fair processing statement. Commonly seen as a web cookie notice. Hits on topics like when and why personal information is collected, what information is collected, how it will be protected, what information will be shared, who to contact for questions, how to opt out, etc. 
