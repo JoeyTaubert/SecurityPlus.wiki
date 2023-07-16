@@ -261,7 +261,104 @@ Includes elements of threat assessment, risk assessment, and security implementa
 Exercises that reveal the presence and level of risk across an enterprise. This also might measure potential loss.
 
 * **Risk Register**
-<br>A list of the risks associated with a system. It can also contain additional information associated about the risk element, such as probability of occurrence, 
+<br>A list of the risks associated with a system. It can also contain additional information associated about the risk element, such as probability of occurrence. One reference document is [ISO Guide 73:2009 Risk Management - Vocabulary](https://www.iso.org/standard/44651.html). This standard defines a risk register as a "record of information about identified risks."
+
+* **Risk Matrix/Heat Map**
+<br>A visual display of a qualitative risk analysis. This usually involves likelihood on one axis and impact on the other.
+
+* **Risk Control Assessment**
+<br>A tool used by the Financial Industry Regulatory Authority (FINRA) to assess a series of risks associated with their member institutions.
+
+* **Risk Control Self-Assessment**
+<br>A technique that employs management and staff of all levels to identify and evaluate risks and associated controls. The advantage of this method is the variety of perspectives.
+
+* **Risk Awareness**
+<br>Having knowledge of risks and their consequences. 
+
+* **Inherent Risk**
+<br>Defined as the amount of risk that exists in the absence of controls. A better explanation would be the current risk level given the existing set of controls. 
+
+* **Residual Risk**
+<br>Risk that is not transferred, mitigated, or avoided. The residual risk is the accepted risk. Cannot be eliminated fully, but can be pushed to an accepted level. 
+
+* **Control Risk**
+<br>Risks that specifically affect financial reporting.
+
+* **Risk Appetite**
+<br>Tolerance for risk. This is the level of risk that a company is comfortable accepting.
+
+* **Regulations That Affect Risk Posture**
+<br>Regulations can sometimes be considered risks because not adhering will almost certainly result in a loss. 
+
+## Risk Assessment Types
+Methods for analyzing potential risk based on a model. 
+
+* **Qualitative**
+<br>Subjective determination of the impact of an event that affects a project, program, or business. Heavily relies on expert judgement. Uses representations like a risk matrix.
+
+* **Quantitative**
+<br>Objective determination of the impact of an event that affects a project, program, or business. Heavily relies on historical data and quantitative metrics like SLE, ALE, and ARO. 
+
+### Likelihood of Occurrence
+The chance that a particular risk will occur. Can be qualitative or quantitative. Qualitative example would be to define the likelihood on an annual basis. Quantitative example would be ranking based on outcomes. 
+
+## Impact
+A measure of actual loss when a risk has been exploited. The Federal Information Processing Standard (FIPS) 199 defines impact as being either high, moderate, or low. Impact can be measured in terms of cost, performance, or any other metric. Can also be categorized based on the CIA triad attribute that is affected.
+
+* **Life**
+<br>Injury and loss of life can result when a IT system fails in the context of healthcare or machinery. This should be assessed in the business impact analysis (BIA).
+
+* **Property**
+<br>Property damage as a result of an unmitigated risk could be damage to company property, damage to the property of others, or environmental damage in industrial settings. Some malware can destroy computers, which translates to property damage. 
+
+* **Safety**
+<br>Computer components that are involved with safety mechanisms can fail as a result of an unmitigated risk. This can lead to unsafe conditions and work stoppages. In extreme cases, this will result in fines and criminal complaints. 
+
+* **Finance**
+<br>Cost is one of the main ways that risk is measured. When cost of an exploited risk exceeds the estimate of the residual risk, this directly impacts profit.
+
+* **Reputation**
+<br>Corporate reputation is important in marketing. A breach can cost a company from receiving future business, and can have a huge impact on revenue. 
+
+## Quantitative Impact Metrics
+* **Asset Value** (AV)
+<br>AV is the amount of money it would take to replace an asset.
+
+* **Exposure Factor** (EF)
+<br>EF is a measure of the magnitude of loss of an asset.
+
+* **Single-Loss Expectancy** (SLE)
+<br>The value of a loss expected from a single event. Is calculated with the following formula: 
+
+SLE = asset value (AV) x exposure factor (EF)
+
+For example, if an asset value for a building and its contents is $1,000,000, and loss of this building would remove half of the capability of the company, SLE would be calculated as $1,000,000 x 0.5 = $500,000
+
+* **Annualized Loss Expectancy** (ALE)
+<br>Represents the expect loss over the course of a year, based on how many times the event from the SLE is expected to happen in a year. Is calculated with the following formula:
+
+ALE = SLE x ARO
+
+* **Annualized Rate of Occurrence** (ARO)
+<br>A representation of the frequency event over the course of one year. Usually defined by historical data.  
+
+## Disasters
+Major events that cause disruptions. It is an external event that cannot be prevented. 
+
+* **Environmental**
+<br>Can be weather, lightning, storms, floods, tornadoes, solar flares, etc. While these cannot be controlled, the impact can be mitigated with other controls. This could be making systems resilient, and having safe backups. 
+
+* **Person-Made**
+<br>Threats that are attributable to the actions of a person. This can be a hostile action of an attacker, but also can be accidents by users and administrators. For this reason, controls are needed against both accidental and purposeful acts.
+
+* **Internal vs. External**
+<br>In many cases, internal procedures can increase the risk-level presented by external risks. 
+
+* ****
+<br>
+
+* ****
+<br>
 
 * ****
 <br>
