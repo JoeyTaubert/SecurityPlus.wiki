@@ -8,6 +8,9 @@
 110 - POP3 (995)
 443 - HTTPS
 
+## Cryptographic Algorithms and Types
+### Symmetric
+### Asymmetric
 
 ## Concepts
 
