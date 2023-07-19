@@ -10,7 +10,16 @@
 
 ## Cryptographic Algorithms and Types
 ### Symmetric
+AES
+DES
+RC4
+Twofish
+Blowfish
+
 ### Asymmetric
+Diffie-Hellman
+ECC
+RSA
 
 ## Concepts
 
