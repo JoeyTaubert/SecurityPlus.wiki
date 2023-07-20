@@ -88,11 +88,11 @@
 ### EV Certificates
 <br>Extended validation certificates are only able to be issued by certain CAs. They ensure the certificate is being issued to the accurate legal entity.
 
-### 
-<br> 
+### Certificate Stapling
+<br>A process that enables the server presenting a certificate to efficiently verify its revocation status through the OSCP (Online Certificate Status Protocol). This includes the OSCP response with the certificate handshake. 
 
-### 
-<br> 
+### route command
+<br>route is a Windows command that allows you to make changes to the routing table. The -p flag will make the route persistent between boots. 
 
 ### 
 <br> 
