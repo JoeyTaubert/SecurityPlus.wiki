@@ -97,8 +97,8 @@
 ### Provenance
 <br>A term that refers to the custody chain, ownership, acquisition, and collection of forensic artifacts. 
 
-### 
-<br> 
+### Functional Recovery Plan
+<br>Unlike a broader DR plan, a functional recovery plan concentrates on particularly technical business function that would need to be reinstated quickly in the event of a disaster. 
 
 ### 
 <br> 
