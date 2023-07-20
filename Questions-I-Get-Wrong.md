@@ -44,6 +44,14 @@
 <br>ECC
 <br>RSA
 
+## Hashing Algorithms
+NTLM - 128-bit fixed output
+MD5 - 128-bit fixed output
+SHA-1 - 160-bit fixed output
+RIPEMD - 160-bit fixed output
+SHA-2 - 256-bit fixed output
+
+
 ## Concepts
 
 ### DLL Injection
@@ -100,26 +108,32 @@
 ### Functional Recovery Plan
 <br>Unlike a broader DR plan, a functional recovery plan concentrates on particularly technical business function that would need to be reinstated quickly in the event of a disaster. 
 
-### 
-<br> 
+### Data Roles
+<br>Privacy Officer - 
+<br>Data Owner - 
+<br>Data Controller - 
+<br>Data Steward/Custodian - 
+<br>Data Processor -  
 
-### 
-<br> 
+### Separation of Duties
+<br>Concept of needing two or more people to complete a task.
 
-### 
-<br> 
+### SPI
+<br>Sensitive Personal Information includes things like race, ethnicity, etc. Includes information that does not identify an individual, but is related to them and could cause harm if released.
 
-### 
-<br> 
+### DaaS (VDI)
+<br>Desktop as a Service. When a fully virtualized desktop environment is delivered through the cloud.
 
-### 
-<br> 
+### Retinal Scan
+<br>Uses infrared light to scan the blood vessels in the eye.
 
-### 
-<br> 
+### SAML Transactions and SPs
+<br>When a SAML transaction occurs, resources are requested from an SP, which then will establish a trust relationship with the IdP (identity provider) so that the SP can trust the user without directly authenticating. Used in conjunction with SOAP (Simple Object Access Protocol), which is more secure than REST. 
 
-### 
-<br> 
+### Hybrid Attack
+<br>An attack that uses concepts from a dictionary attack (words) and concepts from a brute force attack (001, 002, etc) to crack a password.
 
-### 
-<br> 
+### Detection
+<br>Anomaly-based  - defining an expected outcome or pattern to events and then identifying any events that do not follow these patterns
+<br>Behavior-based - the engine is trained to recognize baseline traffic or expected events associated with a user account or network device
+<br>Heuristic-based - determines whether several observed data points constitute an indicator and whether related indicators make up an incident depending on a good understanding of the relationship between the observed indicators
