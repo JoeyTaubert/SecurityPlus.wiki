@@ -1,25 +1,48 @@
 # Questions I Get Wrong
 
 ## Ports and Services
-22 - SSH
-23 - Telnet
-53 - DNS
-80 - HTTP
-110 - POP3 (995)
-443 - HTTPS
+<br>21/tcp - FTP
+<br>22 - SSH/SFTP/SCP
+<br>23 - Telnet
+<br>25/tcp - SMTP (465/587 secure)
+<br>53 - DNS
+<br>67/68 - DHCP
+<br>69/udp - TFTP
+<br>80/tcp - HTTP (443 secure)
+<br>88 - Kerberos
+<br>110 - POP3 (995 secure)
+<br>119/tcp - NNTP 
+<br>135 - RPC/DCOM-scm
+<br>137-139 - NetBIOS
+<br>143 - IMAP (993 secure)
+<br>161 - SNMP
+<br>162 - SNMPTRAP
+<br>389 - LDAP (636 secure)
+<br>445 - SMB
+<br>514/udp - Syslog (6514 secure)
+<br>860/tcp - iSCSI (3260 listening)
+<br>989/990/tcp - FTPS
+<br>1433/tcp - MS-sql-s
+<br>1812/1813/udp - RADIUS
+<br>1701/udp - L2TP
+<br>1723 - PPTP
+<br>3225 - FCIP
+<br>3389 - RDP
+<br>3868/tcp - Diameter
+<br>5004 - SRTP
 
 ## Cryptographic Algorithms and Types
 ### Symmetric
-AES
-DES
-RC4
-Twofish
-Blowfish
+<br>AES
+<br>DES
+<br>RC4
+<br>Twofish
+<br>Blowfish
 
 ### Asymmetric
-Diffie-Hellman
-ECC
-RSA
+<br>Diffie-Hellman
+<br>ECC
+<br>RSA
 
 ## Concepts
 
@@ -59,8 +82,8 @@ RSA
 ### dnsenum
 <br>Tool that can execute various DNS related tasks, such as retrieving A records, nameservers, MX records, executing zone transfers, see Google searches for hosts and subdomains, and reverse lookups for network ranges.
 
-### 
-<br>
+### Seven Major Impact Categories
+<br>Data loss, data breaches, data exfiltration, identity theft, financial, reputation, availability loss.
 
 ### 
 <br>
