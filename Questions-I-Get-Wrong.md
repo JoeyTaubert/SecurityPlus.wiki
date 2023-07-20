@@ -4,7 +4,7 @@
 <br>21/tcp - FTP
 <br>22 - SSH/SFTP/SCP
 <br>23 - Telnet
-<br>25/tcp - SMTP (465/587 secure)
+<br>25/tcp - SMTP (587 secure)
 <br>53 - DNS
 <br>67/68 - DHCP
 <br>69/udp - TFTP
@@ -85,8 +85,41 @@
 ### Seven Major Impact Categories
 <br>Data loss, data breaches, data exfiltration, identity theft, financial, reputation, availability loss.
 
+### EV Certificates
+<br>Extended validation certificates are only able to be issued by certain CAs. They ensure the certificate is being issued to the accurate legal entity.
+
 ### 
-<br>
+<br> 
+
+### 
+<br> 
+
+### 
+<br> 
+
+### 
+<br> 
+
+### 
+<br> 
+
+### 
+<br> 
+
+### 
+<br> 
+
+### 
+<br> 
+
+### 
+<br> 
+
+### 
+<br> 
+
+### 
+<br> 
 
 ### 
 <br> 
